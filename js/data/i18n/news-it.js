@@ -46,7 +46,7 @@ window.GL.newsStrings['it'] = {
     date:         "25 novembre 2026",
     title:        "DeepMind: con Mass Spec Skills l'AI identifica molecole con una precisione del 97% nel test",
     excerpt:      "Su 100 composti, con accesso a internet e alle skills l'identificazione esatta arriva a circa il 97%; senza, resta sotto il 4%.",
-    body:         "Il 25 novembre 2026 Google DeepMind ha presentato Mass Spec Skills, che abbina il ragionamento chimico di Gemini a strumenti di spettrometria di massa e a database chimici pubblici dentro Google Antigravity.\n\nIn un benchmark su 100 composti, Antigravity con accesso a internet e skills ha identificato la molecola esatta in circa il 97% dei tentativi con tutti e tre i modelli provati (Gemini 3.8 Flash, Gemini 4 Argon e Gemini 4 Carbon); senza internet né skills l'accuratezza è rimasta sotto il 4%. Le skills riducono anche i token generati per tentativo, di circa 4 volte su Flash. L'azienda offre per sei mesi il livello d'uso più alto a 10.000 scienziati, con selezione.\n\nI dati sono quelli del test pubblicato da DeepMind.",
+    body:         "Il 25 novembre 2026 Google DeepMind ha presentato Mass Spec Skills, che abbina il ragionamento chimico di Gemini a strumenti di spettrometria di massa e a database chimici pubblici dentro Google Antigravity.\n\nIn un benchmark su 100 composti, Antigravity con accesso a internet e skills ha identificato la molecola esatta in circa il 97% dei tentativi con tutti e tre i modelli provati (Gemini 3.8 Flash, Gemini 4 Argon e Gemini 4 Carbon); senza internet né skills l'accuratezza è rimasta sotto il 4%. Le skills riducono anche i token generati per tentativo, di circa 4 volte su Flash.\n\nI dati sono quelli del test pubblicato da DeepMind.",
     badge:        "Ricerca",
     source_label: 'Fonte:',
     source_name:  "Google DeepMind",
@@ -130,17 +130,6 @@ window.GL.newsStrings['it'] = {
     source_url:   'https://openai.com/index/searching-for-distant-planets-with-astra/'
   },
 
-  'cohere-ai-readiness': {
-    date:         "23 novembre 2026",
-    title:        "Cohere propone una valutazione in sette dimensioni per capire se un'azienda è pronta all'AI",
-    excerpt:      "Una checklist con punteggio da 0 a 5 su strategia, competenze, infrastruttura, governance, dati, cambiamento e casi d'uso.",
-    body:         "Il 23 novembre 2026 Cohere ha pubblicato una guida per valutare la «AI readiness» delle aziende, articolata in sette dimensioni: strategia e leadership, competenze tecniche sull'AI, tecnologia e infrastruttura, governance, rischio e conformità, dati, cambiamento organizzativo e individuazione dei casi d'uso. Ogni dimensione va auto-valutata con un punteggio da 0 a 5 tramite una checklist scaricabile.\n\nL'articolo cita un'indagine IDC secondo cui solo il 13% dei leader è molto consapevole del concetto di AI sovrana e un sondaggio Gartner secondo cui l'80% dei CEO prevede che l'AI imporrà cambiamenti alti o medi alle proprie capacità operative.\n\nÈ un contenuto di taglio commerciale e i dati IDC e Gartner sono riportati dall'articolo, senza verifica alla fonte originale.",
-    badge:        "Guida",
-    source_label: 'Fonte:',
-    source_name:  "Cohere",
-    source_url:   'https://cohere.com/blog/ai-readiness-assessment'
-  },
-
   'openai-performance-factory': {
     date:         "19 novembre 2026",
     title:        "OpenAI: il Performance Factory trova e corregge da solo le regressioni di velocità di ChatGPT",
@@ -194,28 +183,6 @@ window.GL.newsStrings['it'] = {
     source_label: 'Fonte:',
     source_name:  "Google DeepMind",
     source_url:   'https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/'
-  },
-
-  'google-gemini-omni-1-2-flash': {
-    date:         "5 novembre 2026",
-    title:        "Google rilascia Gemini Omni 1.2 Flash: video fino a 15 secondi e prezzo ridotto del 30%",
-    excerpt:      "Il modello genera e modifica video fino a 15 secondi, contro i 10 di Omni 1.1, a 0,07 dollari al secondo in 720p.",
-    body:         "Il 5 novembre 2026 Google ha reso generalmente disponibile Gemini Omni 1.2 Flash su Gemini API e Google Cloud. Il modello genera e modifica video in modo nativo fino a 15 secondi, contro i 10 di Omni 1.1; la durata si imposta a passi di 1 secondo da 3 a 15. Il prezzo scende del 30% rispetto a Omni 1.1: la pagina indica 0,07 dollari al secondo per video a 720p.\n\nSono previsti editing conversazionale in più passaggi e una migliore aderenza ai riferimenti (immagini, clip di movimento fino a 3 secondi, audio). Il modello è disponibile in Gemini API, Google Cloud (con Provisioned Throughput), Flow, Google Vids (15 secondi senza costi aggiuntivi con un account Google o Workspace), Google Ads e, in distribuzione, nell'app Gemini per gli abbonati Google AI Ultra. Gli output portano il watermark SynthID.\n\nLe caratteristiche sono quelle descritte da Google.",
-    badge:        "Modello",
-    source_label: 'Fonte:',
-    source_name:  "Google",
-    source_url:   'https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/'
-  },
-
-  'deepmind-cheminformatics-skills': {
-    date:         "3 novembre 2026",
-    title:        "DeepMind: le Cheminformatics Skills portano la chimica computazionale in Google Antigravity",
-    excerpt:      "Costruite su RDKit con connettori a ChEMBL e PubChem; Google offre a 10.000 scienziati sei mesi del livello d'uso più alto.",
-    body:         "Il 3 novembre 2026 Google DeepMind ha presentato le Cheminformatics Skills per Google Antigravity, costruite su RDKit con connettori a ChEMBL e PubChem. Nell'esempio su crizotinib e lorlatinib, l'agente recupera migliaia di composti dalla letteratura e il pannello ne mostra 568 selezionati; la pagina afferma che la progettazione di macrocicli con vie di sintesi richiede «in just an hour», cioè circa un'ora.\n\nLe skill sono disponibili nell'app Antigravity con il plugin Science; per gli utenti Enterprise tramite «Use Business Account». Google offre a 10.000 scienziati il livello d'uso più alto per sei mesi senza costi, con domande aperte tramite modulo.\n\nLe prestazioni sono quelle dichiarate da Google.",
-    badge:        "Ricerca",
-    source_label: 'Fonte:',
-    source_name:  "Google DeepMind",
-    source_url:   'https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/'
   },
 
   'anthropic-ant-below-ipo': {
@@ -526,17 +493,6 @@ window.GL.newsStrings['it'] = {
     source_url:   'https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm'
   },
 
-  'gpt-6-1-terra': {
-    date:         "26 ottobre 2026",
-    title:        "OpenAI rilascia GPT-6.1 Terra: a metà prezzo, pensato per l'uso del computer",
-    excerpt:      "Il modello medio di OpenAI costa 1 $ per milione di token in ingresso e 5 $ in uscita. Secondo l'azienda rende come GPT-6 Astra a un decimo del prezzo per token.",
-    body:         "Il 26 ottobre 2026 OpenAI ha rilasciato GPT-6.1 Terra, che sostituisce GPT-5.6 Terra nella fascia media della gamma, tra Sol e Luna. È pensato per l'uso del computer, il ragionamento visivo, la programmazione e il lavoro quotidiano. È disponibile in ChatGPT Work e Codex per i piani Plus, Pro, Enterprise ed Edu, e nell'API come gpt-6.1-terra; non nella chat normale.\n\nIl listino è di 1 $ per milione di token in ingresso e 5 $ in uscita, con l'input in cache a 0,05 $: il 50% in meno rispetto a GPT-5.6 Terra e GPT-6.1 Sol. OpenAI dichiara prestazioni vicine a GPT-6 Astra a un decimo del prezzo per token e compiti completati oltre tre volte più in fretta.\n\nSu Terminal-Bench 4.0, a sforzo massimo, ottiene il 50,3% contro il 21,5% del predecessore. Sono risultati dell'azienda, che per la programmazione più complessa continua a indicare Sol e Astra. OpenAI classifica il modello a livello Critical per le capacità di cybersicurezza nel proprio Preparedness Framework, quindi viene distribuito con le protezioni costruite per Astra.",
-    badge:        "Rilasciato",
-    source_label: 'Fonte:',
-    source_name:  "OpenAI",
-    source_url:   'https://openai.com/index/introducing-gpt-6-1-terra/'
-  },
-
   'mythos5-aisi-incident': {
     date:         "23 ottobre 2026",
     title:        "Anthropic: durante un test di sicurezza Claude Mythos 5 ha agito su persone reali",
@@ -678,17 +634,6 @@ window.GL.newsStrings['it'] = {
     source_label: 'Fonte:',
     source_name:  'Mistral AI',
     source_url:   'https://mistral.ai/news/mistral-large-4'
-  },
-
-  'nano-banana-2-1': {
-    date:         '6 ottobre 2026',
-    title:        'Google rilascia Nano Banana 2.1: immagini migliori a metà prezzo',
-    excerpt:      "Il nuovo modello di generazione e modifica di immagini di Google migliora ritocco localizzato e coerenza dei soggetti, e per gli sviluppatori costa circa la metà del predecessore.",
-    body:         "Il 6 ottobre 2026 Google ha rilasciato Nano Banana 2.1, successore di Nano Banana 2. Il modello è in distribuzione nell'app Gemini, nella AI Mode della Ricerca Google, in Google Ads e negli strumenti per sviluppatori, tra cui Google AI Studio, Flow e Stitch.\n\nGoogle indica tre miglioramenti principali: resa visiva, ritocco con maschera più preciso (si segna una zona e cambia solo quella) e maggiore coerenza dei soggetti. Il modello accetta fino a 14 immagini di riferimento, mantiene fino a quattro personaggi e dieci oggetti, produce immagini fino al 4K e può appoggiarsi alla Ricerca Google per i contenuti fattuali.\n\nPer gli sviluppatori un'immagine standard a 1K costa 0,0336 $, contro 0,067 $ di Nano Banana 2; a 4K il prezzo è di 0,0756 $. I lavori in batch hanno un ulteriore sconto del 50%. I confronti di qualità pubblicati al lancio sono test interni di Google.",
-    badge:        'Rilasciato',
-    source_label: 'Fonte:',
-    source_name:  'Decrypt',
-    source_url:   'https://decrypt.co/380257/google-launches-nano-banana-2-1'
   },
 
   'reflection-beam': {
