@@ -119,6 +119,50 @@ window.GL.newsStrings['en'] = {
     source_url:   'https://www.anthropic.com/news/ipo-close'
   },
 
+  'openai-astra-exoplanets': {
+    date:         "November 24, 2026",
+    title:        "OpenAI: two amateur astronomers hunt for exoplanets with Codex and Astra in public telescope data",
+    excerpt:      "From Kepler data, more than 200 signals, ten from already confirmed planets; across 19 million stars, 49 candidates in the first pass.",
+    body:         "On November 24, 2026 OpenAI described how two amateur astronomers used Codex and Astra to search for planets in public telescope data. Kevin Bond analyzed about 100,000 stars from the Kepler telescope: the search flagged more than 200 signals, including 10 from already confirmed planets. Two stars stand out: KIC 5689121, with a dip in brightness every 13.8 days (a planet possibly about 2.4 times Earth's diameter), and KIC 6691030, with a dip every 4.8 days (a planet smaller than Neptune).\n\nEthan Byrd analyzed data from about 19 million stars: the first pass produced 49 candidates and one of the strongest was sent to researchers on the TESS mission. An astronomer at the SETI Institute independently found two of Bond's signals.\n\nThese are candidate signals, not confirmed planets.",
+    badge:        "Research",
+    source_label: 'Source:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/searching-for-distant-planets-with-astra/'
+  },
+
+  'cohere-ai-readiness': {
+    date:         "November 23, 2026",
+    title:        "Cohere proposes a seven-dimension assessment to tell whether a company is ready for AI",
+    excerpt:      "A checklist scored 0 to 5 on strategy, skills, infrastructure, governance, data, change and use cases.",
+    body:         "On November 23, 2026 Cohere published a guide to assessing companies' \"AI readiness\", organized in seven dimensions: strategy and leadership, technical AI skills, technology and infrastructure, governance, risk and compliance, data, organizational change, and use case discovery. Each dimension is self-assessed with a score from 0 to 5 using a downloadable checklist.\n\nThe article cites an IDC survey saying only 13% of leaders are very aware of the concept of sovereign AI, and a Gartner survey saying 80% of CEOs expect AI to force high or medium changes to their operational capabilities.\n\nIt is commercially oriented content, and the IDC and Gartner figures are as reported by the article, without checking against the original sources.",
+    badge:        "Guide",
+    source_label: 'Source:',
+    source_name:  "Cohere",
+    source_url:   'https://cohere.com/blog/ai-readiness-assessment'
+  },
+
+  'openai-performance-factory': {
+    date:         "November 19, 2026",
+    title:        "OpenAI: the Performance Factory finds and fixes ChatGPT speed regressions on its own",
+    excerpt:      "In just over three months it traced more than 1,700 investigations and found the cause in more than 600 cases.",
+    body:         "On November 19, 2026 OpenAI described the Performance Factory, an automated Codex-based system that finds and fixes ChatGPT performance regressions. It has four parts: a task service with configurable workflows, a dispatch loop, Codex in the cloud, and subscriptions that wake the agents.\n\nThe first workflow, dedicated to regressions, traced more than 1,700 investigations in just over three months and identified the cause in over 600 cases, about 17 automated investigations a day. In a manual review of 100 root-cause hypotheses, 70% were judged accurate and 30% needed further refinement.\n\nThe figures are those stated by OpenAI.",
+    badge:        "Engineering",
+    source_label: 'Source:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/'
+  },
+
+  'google-genie-4': {
+    date:         "November 18, 2026",
+    title:        "Google releases Genie 4, the Project Genie world model, to Ultra subscribers",
+    excerpt:      "The environment can be edited in real time with text prompts and there is native audio; exploration grows to 3 minutes.",
+    body:         "On November 18, 2026 Google released a new Project Genie experiment with the Genie 4 world model, available to eligible Google AI Ultra subscribers through labs.google/projectgenie.\n\nGenie 4 lets you edit the environment in real time with text prompts (weather, characters, action) and adds native real-time audio. Genie 3's tools are also updated: exploration up to 3 minutes per generation (previously 60 seconds), world chaining and grounding on 360-degree panoramas. For Google AI Pro subscribers the page only mentions a waitlist and gives no prices.\n\nThe features are those described by Google.",
+    badge:        "Model",
+    source_label: 'Source:',
+    source_name:  "Google",
+    source_url:   'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/'
+  },
+
   'anthropic-ant-below-ipo': {
     date:         "November 24, 2026",
     title:        "Anthropic falls below its IPO price, but analysts stay positive",

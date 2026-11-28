@@ -119,6 +119,50 @@ window.GL.newsStrings['it'] = {
     source_url:   'https://www.anthropic.com/news/ipo-close'
   },
 
+  'openai-astra-exoplanets': {
+    date:         "24 novembre 2026",
+    title:        "OpenAI: due astrofili cercano esopianeti con Codex e Astra nei dati dei telescopi pubblici",
+    excerpt:      "Dai dati Kepler più di 200 segnali, dieci di pianeti già confermati; su 19 milioni di stelle 49 candidati al primo passaggio.",
+    body:         "Il 24 novembre 2026 OpenAI ha raccontato come due astronomi amatoriali abbiano usato Codex e Astra per cercare pianeti nei dati di telescopi pubblici. Kevin Bond ha analizzato circa 100.000 stelle del telescopio Kepler: la ricerca ha segnalato più di 200 segnali, tra cui 10 di pianeti già confermati. Due stelle si distinguono: KIC 5689121, con un calo di luminosità ogni 13,8 giorni (pianeta forse di circa 2,4 volte il diametro terrestre), e KIC 6691030, con un calo ogni 4,8 giorni (pianeta più piccolo di Nettuno).\n\nEthan Byrd ha analizzato i dati di circa 19 milioni di stelle: il primo passaggio ha prodotto 49 candidati e uno dei più forti è stato inviato ai ricercatori della missione TESS. Un astronomo del SETI Institute ha ritrovato in modo indipendente due dei segnali di Bond.\n\nSono segnali candidati, non pianeti confermati.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/searching-for-distant-planets-with-astra/'
+  },
+
+  'cohere-ai-readiness': {
+    date:         "23 novembre 2026",
+    title:        "Cohere propone una valutazione in sette dimensioni per capire se un'azienda è pronta all'AI",
+    excerpt:      "Una checklist con punteggio da 0 a 5 su strategia, competenze, infrastruttura, governance, dati, cambiamento e casi d'uso.",
+    body:         "Il 23 novembre 2026 Cohere ha pubblicato una guida per valutare la «AI readiness» delle aziende, articolata in sette dimensioni: strategia e leadership, competenze tecniche sull'AI, tecnologia e infrastruttura, governance, rischio e conformità, dati, cambiamento organizzativo e individuazione dei casi d'uso. Ogni dimensione va auto-valutata con un punteggio da 0 a 5 tramite una checklist scaricabile.\n\nL'articolo cita un'indagine IDC secondo cui solo il 13% dei leader è molto consapevole del concetto di AI sovrana e un sondaggio Gartner secondo cui l'80% dei CEO prevede che l'AI imporrà cambiamenti alti o medi alle proprie capacità operative.\n\nÈ un contenuto di taglio commerciale e i dati IDC e Gartner sono riportati dall'articolo, senza verifica alla fonte originale.",
+    badge:        "Guida",
+    source_label: 'Fonte:',
+    source_name:  "Cohere",
+    source_url:   'https://cohere.com/blog/ai-readiness-assessment'
+  },
+
+  'openai-performance-factory': {
+    date:         "19 novembre 2026",
+    title:        "OpenAI: il Performance Factory trova e corregge da solo le regressioni di velocità di ChatGPT",
+    excerpt:      "In poco più di tre mesi ha tracciato oltre 1.700 indagini e individuato la causa in più di 600 casi.",
+    body:         "Il 19 novembre 2026 OpenAI ha descritto il Performance Factory, un sistema automatizzato basato su Codex che trova e corregge le regressioni di prestazioni di ChatGPT. È composto da quattro parti: un task service con workflow configurabili, un dispatch loop, Codex in cloud e subscription che risvegliano gli agenti.\n\nIl primo workflow, dedicato alle regressioni, in poco più di tre mesi ha tracciato più di 1.700 indagini e identificato la causa in oltre 600 casi, circa 17 indagini automatiche al giorno. In una revisione manuale di 100 ipotesi sulla causa, il 70% è stato giudicato accurato e il 30% richiedeva ulteriori affinamenti.\n\nI numeri sono quelli dichiarati da OpenAI.",
+    badge:        "Ingegneria",
+    source_label: 'Fonte:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/'
+  },
+
+  'google-genie-4': {
+    date:         "18 novembre 2026",
+    title:        "Google rilascia Genie 4, il modello mondo di Project Genie, agli abbonati Ultra",
+    excerpt:      "L'ambiente si modifica in tempo reale con prompt testuali e c'è l'audio nativo; l'esplorazione sale a 3 minuti.",
+    body:         "Il 18 novembre 2026 Google ha rilasciato un nuovo esperimento di Project Genie con il modello mondo Genie 4, disponibile agli abbonati Google AI Ultra idonei tramite labs.google/projectgenie.\n\nGenie 4 permette di modificare l'ambiente in tempo reale con prompt testuali (meteo, personaggi, azione) e aggiunge l'audio nativo in tempo reale. Vengono aggiornati anche gli strumenti di Genie 3: esplorazione fino a 3 minuti per generazione (prima 60 secondi), concatenazione di mondi e grounding su panorami a 360 gradi. Per gli abbonati Google AI Pro la pagina indica solo una lista d'attesa e non riporta prezzi.\n\nLe funzioni sono quelle descritte da Google.",
+    badge:        "Modello",
+    source_label: 'Fonte:',
+    source_name:  "Google",
+    source_url:   'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/'
+  },
+
   'anthropic-ant-below-ipo': {
     date:         "24 novembre 2026",
     title:        "Anthropic scende sotto il prezzo dell'IPO, ma gli analisti restano positivi",
