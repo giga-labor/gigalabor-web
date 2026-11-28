@@ -42,6 +42,83 @@ window.GL.newsStrings['it'] = {
     source_url:   'https://play.google.com/store/apps/details?id=app.bloom.relazioni'
   },
 
+  'deepmind-mass-spec-skills': {
+    date:         "25 novembre 2026",
+    title:        "DeepMind: con Mass Spec Skills l'AI identifica molecole con una precisione del 97% nel test",
+    excerpt:      "Su 100 composti, con accesso a internet e alle skills l'identificazione esatta arriva a circa il 97%; senza, resta sotto il 4%.",
+    body:         "Il 25 novembre 2026 Google DeepMind ha presentato Mass Spec Skills, che abbina il ragionamento chimico di Gemini a strumenti di spettrometria di massa e a database chimici pubblici dentro Google Antigravity.\n\nIn un benchmark su 100 composti, Antigravity con accesso a internet e skills ha identificato la molecola esatta in circa il 97% dei tentativi con tutti e tre i modelli provati (Gemini 3.8 Flash, Gemini 4 Argon e Gemini 4 Carbon); senza internet né skills l'accuratezza è rimasta sotto il 4%. Le skills riducono anche i token generati per tentativo, di circa 4 volte su Flash. L'azienda offre per sei mesi il livello d'uso più alto a 10.000 scienziati, con selezione.\n\nI dati sono quelli del test pubblicato da DeepMind.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/'
+  },
+
+  'openai-gpt6-protein-design': {
+    date:         "24 novembre 2026",
+    title:        "OpenAI: i modelli GPT-6 progettano proteine usando solo ragionamento e codice",
+    excerpt:      "In un test di laboratorio 35 minibinder su 322 (10,9%) si sono legati ai bersagli; il processo usa ancora modelli specializzati per filtrare.",
+    body:         "Il 24 novembre 2026 OpenAI ha pubblicato i risultati di un test sulla progettazione di proteine con la famiglia GPT-6, che secondo l'azienda genera strutture e sequenze usando solo ragionamento e codice, senza modelli biologici specializzati per la generazione.\n\nCon il partner Onava sono stati testati in laboratorio 322 minibinder contro 5 bersagli: 35 (10,9%) hanno mostrato legame. Tra le cifre, 85% per MDM2 (75 su 88) e 66% per frammenti di anticorpi (179 su 272). La pagina ammette che il processo si appoggia ancora a modelli specializzati per filtrare i candidati.\n\nSono risultati dichiarati da OpenAI e dal suo partner.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/'
+  },
+
+  'openai-cisco-shirudo': {
+    date:         "23 novembre 2026",
+    title:        "OpenAI e Cisco presentano Shirudo, uno scudo open source per i sistemi Linux in attesa delle patch",
+    excerpt:      "Un runtime basato su eBPF blocca gli exploit su sistemi in esecuzione, senza riavvio.",
+    body:         "Il 23 novembre 2026 OpenAI e Cisco hanno presentato Shirudo, un runtime open source basato su eBPF che protegge i sistemi Linux in esecuzione senza bisogno di riavvio, mentre si attende la patch ufficiale. Il codice è rilasciato con licenza BSD a 2 clausole.\n\nIn un test controllato, uno «shield» generato con Codex ha bloccato un tentativo di exploit Java4Shell contro un servizio Elasticsearch in esecuzione. La pagina di OpenAI indica un webinar tecnico il 15 dicembre.\n\nIl risultato viene da un test dell'azienda stessa, senza una verifica indipendente.",
+    badge:        "Sicurezza",
+    source_label: 'Fonte:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/introducing-shirudo/'
+  },
+
+  'deepmind-quantum-agents-lean': {
+    date:         "23 novembre 2026",
+    title:        "DeepMind: agenti Gemini 4 e verifica formale per algoritmi quantistici più efficienti",
+    excerpt:      "Per un circuito legato alla fusione il costo di calcolo scende di 11,8 volte; ogni risultato è verificato con Lean.",
+    body:         "Il 23 novembre 2026 Google DeepMind ha descritto come team di agenti basati su Gemini 4 abbiano migliorato diversi algoritmi quantistici, verificando ogni risultato con il prover formale Lean.\n\nPer un circuito legato al confinamento inerziale per la fusione il costo di calcolo si riduce di 11,8 volte e la memoria scende da 5.650 a 4.338 qubit corretti dagli errori; per Cytochrome P450 il miglioramento è di 2,5 volte, con memoria da 481 a 333 qubit. Riportati anche uno speedup di 2,57 volte per un'implementazione dell'algoritmo di Grover e di 290 volte per arcsin. La libreria Lean è open source su GitHub.\n\nI risultati sono quelli dichiarati da DeepMind.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/'
+  },
+
+  'openai-perplexity-intelligence': {
+    date:         "22 novembre 2026",
+    title:        "OpenAI propone la perplexity come misura comune dei progressi e dei limiti di sicurezza",
+    excerpt:      "Il capo scienziato Jakub Pachocki invita i laboratori a confrontarsi su una metrica condivisa e a fissare limiti comuni.",
+    body:         "Il 22 novembre 2026 Jakub Pachocki, Chief Scientist di OpenAI, ha pubblicato «Perplexity and Intelligence», in cui propone la perplexity (o cross-entropy loss) come metrica condivisa per confrontare i progressi dei laboratori e per fissare standard di sicurezza.\n\nOpenAI pubblica le proprie misure interne: log-perplexity circa 0,99 per GPT-3.5, circa 0,91 per GPT-4 e sotto 0,8 per i modelli attuali, per i quali dice che sono emerse capacità in cybersecurity e matematica. Pachocki propone limiti comuni tra i laboratori e indica una finestra tra 0,68 e 0,7 per le prossime capacità.\n\nÈ una proposta dell'azienda, non uno standard condiviso.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/perplexity-and-intelligence/'
+  },
+
+  'openai-medchembench': {
+    date:         "20 novembre 2026",
+    title:        "OpenAI presenta MedChemBench, un test per l'AI nella chimica farmaceutica",
+    excerpt:      "99 problemi tratti da 117 articoli e brevetti: GPT-6.2 Astra ottiene l'84,5% del punteggio, ma scelta dei composti e proprietà numeriche restano a metà.",
+    body:         "Il 20 novembre 2026 OpenAI ha presentato MedChemBench, un benchmark di 99 problemi tratti da 117 articoli scientifici e brevetti, con 761 strutture molecolari distinte, per misurare quanto l'AI aiuti a individuare candidati farmaci promettenti.\n\nAl livello di ragionamento più alto (xhigh), GPT-6.2 Astra ottiene l'84,5% del punteggio disponibile, GPT-6 Astra l'83,3%, GPT-6.1 Sol l'82,0% e GPT-5.6 Sol il 58,2%. Il risultato migliore è nella ricostruzione delle strutture molecolari (95,4% per Astra), mentre la selezione dei composti e la previsione di proprietà numeriche restano intorno alla metà del punteggio.\n\nI numeri sono quelli pubblicati da OpenAI sul proprio test.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/introducing-medchembench/'
+  },
+
+  'anthropic-ipo-close': {
+    date:         "20 novembre 2026",
+    title:        "Anthropic chiude l'IPO: opzione sulle azioni aggiuntive esercitata, 119,5 miliardi con il collocamento privato",
+    excerpt:      "L'offerta sale a 1,127 miliardi di azioni a 83 dollari; con il collocamento privato contestuale il ricavo lordo è di circa 119,5 miliardi.",
+    body:         "Il 20 novembre 2026 Anthropic ha annunciato la chiusura dell'offerta pubblica iniziale: 1.127.000.000 azioni di Classe A a 83,00 dollari per azione, comprese le 147.000.000 azioni dell'opzione degli underwriter, esercitata per intero. Le contrattazioni al Nasdaq Global Select Market sono iniziate il 19 novembre con il simbolo ANT.\n\nInsieme al collocamento privato contestuale, 313.253.007 azioni di Classe N vendute a sette aziende tra cui AMD, Broadcom, Google, Microsoft, NVIDIA e TSMC, il ricavo lordo complessivo è di circa 119,5 miliardi di dollari.\n\nI dati sono quelli del comunicato dell'azienda.",
+    badge:        "IPO",
+    source_label: 'Fonte:',
+    source_name:  "Anthropic",
+    source_url:   'https://www.anthropic.com/news/ipo-close'
+  },
+
   'anthropic-ant-below-ipo': {
     date:         "24 novembre 2026",
     title:        "Anthropic scende sotto il prezzo dell'IPO, ma gli analisti restano positivi",

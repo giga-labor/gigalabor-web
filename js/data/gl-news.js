@@ -12,6 +12,13 @@ window.GL = window.GL || {};
 window.GL.NEWS = [
   { id: 'site-language-auto',        category: 'platforms', sort_date: '2026-11-28', badge_class: 'badge--active'      },
   { id: 'youtube-channel',           category: 'platforms', sort_date: '2026-11-28', badge_class: 'badge--active'      },
+  { id: 'deepmind-mass-spec-skills', category: 'research', sort_date: '2026-11-25', badge_class: 'badge--active' },
+  { id: 'openai-gpt6-protein-design', category: 'research', sort_date: '2026-11-24', badge_class: 'badge--active' },
+  { id: 'openai-cisco-shirudo', category: 'security', sort_date: '2026-11-23', badge_class: 'badge--active' },
+  { id: 'deepmind-quantum-agents-lean', category: 'research', sort_date: '2026-11-23', badge_class: 'badge--active' },
+  { id: 'openai-perplexity-intelligence', category: 'research', sort_date: '2026-11-22', badge_class: 'badge--active' },
+  { id: 'openai-medchembench', category: 'research', sort_date: '2026-11-20', badge_class: 'badge--active' },
+  { id: 'anthropic-ipo-close', category: 'platforms', sort_date: '2026-11-20', badge_class: 'badge--active' },
   { id: 'anthropic-ant-below-ipo',   category: 'platforms', sort_date: '2026-11-24', badge_class: 'badge--active'      },
   { id: 'bloom-portrait-update',    category: 'platforms', sort_date: '2026-11-23', badge_class: 'badge--active'      },
   { id: 'anthropic-ipo-debut',      category: 'platforms', sort_date: '2026-11-19', badge_class: 'badge--active'      },

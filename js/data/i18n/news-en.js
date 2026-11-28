@@ -42,6 +42,83 @@ window.GL.newsStrings['en'] = {
     source_url:   'https://play.google.com/store/apps/details?id=app.bloom.relazioni'
   },
 
+  'deepmind-mass-spec-skills': {
+    date:         "November 25, 2026",
+    title:        "DeepMind: Mass Spec Skills lets AI identify molecules with 97% accuracy in testing",
+    excerpt:      "On 100 compounds, with internet access and the skills the exact identification reaches about 97%; without them it stays below 4%.",
+    body:         "On November 25, 2026 Google DeepMind introduced Mass Spec Skills, which pairs Gemini's chemical reasoning with mass spectrometry tools and public chemical databases inside Google Antigravity.\n\nIn a benchmark of 100 compounds, Antigravity with internet access and skills identified the exact molecule in about 97% of attempts with all three models tested (Gemini 3.8 Flash, Gemini 4 Argon and Gemini 4 Carbon); without internet or skills accuracy stayed below 4%. The skills also cut the tokens generated per attempt, by about 4 times on Flash. The company is offering the highest usage tier for six months to 10,000 scientists, subject to selection.\n\nThe figures come from the test published by DeepMind.",
+    badge:        "Research",
+    source_label: 'Source:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/'
+  },
+
+  'openai-gpt6-protein-design': {
+    date:         "November 24, 2026",
+    title:        "OpenAI: GPT-6 models design proteins using only reasoning and code",
+    excerpt:      "In a lab test 35 of 322 minibinders (10.9%) bound their targets; the process still uses specialized models for filtering.",
+    body:         "On November 24, 2026 OpenAI published the results of a protein design test with the GPT-6 family, which according to the company generates structures and sequences using only reasoning and code, without specialized biology models for generation.\n\nWith partner Onava, 322 minibinders were tested in the lab against 5 targets: 35 (10.9%) showed binding. Among the figures, 85% for MDM2 (75 of 88) and 66% for antibody fragments (179 of 272). The page admits the process still relies on specialized models to filter candidates.\n\nThese are results stated by OpenAI and its partner.",
+    badge:        "Research",
+    source_label: 'Source:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/'
+  },
+
+  'openai-cisco-shirudo': {
+    date:         "November 23, 2026",
+    title:        "OpenAI and Cisco introduce Shirudo, an open source shield for Linux systems awaiting patches",
+    excerpt:      "An eBPF-based runtime blocks exploits on running systems, without a reboot.",
+    body:         "On November 23, 2026 OpenAI and Cisco introduced Shirudo, an open source eBPF-based runtime that protects running Linux systems without needing a reboot while the official patch is awaited. The code is released under the BSD 2-Clause license.\n\nIn a controlled test, a shield generated with Codex blocked a Java4Shell exploit attempt against a running Elasticsearch service. OpenAI's page mentions a technical webinar on December 15.\n\nThe result comes from the company's own test, without independent verification.",
+    badge:        "Security",
+    source_label: 'Source:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/introducing-shirudo/'
+  },
+
+  'deepmind-quantum-agents-lean': {
+    date:         "November 23, 2026",
+    title:        "DeepMind: Gemini 4 agents and formal verification for more efficient quantum algorithms",
+    excerpt:      "For a fusion-related circuit the compute cost drops 11.8 times; every result is verified with Lean.",
+    body:         "On November 23, 2026 Google DeepMind described how teams of Gemini 4-based agents improved several quantum algorithms, verifying every result with the Lean formal prover.\n\nFor a circuit tied to inertial confinement fusion the compute cost drops 11.8 times and memory falls from 5,650 to 4,338 error-corrected qubits; for Cytochrome P450 the improvement is 2.5 times, with memory from 481 to 333 qubits. A 2.57 times speedup is also reported for an implementation of Grover's algorithm and 290 times for arcsin. The Lean library is open source on GitHub.\n\nThe results are as stated by DeepMind.",
+    badge:        "Research",
+    source_label: 'Source:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/'
+  },
+
+  'openai-perplexity-intelligence': {
+    date:         "November 22, 2026",
+    title:        "OpenAI proposes perplexity as a shared measure of progress and safety limits",
+    excerpt:      "Chief Scientist Jakub Pachocki invites labs to compare on a shared metric and set common limits.",
+    body:         "On November 22, 2026 Jakub Pachocki, OpenAI's Chief Scientist, published \"Perplexity and Intelligence\", proposing perplexity (or cross-entropy loss) as a shared metric to compare labs' progress and to set safety standards.\n\nOpenAI publishes its own internal measurements: log-perplexity about 0.99 for GPT-3.5, about 0.91 for GPT-4 and below 0.8 for current models, in which it says capabilities in cybersecurity and mathematics have emerged. Pachocki proposes common limits across labs and points to a window between 0.68 and 0.7 for the next capabilities.\n\nIt is a proposal by the company, not a shared standard.",
+    badge:        "Research",
+    source_label: 'Source:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/perplexity-and-intelligence/'
+  },
+
+  'openai-medchembench': {
+    date:         "November 20, 2026",
+    title:        "OpenAI introduces MedChemBench, a test for AI in medicinal chemistry",
+    excerpt:      "99 problems drawn from 117 papers and patents: GPT-6.2 Astra scores 84.5%, but compound selection and numeric properties stay around half.",
+    body:         "On November 20, 2026 OpenAI introduced MedChemBench, a benchmark of 99 problems drawn from 117 scientific papers and patents, with 761 distinct molecular structures, to measure how much AI helps identify promising drug candidates.\n\nAt the highest reasoning level (xhigh), GPT-6.2 Astra gets 84.5% of the available credit, GPT-6 Astra 83.3%, GPT-6.1 Sol 82.0% and GPT-5.6 Sol 58.2%. The best result is in reconstructing molecular structures (95.4% for Astra), while compound selection and numeric property prediction stay around half of the credit.\n\nThe figures are those published by OpenAI on its own test.",
+    badge:        "Research",
+    source_label: 'Source:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/introducing-medchembench/'
+  },
+
+  'anthropic-ipo-close': {
+    date:         "November 20, 2026",
+    title:        "Anthropic closes its IPO: option on additional shares exercised, $119.5 billion with the private placement",
+    excerpt:      "The offering rises to 1.127 billion shares at $83; with the concurrent private placement the gross proceeds are about $119.5 billion.",
+    body:         "On November 20, 2026 Anthropic announced the closing of its initial public offering: 1,127,000,000 Class A shares at $83.00 per share, including the 147,000,000 shares of the underwriters' option, exercised in full. Trading on the Nasdaq Global Select Market began on November 19 under the symbol ANT.\n\nTogether with the concurrent private placement, 313,253,007 Class N shares sold to seven companies including AMD, Broadcom, Google, Microsoft, NVIDIA and TSMC, total gross proceeds are about $119.5 billion.\n\nThe figures are those in the company's announcement.",
+    badge:        "IPO",
+    source_label: 'Source:',
+    source_name:  "Anthropic",
+    source_url:   'https://www.anthropic.com/news/ipo-close'
+  },
+
   'anthropic-ant-below-ipo': {
     date:         "November 24, 2026",
     title:        "Anthropic falls below its IPO price, but analysts stay positive",
