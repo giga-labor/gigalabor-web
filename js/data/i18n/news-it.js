@@ -163,6 +163,61 @@ window.GL.newsStrings['it'] = {
     source_url:   'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/'
   },
 
+  'deepmind-weather-datasets': {
+    date:         "13 novembre 2026",
+    title:        "DeepMind apre i dataset dei suoi modelli meteo: SatWeave e PARDIG",
+    excerpt:      "Un mosaico satellitare globale aggiornato ogni ora e un dataset di precipitazioni a 15 minuti, disponibili su Google Cloud.",
+    body:         "Il 13 novembre 2026 Google DeepMind ha rilasciato due dataset aperti usati per i suoi modelli meteo. SatWeave è un mosaico globale di immagini da satelliti geostazionari con 17 canali, aggiornato ogni ora. PARDIG è un dataset di precipitazioni con risoluzione di 15 minuti e circa 10 chilometri e una latenza media di circa 5 ore.\n\nSecondo la pagina, PARDIG migliora di oltre il 30% la rilevazione oraria delle precipitazioni leggere e moderate rispetto a IMERG-Final. Gli archivi storici di PARDIG vanno dal 1999 al 2026; i dati sono su Google Cloud Storage e i cataloghi PARDIG su Google Earth Engine.\n\nLe prestazioni sono quelle dichiarate da DeepMind.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/'
+  },
+
+  'deepmind-alphagenome-2': {
+    date:         "11 novembre 2026",
+    title:        "DeepMind presenta AlphaGenome 2: come le cellule leggono il DNA, per capire meglio le malattie",
+    excerpt:      "Il modello prevede l'effetto delle varianti del DNA su specifici tipi di cellula e trova circa il doppio di varianti causali del precedente.",
+    body:         "L'11 novembre 2026 Google DeepMind ha presentato AlphaGenome 2, un modello condizionale che prevede l'effetto delle varianti del DNA su specifici tipi di cellula. È stato addestrato su oltre 100 milioni di profili di singole cellule in 68 tessuti.\n\nNel dataset TenK10K individua circa il doppio di varianti causali rispetto al modello precedente (30% contro 16%). È disponibile per uso non commerciale tramite l'API di AlphaGenome e in anteprima privata per uso commerciale tramite Google Cloud.\n\nI risultati sono quelli dichiarati da DeepMind.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/'
+  },
+
+  'deepmind-gemini-robotics-2-5': {
+    date:         "10 novembre 2026",
+    title:        "DeepMind presenta Gemini Robotics 2.5, il modello per la destrezza dei robot nel mondo reale",
+    excerpt:      "Un modello visione-linguaggio-azione provato su oltre 200 compiti; 96% di successo in un pilota con Apptronik e Mercedes-Benz.",
+    body:         "Il 10 novembre 2026 Google DeepMind ha presentato Gemini Robotics 2.5, un modello visione-linguaggio-azione (VLA) per la destrezza dei robot nel mondo reale, provato su oltre 200 compiti.\n\nIn un pilota con Apptronik (robot Apollo 2) e Mercedes-Benz il modello ha raggiunto un tasso di successo del 96%. È in distribuzione ai partner della robotica.\n\nI risultati sono quelli dichiarati da DeepMind.",
+    badge:        "Modello",
+    source_label: 'Fonte:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/'
+  },
+
+  'google-gemini-omni-1-2-flash': {
+    date:         "5 novembre 2026",
+    title:        "Google rilascia Gemini Omni 1.2 Flash: video fino a 15 secondi e prezzo ridotto del 30%",
+    excerpt:      "Il modello genera e modifica video fino a 15 secondi, contro i 10 di Omni 1.1, a 0,07 dollari al secondo in 720p.",
+    body:         "Il 5 novembre 2026 Google ha reso generalmente disponibile Gemini Omni 1.2 Flash su Gemini API e Google Cloud. Il modello genera e modifica video in modo nativo fino a 15 secondi, contro i 10 di Omni 1.1; la durata si imposta a passi di 1 secondo da 3 a 15. Il prezzo scende del 30% rispetto a Omni 1.1: la pagina indica 0,07 dollari al secondo per video a 720p.\n\nSono previsti editing conversazionale in più passaggi e una migliore aderenza ai riferimenti (immagini, clip di movimento fino a 3 secondi, audio). Il modello è disponibile in Gemini API, Google Cloud (con Provisioned Throughput), Flow, Google Vids (15 secondi senza costi aggiuntivi con un account Google o Workspace), Google Ads e, in distribuzione, nell'app Gemini per gli abbonati Google AI Ultra. Gli output portano il watermark SynthID.\n\nLe caratteristiche sono quelle descritte da Google.",
+    badge:        "Modello",
+    source_label: 'Fonte:',
+    source_name:  "Google",
+    source_url:   'https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/'
+  },
+
+  'deepmind-cheminformatics-skills': {
+    date:         "3 novembre 2026",
+    title:        "DeepMind: le Cheminformatics Skills portano la chimica computazionale in Google Antigravity",
+    excerpt:      "Costruite su RDKit con connettori a ChEMBL e PubChem; Google offre a 10.000 scienziati sei mesi del livello d'uso più alto.",
+    body:         "Il 3 novembre 2026 Google DeepMind ha presentato le Cheminformatics Skills per Google Antigravity, costruite su RDKit con connettori a ChEMBL e PubChem. Nell'esempio su crizotinib e lorlatinib, l'agente recupera migliaia di composti dalla letteratura e il pannello ne mostra 568 selezionati; la pagina afferma che la progettazione di macrocicli con vie di sintesi richiede «in just an hour», cioè circa un'ora.\n\nLe skill sono disponibili nell'app Antigravity con il plugin Science; per gli utenti Enterprise tramite «Use Business Account». Google offre a 10.000 scienziati il livello d'uso più alto per sei mesi senza costi, con domande aperte tramite modulo.\n\nLe prestazioni sono quelle dichiarate da Google.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/'
+  },
+
   'anthropic-ant-below-ipo': {
     date:         "24 novembre 2026",
     title:        "Anthropic scende sotto il prezzo dell'IPO, ma gli analisti restano positivi",

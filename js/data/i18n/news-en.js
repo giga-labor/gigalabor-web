@@ -163,6 +163,61 @@ window.GL.newsStrings['en'] = {
     source_url:   'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/'
   },
 
+  'deepmind-weather-datasets': {
+    date:         "November 13, 2026",
+    title:        "DeepMind opens the datasets behind its weather models: SatWeave and PARDIG",
+    excerpt:      "A global satellite mosaic updated hourly and a 15-minute precipitation dataset, available on Google Cloud.",
+    body:         "On November 13, 2026 Google DeepMind released two open datasets used for its weather models. SatWeave is a global mosaic of geostationary satellite imagery with 17 channels, updated hourly. PARDIG is a precipitation dataset at 15-minute and roughly 10-kilometer resolution, with a mean latency of about 5 hours.\n\nAccording to the page, PARDIG improves hourly detection of light-to-moderate precipitation by more than 30% over IMERG-Final. PARDIG's historical archives run from 1999 to 2026; the data is on Google Cloud Storage and the PARDIG catalogs are on Google Earth Engine.\n\nThe performance figures are those stated by DeepMind.",
+    badge:        "Research",
+    source_label: 'Source:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/'
+  },
+
+  'deepmind-alphagenome-2': {
+    date:         "November 11, 2026",
+    title:        "DeepMind introduces AlphaGenome 2: how cells read DNA, to better understand disease",
+    excerpt:      "The model predicts the effect of DNA variants on specific cell types and finds about twice as many causal variants as its predecessor.",
+    body:         "On November 11, 2026 Google DeepMind introduced AlphaGenome 2, a conditional model that predicts the effect of DNA variants on specific cell types. It was trained on more than 100 million single-cell profiles across 68 tissues.\n\nOn the TenK10K dataset it identifies about twice as many causal variants as the previous model (30% versus 16%). It is available for non-commercial use through the AlphaGenome API and in private preview for commercial use through Google Cloud.\n\nThe results are as stated by DeepMind.",
+    badge:        "Research",
+    source_label: 'Source:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/'
+  },
+
+  'deepmind-gemini-robotics-2-5': {
+    date:         "November 10, 2026",
+    title:        "DeepMind introduces Gemini Robotics 2.5, the model for real-world robot dexterity",
+    excerpt:      "A vision-language-action model tested on more than 200 tasks; 96% success in a pilot with Apptronik and Mercedes-Benz.",
+    body:         "On November 10, 2026 Google DeepMind introduced Gemini Robotics 2.5, a vision-language-action (VLA) model for real-world robot dexterity, tested on more than 200 tasks.\n\nIn a pilot with Apptronik (Apollo 2 robot) and Mercedes-Benz the model reached a 96% success rate. It is rolling out to robotics partners.\n\nThe results are as stated by DeepMind.",
+    badge:        "Model",
+    source_label: 'Source:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/'
+  },
+
+  'google-gemini-omni-1-2-flash': {
+    date:         "November 5, 2026",
+    title:        "Google releases Gemini Omni 1.2 Flash: videos up to 15 seconds and a 30% lower price",
+    excerpt:      "The model generates and edits video up to 15 seconds, versus 10 for Omni 1.1, at $0.07 per second at 720p.",
+    body:         "On November 5, 2026 Google made Gemini Omni 1.2 Flash generally available on the Gemini API and Google Cloud. The model natively generates and edits video up to 15 seconds, versus 10 for Omni 1.1; the duration is set in 1-second steps from 3 to 15. The price drops 30% compared with Omni 1.1: the page lists $0.07 per second for 720p video.\n\nConversational multi-turn editing and better adherence to references (images, motion clips up to 3 seconds, audio) are included. The model is available in the Gemini API, Google Cloud (with Provisioned Throughput), Flow, Google Vids (15 seconds at no extra cost with a Google or Workspace account), Google Ads and, rolling out, in the Gemini app for Google AI Ultra subscribers. Outputs carry the SynthID watermark.\n\nThe features are those described by Google.",
+    badge:        "Model",
+    source_label: 'Source:',
+    source_name:  "Google",
+    source_url:   'https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/'
+  },
+
+  'deepmind-cheminformatics-skills': {
+    date:         "November 3, 2026",
+    title:        "DeepMind: Cheminformatics Skills bring computational chemistry to Google Antigravity",
+    excerpt:      "Built on RDKit with connectors to ChEMBL and PubChem; Google offers 10,000 scientists six months of the highest usage tier.",
+    body:         "On November 3, 2026 Google DeepMind introduced Cheminformatics Skills for Google Antigravity, built on RDKit with connectors to ChEMBL and PubChem. In the example on crizotinib and lorlatinib, the agent retrieves thousands of compounds from the literature and the dashboard shows 568 curated ones; the page states that designing macrocycles with synthesis routes takes \"just an hour\".\n\nThe skills are available in the Antigravity app with the Science plugin; for Enterprise users through \"Use Business Account\". Google offers 10,000 scientists the highest usage tier for six months at no cost, with applications open through a form.\n\nThe performance claims are those stated by Google.",
+    badge:        "Research",
+    source_label: 'Source:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/'
+  },
+
   'anthropic-ant-below-ipo': {
     date:         "November 24, 2026",
     title:        "Anthropic falls below its IPO price, but analysts stay positive",
