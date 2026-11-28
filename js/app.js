@@ -1993,7 +1993,17 @@
       paint();
     }
 
-    function audible() { return !!ctx && ctx.state === 'running' && pref === 'on'; }
+    function audible() { return !!ctx && ctx.state === 'running' && pref === 'on' && !held; }
+
+    /* un altro audio (es. un video YouTube) sta suonando: il sottofondo tace senza
+       cambiare la preferenza salvata, e torna quando quell'audio finisce */
+    var held = false;
+    function hold(on) {
+      on = !!on;
+      if (held === on) return;
+      held = on;
+      ensure();
+    }
 
     /* documenti serviti: il proprio e, in navigazione continua, quello nel riquadro */
     function docs() {
@@ -2003,6 +2013,8 @@
     }
 
     function onState() {
+      /* il browser completa il resume() anche dopo il blocco: qui non si riaccende */
+      if (held) { wasOn = false; ensure(); return; }
       var on = audible() && !document.hidden;
       if (on) {
         if (!wasOn) rain(ctx.currentTime + 0.05);
@@ -2017,7 +2029,7 @@
 
     /* porta l'audio dove deve stare: acceso se voluto e la scheda e visibile */
     function ensure() {
-      var wanted = pref === 'on' && !document.hidden;
+      var wanted = pref === 'on' && !document.hidden && !held;
       clearTimeout(stopTimer);
       if (wanted) {
         if (!ctx && !build()) return;
@@ -2150,7 +2162,9 @@
       var host = null;
       try { if (window.parent !== window) host = window.parent.__glAudioHost; } catch (e) {}
       if (host) { host.attach(document); return; }
-      window.__glAudioHost = { attach: attach };
+      window.__glAudioHost = { attach: attach, hold: hold, state: function () {
+        return { held: held, pref: pref, ctx: ctx ? ctx.state : null, gain: master ? Math.round(master.gain.value * 1000) / 1000 : null };
+      } };
 
       try {
         if (localStorage.getItem(STORE_KEY) === 'off') pref = 'off';
