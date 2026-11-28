@@ -42,6 +42,17 @@ window.GL.newsStrings['it'] = {
     source_url:   'https://play.google.com/store/apps/details?id=app.bloom.relazioni'
   },
 
+  'anthropic-ant-below-ipo': {
+    date:         "24 novembre 2026",
+    title:        "Anthropic scende sotto il prezzo dell'IPO, ma gli analisti restano positivi",
+    excerpt:      "Il 24 novembre il titolo ANT ha perso il 6,5% chiudendo sotto gli 83 dollari dell'offerta. Tre banche hanno avviato la copertura con giudizi positivi.",
+    body:         "Il 24 novembre 2026 le azioni di Anthropic (ANT) hanno perso il 6,5% e hanno chiuso sotto gli 83 dollari fissati per l'offerta pubblica, dopo essere partite il 19 novembre da 111,50 dollari. Secondo CNBC il calo si inserisce in una giornata difficile per il settore: ribassi dei titoli dei chip e dei fornitori di capacità di calcolo, dubbi sulla sostenibilità degli investimenti da migliaia di miliardi in infrastrutture per l'AI e turbolenze intorno a Nvidia.\n\nL'offerta ha raccolto 81,3 miliardi di dollari, la più grande quotazione di sempre. Secondo l'articolo la domanda era molto superiore alle azioni disponibili, ma circa metà degli investitori istituzionali che avevano ordinato non ha ottenuto titoli e non sembra avere fretta di comprare sul mercato.\n\nIn questi giorni diverse banche hanno avviato la copertura del titolo con giudizi positivi: Canaccord Genuity con «Buy» e prezzo obiettivo a 135 dollari, Wedbush con «Outperform» e 120 dollari, Oppenheimer con «Outperform» e 150 dollari. Canaccord segnala però rischi «insolitamente elevati», in particolare sugli impegni per le infrastrutture.\n\nSono dati di borsa e valutazioni di analisti riportati dalla stampa, non consigli di investimento: per i numeri esatti valgono i dati di mercato.",
+    badge:        "IPO",
+    source_label: 'Fonte:',
+    source_name:  "CNBC",
+    source_url:   'https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html'
+  },
+
   'anthropic-ipo-debut': {
     date:         "19 novembre 2026",
     title:        "Anthropic debutta al Nasdaq: prezzo a 83 dollari, sopra la forchetta",

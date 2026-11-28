@@ -42,6 +42,17 @@ window.GL.newsStrings['en'] = {
     source_url:   'https://play.google.com/store/apps/details?id=app.bloom.relazioni'
   },
 
+  'anthropic-ant-below-ipo': {
+    date:         "November 24, 2026",
+    title:        "Anthropic falls below its IPO price, but analysts stay positive",
+    excerpt:      "On November 24 the ANT stock lost 6.5% and closed below the $83 offer price. Three banks started coverage with positive ratings.",
+    body:         "On November 24, 2026 Anthropic shares (ANT) lost 6.5% and closed below the $83 set for the public offering, after starting trading on November 19 at $111.50. According to CNBC the drop came on a difficult day for the sector: falling chip stocks and compute-capacity providers, doubts about the sustainability of trillion-dollar AI infrastructure spending, and turbulence around Nvidia.\n\nThe offering raised $81.3 billion, the largest listing ever. According to the article demand far exceeded the shares available, but about half of the institutional investors who had placed orders received no shares and do not seem in a hurry to buy on the market.\n\nSeveral banks have started coverage of the stock with positive ratings: Canaccord Genuity with \"Buy\" and a $135 price target, Wedbush with \"Outperform\" and $120, Oppenheimer with \"Outperform\" and $150. Canaccord does flag \"unusually high\" risks, particularly around infrastructure commitments.\n\nThese are market data and analyst opinions reported by the press, not investment advice: for exact numbers rely on market data.",
+    badge:        "IPO",
+    source_label: 'Source:',
+    source_name:  "CNBC",
+    source_url:   'https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html'
+  },
+
   'anthropic-ipo-debut': {
     date:         "November 19, 2026",
     title:        "Anthropic debuts on Nasdaq: priced at $83, above the range",
