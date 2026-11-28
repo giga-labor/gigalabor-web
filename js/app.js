@@ -162,10 +162,23 @@
       return get(_strings, key) !== null ? get(_strings, key) : key;
     }
 
+    /* lingua del browser: la prima tra quelle preferite che il sito supporta
+       (italiano -> it, qualsiasi altra lingua -> en) */
+    function detectLang() {
+      var prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
+      var first = String(prefs[0] || '').toLowerCase().split('-')[0];
+      if (!first) return CFG.defaultLang;
+      return _available.indexOf(first) !== -1 ? first : (_available.indexOf('en') !== -1 ? 'en' : CFG.defaultLang);
+    }
+
     function init() {
       var saved;
       try { saved = localStorage.getItem(CFG.storageKeys.lang); } catch(e) {}
-      setLang(saved || CFG.defaultLang);
+      if (saved) { setLang(saved); return; }
+      /* prima visita: lingua del browser; non viene salvata, cosi segue il browser finche
+         il visitatore non sceglie con il pulsante IT/EN (quella scelta si ricorda) */
+      setLang(detectLang());
+      try { localStorage.removeItem(CFG.storageKeys.lang); } catch(e) {}
     }
 
     return {

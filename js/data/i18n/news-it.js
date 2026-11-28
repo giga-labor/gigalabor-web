@@ -9,11 +9,22 @@ window.GL.newsStrings = window.GL.newsStrings || {};
 
 window.GL.newsStrings['it'] = {
 
+  'site-language-auto': {
+    date:         "28 novembre 2026",
+    title:        "Il sito ora si apre nella tua lingua",
+    excerpt:      "Alla prima visita GiGa Labor legge la lingua del browser e mostra italiano o inglese di conseguenza.",
+    body:         "Alla prima visita il sito legge la lingua impostata nel browser: se è l'italiano mostra l'italiano, in tutti gli altri casi l'inglese. Non vengono usati la posizione né servizi esterni.\n\nLa scelta fatta con il pulsante IT/EN ha sempre la precedenza e viene ricordata sul tuo dispositivo.",
+    badge:        "Novità",
+    source_label: 'Fonte:',
+    source_name:  "GiGa Labor",
+    source_url:   'https://giga-labor.github.io/gigalabor-web/'
+  },
+
   'youtube-channel': {
-    date:         "24 novembre 2026",
-    title:        "GiGa Labor ha un canale YouTube",
-    excerpt:      "È nato il canale ufficiale: video e tutorial dei progetti, a partire da Bloom, con la guida passo passo dall'esportazione della chat alla lettura del risultato.",
-    body:         "Da oggi GiGa Labor ha il suo canale YouTube, @gigalabor. Ci finiranno i video dei progetti: come si installano, come si usano e cosa c'è sotto il cofano.\n\nIl primo video è dedicato a Bloom: mostra l'installazione da Google Play, l'esportazione della chat da WhatsApp, la scelta del legame e la lettura del risultato, fino alla parte sulla privacy. La chat mostrata è inventata e la voce narrante è sintetica.\n\nIl link al canale è anche nel piè di pagina del sito e nella pagina Contatti.",
+    date:         "28 novembre 2026",
+    title:        "Il canale YouTube ha una pagina sul sito: video dei progetti e musica con l'AI",
+    excerpt:      "La nuova pagina YouTube raccoglie i video di software e app e la musica creata con l'intelligenza artificiale, in due aree separate.",
+    body:         "GiGa Labor ha il suo canale YouTube, @gigalabor, e da oggi anche una pagina dedicata sul sito, raggiungibile dalla voce YouTube del menu.\n\nLa pagina ha due aree. «Software e app» raccoglie i video dei progetti: per ora lo short di Bloom, che mostra come cambia nel tempo la chat tra due persone. «Musica» è dedicata ai brani creati con l'intelligenza artificiale: il primo è I Am Enough (And so are you), con il suo lyric video ufficiale.\n\nI video si guardano senza uscire dal sito e si caricano solo quando premi Riproduci: finché non lo fai, il sito non contatta YouTube. Mentre un video suona, la musica di sottofondo del sito si ferma e riparte quando il video finisce.\n\nIl link al canale è anche nel piè di pagina del sito e nella pagina Contatti.",
     badge:        "Novità",
     source_label: 'Fonte:',
     source_name:  "YouTube · GiGa Labor",

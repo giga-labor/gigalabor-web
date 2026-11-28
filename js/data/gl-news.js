@@ -10,7 +10,8 @@
 window.GL = window.GL || {};
 
 window.GL.NEWS = [
-  { id: 'youtube-channel',           category: 'platforms', sort_date: '2026-11-24', badge_class: 'badge--active'      },
+  { id: 'site-language-auto',        category: 'platforms', sort_date: '2026-11-28', badge_class: 'badge--active'      },
+  { id: 'youtube-channel',           category: 'platforms', sort_date: '2026-11-28', badge_class: 'badge--active'      },
   { id: 'bloom-portrait-update',    category: 'platforms', sort_date: '2026-11-23', badge_class: 'badge--active'      },
   { id: 'anthropic-ipo-debut',      category: 'platforms', sort_date: '2026-11-19', badge_class: 'badge--active'      },
   { id: 'gemini-4-neon',            category: 'models',    sort_date: '2026-11-18', badge_class: 'badge--active'      },
