@@ -205,9 +205,9 @@ window.GL.i18n.en = {
       "name": "iARGOS",
       "domain": "",
       "category": "Automation & Backend",
-      "short": "Intelligent operational agent for backend automation, monitoring and orchestration.",
-      "description": "iARGOS is an autonomous operational agent designed for backend process automation, system monitoring, task orchestration and integration with external services. Modular and extensible.",
-      "status": "development",
+      "short": "iARGOS 3 SECC: the automation that manages the SECC site after every draw, with rules, checks and a pause.",
+      "description": "iARGOS is GiGa Labor's automation agent. The current version, iARGOS 3 SECC, is a deterministic controller dedicated to the automatic management of the SECC site: it observes the state, applies rules, respects an autonomy level and publishes only if every check passes.",
+      "status": "active",
       "tags": [
         "Automation",
         "Backend",

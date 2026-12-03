@@ -141,10 +141,10 @@
     <span class="section-label" data-i18n="sections.ecosystem_label">Progetti personali</span>
     <div style="display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;margin-bottom:.75rem;">
       <span style="font-size:2rem;font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--project-color);">Ar</span>
-      <span class="dev-badge"><span class="dev-dot"></span>IN SVILUPPO</span>
+      <span class="dev-badge"><span class="dev-dot"></span>ATTIVO</span>
     </div>
     <h1 class="section-title project-accent" data-i18n="projects.iargos.name">iARGOS</h1>
-    <p class="text-secondary mt-2" style="font-size:1.05rem;" data-i18n="projects.iargos.short">Agente operativo intelligente per automazione backend, monitoraggio e orchestrazione.</p>
+    <p class="text-secondary mt-2" style="font-size:1.05rem;" data-i18n="projects.iargos.short">iARGOS 3 SECC: l'automazione che gestisce il sito SECC dopo ogni estrazione, con regole, controlli e pausa.</p>
   </div>
 </div>
 
@@ -161,126 +161,87 @@
         <div class="sec-label" data-lang="en">The project in plain words</div>
 
         <div data-lang="it">
-          <h2 class="sec-title">Il guardiano che non dorme mai — e agisce da solo</h2>
+          <h2 class="sec-title">Il guardiano che non dorme mai — oggi dedicato a SECC</h2>
           <div class="sec-body">
-            <p>Nella mitologia greca, Argo era il gigante dai cento occhi che Zeus aveva incaricato di vigilare su Io: non dormiva mai, vedeva tutto, non lasciava passare nulla. iARGOS prende questo nome non per caso: è un agente software che monitora continuamente i tuoi sistemi, intercetta i problemi prima che diventino crisi, e agisce in autonomia per risolverli.</p>
-            <p>Pensa a iARGOS come a un amministratore di sistema che lavora 24 ore su 24: esegue script automatici, controlla la salute dei tuoi server, gestisce code di task, integra servizi esterni — tutto senza che tu debba alzare un dito.</p>
+            <p>Nella mitologia greca, Argo era il gigante dai cento occhi che Zeus aveva incaricato di vigilare su Io: non dormiva mai, vedeva tutto, non lasciava passare nulla. iARGOS prende da lì il nome: è l'agente che si occupa dell'automazione dei progetti di GiGa Labor, a partire da ControlChaos.</p>
+            <p>La versione attuale, <strong>iARGOS 3 SECC</strong>, è dedicata alla gestione automatica del sito SECC (superenalottocc.it). Sa quando è attesa una nuova estrazione, la cerca, fa aggiornare i 20 algoritmi, controlla che tutto sia coerente e pubblica il sito. Lo fa senza intervento umano, ma solo se tutti i controlli passano.</p>
+            <p>Il suo cuore è deterministico: legge file e stato reali, applica regole scritte in chiaro e decide in base a un livello di autonomia scelto dall'utente. Un modello linguistico locale può soltanto suggerire quale strumento usare a partire da una frase: non decide e non esegue nulla.</p>
           </div>
           <div class="callout">
-            <strong>🎯 Il vantaggio principale:</strong> iARGOS è modulare e orientato all'operatività continua. Non è uno strumento che usi — è un sistema che lavora per te, in background, tutto il tempo.
+            <strong>🎯 Il vantaggio principale:</strong> tutto è tracciato e fermabile. Ogni esecuzione e ogni rifiuto finiscono in un registro, un interruttore di pausa ferma subito l'automazione e nulla viene pubblicato se un controllo fallisce.
           </div>
         </div>
 
         <div data-lang="en">
-          <h2 class="sec-title">The guardian that never sleeps — and acts autonomously</h2>
+          <h2 class="sec-title">The guardian that never sleeps — now dedicated to SECC</h2>
           <div class="sec-body">
-            <p>In Greek mythology, Argus was the hundred-eyed giant whom Zeus tasked with watching over Io: he never slept, saw everything, let nothing slip through. iARGOS takes this name deliberately: it's a software agent that continuously monitors your systems, catches problems before they become crises, and acts autonomously to resolve them.</p>
-            <p>Think of iARGOS as a system administrator who works 24 hours a day: runs automated scripts, checks the health of your servers, manages task queues, integrates external services — all without you lifting a finger.</p>
+            <p>In Greek mythology, Argus was the hundred-eyed giant whom Zeus tasked with watching over Io: he never slept, saw everything, let nothing slip through. iARGOS takes its name from him: it is the agent that handles automation for GiGa Labor's projects, starting with ControlChaos.</p>
+            <p>The current version, <strong>iARGOS 3 SECC</strong>, is dedicated to the automatic management of the SECC site (superenalottocc.it). It knows when a new draw is expected, looks for it, has the 20 algorithms updated, checks that everything is consistent and publishes the site. It does so without human intervention, but only if every check passes.</p>
+            <p>Its core is deterministic: it reads real files and state, applies rules written in plain view and decides according to an autonomy level chosen by the user. A local language model can only suggest which tool to use from a sentence: it neither decides nor executes anything.</p>
           </div>
           <div class="callout">
-            <strong>🎯 The main advantage:</strong> iARGOS is modular and oriented towards continuous operation. It's not a tool you use — it's a system that works for you, in the background, all the time.
+            <strong>🎯 The main advantage:</strong> everything is traced and stoppable. Every run and every refusal goes into a log, a pause switch stops the automation instantly and nothing is published if a check fails.
           </div>
         </div>
       </div>
 
       <!-- MODULI -->
       <div class="sec animate">
-        <div class="sec-label" data-lang="it">Architettura hub-and-spoke</div>
-        <div class="sec-label" data-lang="en">Hub-and-spoke architecture</div>
-        <div data-lang="it"><h2 class="sec-title">Il Core Agent e i suoi quattro bracci</h2></div>
-        <div data-lang="en"><h2 class="sec-title">The Core Agent and its four arms</h2></div>
-
-        <div data-lang="it">
-          <p class="sec-body" style="margin-bottom:.5rem;">iARGOS è costruito attorno a un agente centrale che coordina quattro moduli specializzati. Come un polpo con tentacoli autonomi ma un cervello centrale, ogni modulo può agire indipendentemente ma risponde a un unico nucleo di controllo.</p>
-        </div>
-        <div data-lang="en">
-          <p class="sec-body" style="margin-bottom:.5rem;">iARGOS is built around a central agent that coordinates four specialised modules. Like an octopus with autonomous tentacles but a single central brain, each module can act independently but responds to a single control core.</p>
-        </div>
-
-        <!-- SVG hub-and-spoke -->
-        <svg viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg"
-             style="width:100%;max-width:680px;margin-top:1.25rem;border-radius:10px;
-                    background:#091a12;border:1px solid #0d2318;display:block;">
-          <defs>
-            <marker id="arr3" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
-              <polygon points="0 0,7 2.5,0 5" fill="#10b981" opacity=".7"/>
-            </marker>
-            <marker id="arr3r" markerWidth="7" markerHeight="5" refX="0" refY="2.5" orient="auto">
-              <polygon points="7 0,0 2.5,7 5" fill="#10b981" opacity=".4"/>
-            </marker>
-          </defs>
-
-          <!-- Core Agent (center) -->
-          <rect x="260" y="110" width="160" height="80" rx="10" fill="#0d2318" stroke="#10b981" stroke-width="2" stroke-opacity=".8"/>
-          <text x="340" y="143" text-anchor="middle" fill="#10b981" font-family="monospace" font-size="9" font-weight="700" letter-spacing=".06em">CORE AGENT</text>
-          <text x="340" y="159" text-anchor="middle" font-size="18" fill="#10b981" opacity=".6">⚙️</text>
-          <text x="340" y="180" text-anchor="middle" fill="#34d399" font-family="sans-serif" font-size="7.5" opacity=".6">orchestrazione &amp; decisioni</text>
-
-          <!-- Monitor module (top-left) -->
-          <rect x="40" y="40" width="130" height="66" rx="8" fill="#0d1f15" stroke="#10b981" stroke-opacity=".5" stroke-width="1.3"/>
-          <text x="105" y="62" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="8.5" font-weight="600">MONITOR</text>
-          <text x="105" y="76" text-anchor="middle" font-size="14" fill="#34d399" opacity=".7">👁️</text>
-          <text x="105" y="95" text-anchor="middle" fill="#4b5563" font-family="sans-serif" font-size="7.5">salute sistemi</text>
-          <line x1="170" y1="73" x2="259" y2="130" stroke="#10b981" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr3)"/>
-
-          <!-- Scheduler module (bottom-left) -->
-          <rect x="40" y="194" width="130" height="66" rx="8" fill="#0d1f15" stroke="#10b981" stroke-opacity=".5" stroke-width="1.3"/>
-          <text x="105" y="216" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="8.5" font-weight="600">SCHEDULER</text>
-          <text x="105" y="230" text-anchor="middle" font-size="14" fill="#34d399" opacity=".7">🕐</text>
-          <text x="105" y="249" text-anchor="middle" fill="#4b5563" font-family="sans-serif" font-size="7.5">pianificazione task</text>
-          <line x1="170" y1="227" x2="259" y2="175" stroke="#10b981" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr3)"/>
-
-          <!-- Executor module (top-right) -->
-          <rect x="510" y="40" width="130" height="66" rx="8" fill="#0d1f15" stroke="#10b981" stroke-opacity=".5" stroke-width="1.3"/>
-          <text x="575" y="62" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="8.5" font-weight="600">EXECUTOR</text>
-          <text x="575" y="76" text-anchor="middle" font-size="14" fill="#34d399" opacity=".7">▶️</text>
-          <text x="575" y="95" text-anchor="middle" fill="#4b5563" font-family="sans-serif" font-size="7.5">esecuzione script</text>
-          <line x1="420" y1="130" x2="511" y2="73" stroke="#10b981" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr3)"/>
-
-          <!-- Connector module (bottom-right) -->
-          <rect x="510" y="194" width="130" height="66" rx="8" fill="#0d1f15" stroke="#10b981" stroke-opacity=".5" stroke-width="1.3"/>
-          <text x="575" y="216" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="8.5" font-weight="600">CONNECTOR</text>
-          <text x="575" y="230" text-anchor="middle" font-size="14" fill="#34d399" opacity=".7">🔌</text>
-          <text x="575" y="249" text-anchor="middle" fill="#4b5563" font-family="sans-serif" font-size="7.5">servizi esterni</text>
-          <line x1="420" y1="175" x2="511" y2="227" stroke="#10b981" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr3)"/>
-
-          <!-- Trigger input -->
-          <rect x="268" y="14" width="144" height="36" rx="7" fill="#112" stroke="#10b981" stroke-opacity=".25" stroke-width="1"/>
-          <text x="340" y="28" text-anchor="middle" fill="#10b981" font-family="monospace" font-size="8" opacity=".7">TRIGGER / TIMER</text>
-          <text x="340" y="42" text-anchor="middle" fill="#4b5563" font-family="sans-serif" font-size="7">eventi, schedule, webhook</text>
-          <line x1="340" y1="50" x2="340" y2="108" stroke="#10b981" stroke-opacity=".4" stroke-width="1.3" marker-end="url(#arr3)"/>
-
-          <!-- Output -->
-          <rect x="268" y="250" width="144" height="36" rx="7" fill="#091a0e" stroke="#10b981" stroke-opacity=".25" stroke-width="1"/>
-          <text x="340" y="264" text-anchor="middle" fill="#10b981" font-family="monospace" font-size="8" opacity=".7">AZIONI / NOTIFICHE</text>
-          <text x="340" y="278" text-anchor="middle" fill="#4b5563" font-family="sans-serif" font-size="7">webhook, log, alert, API call</text>
-          <line x1="340" y1="190" x2="340" y2="248" stroke="#10b981" stroke-opacity=".4" stroke-width="1.3" marker-end="url(#arr3)"/>
-        </svg>
+        <div class="sec-label" data-lang="it">Com'è fatto</div>
+        <div class="sec-label" data-lang="en">How it is built</div>
+        <div data-lang="it"><h2 class="sec-title">Un cervello centrale e i suoi componenti</h2></div>
+        <div data-lang="en"><h2 class="sec-title">A central brain and its components</h2></div>
+        <div data-lang="it"><p class="sec-body" style="margin-bottom:.5rem;">iARGOS 3 SECC è un controllore centrale (nel codice, <code>neural_control</code>) che gira dentro il server del Cockpit: nessun servizio di Windows, nessuna attività pianificata. Finché il server è acceso i controlli sono attivi; se si ferma, al riavvio recupera le estrazioni mancanti, una alla volta e in ordine.</p></div>
+        <div data-lang="en"><p class="sec-body" style="margin-bottom:.5rem;">iARGOS 3 SECC is a central controller (in the code, <code>neural_control</code>) that runs inside the Cockpit server: no Windows service, no scheduled task. While the server is on the checks are active; if it stops, on restart it catches up on missing draws, one at a time and in order.</p></div>
 
         <div class="module-grid" style="margin-top:1.25rem;">
           <div class="module-card">
-            <div class="module-icon">👁️</div>
-            <div class="module-name">Monitor</div>
-            <div class="module-desc" data-lang="it">Controlla in continuo la salute di server, servizi e processi. Intercetta anomalie, picchi di carico, errori e guasti prima che diventino visibili agli utenti.</div>
-            <div class="module-desc" data-lang="en">Continuously checks the health of servers, services, and processes. Intercepts anomalies, load spikes, errors, and failures before they become visible to users.</div>
+            <div class="module-icon">📸</div>
+            <div class="module-name">Stato</div>
+            <div class="module-desc" data-lang="it">Fotografa il sistema leggendo file reali: archivio delle estrazioni, moduli, log, repository del sito, pagine generate.</div>
+            <div class="module-desc" data-lang="en">Takes a snapshot of the system by reading real files: draw archive, modules, logs, site repository, generated pages.</div>
           </div>
           <div class="module-card">
-            <div class="module-icon">🕐</div>
-            <div class="module-name">Scheduler</div>
-            <div class="module-desc" data-lang="it">Gestisce l'agenda dei task. Sa quando ogni operazione deve essere eseguita, in quale ordine, con quale priorità — come un direttore d'orchestra per i processi automatici.</div>
-            <div class="module-desc" data-lang="en">Manages the task schedule. Knows when each operation should run, in what order, with what priority — like a conductor for automated processes.</div>
+            <div class="module-icon">📏</div>
+            <div class="module-name">Regole</div>
+            <div class="module-desc" data-lang="it">13 regole trasformano lo stato in riscontri e azioni proposte: estrazione in ritardo, algoritmi non allineati, errori nei log, pagine più vecchie dei dati.</div>
+            <div class="module-desc" data-lang="en">13 rules turn the state into findings and proposed actions: overdue draw, misaligned algorithms, log errors, pages older than the data.</div>
           </div>
           <div class="module-card">
-            <div class="module-icon">▶️</div>
-            <div class="module-name">Executor</div>
-            <div class="module-desc" data-lang="it">Esegue concretamente gli script e le operazioni. Riceve gli ordini dallo Scheduler o dal Core Agent e li porta a termine, gestendo errori e retry automatici.</div>
-            <div class="module-desc" data-lang="en">Concretely executes scripts and operations. Receives orders from the Scheduler or Core Agent and carries them out, handling errors and automatic retries.</div>
+            <div class="module-icon">🕸️</div>
+            <div class="module-name">Grafo</div>
+            <div class="module-desc" data-lang="it">Conosce le dipendenze tra dati, agenti, algoritmi e destinazioni e mostra quali uscite tocca un guasto.</div>
+            <div class="module-desc" data-lang="en">Knows the dependencies between data, agents, algorithms and destinations and shows which outputs a failure affects.</div>
           </div>
           <div class="module-card">
-            <div class="module-icon">🔌</div>
-            <div class="module-name">Connector</div>
-            <div class="module-desc" data-lang="it">Fa parlare iARGOS con il mondo esterno: API di terzi, webhook, database remoti, servizi di notifica, piattaforme cloud. Ogni integrazione è un plugin aggiuntivo.</div>
-            <div class="module-desc" data-lang="en">Makes iARGOS talk to the outside world: third-party APIs, webhooks, remote databases, notification services, cloud platforms. Each integration is an additional plugin.</div>
+            <div class="module-icon">🎚️</div>
+            <div class="module-name">Politica</div>
+            <div class="module-desc" data-lang="it">Tre livelli di autonomia: manuale, assistito e automatico. Scrivere sul sito richiede sempre conferma.</div>
+            <div class="module-desc" data-lang="en">Three autonomy levels: manual, assisted and automatic. Writing to the site always needs confirmation.</div>
+          </div>
+          <div class="module-card">
+            <div class="module-icon">⚙️</div>
+            <div class="module-name">Controllore</div>
+            <div class="module-desc" data-lang="it">Esegue solo strumenti del catalogo, con parametri validati e senza shell, uno alla volta. Ogni esecuzione e ogni rifiuto vanno nel registro.</div>
+            <div class="module-desc" data-lang="en">Runs only tools from the catalog, with validated parameters and no shell, one at a time. Every run and refusal goes into the log.</div>
+          </div>
+          <div class="module-card">
+            <div class="module-icon">🛡️</div>
+            <div class="module-name">Guardie</div>
+            <div class="module-desc" data-lang="it">Controlli di integrità sull’archivio e sul repository: nulla viene pubblicato se non passano.</div>
+            <div class="module-desc" data-lang="en">Integrity checks on the archive and the repository: nothing is published unless they pass.</div>
+          </div>
+          <div class="module-card">
+            <div class="module-icon">📡</div>
+            <div class="module-name">Radar</div>
+            <div class="module-desc" data-lang="it">Impara il calendario delle estrazioni dallo storico e cerca quella attesa a scalare, con controlli sempre più rari quando il sito è aggiornato.</div>
+            <div class="module-desc" data-lang="en">Learns the draw calendar from the history and looks for the expected draw step by step, checking less often once the site is up to date.</div>
+          </div>
+          <div class="module-card">
+            <div class="module-icon">🖥️</div>
+            <div class="module-name">Cockpit</div>
+            <div class="module-desc" data-lang="it">Interfaccia locale con panoramica, estrazioni, operazioni, moduli, grafo, registro e impostazioni, pausa sempre visibile e annulla.</div>
+            <div class="module-desc" data-lang="en">Local interface with overview, draws, operations, modules, graph, log and settings, an always-visible pause and cancel.</div>
           </div>
         </div>
       </div>
@@ -289,49 +250,49 @@
       <div class="sec animate">
         <div class="sec-label" data-lang="it">Come funziona nella pratica</div>
         <div class="sec-label" data-lang="en">How it works in practice</div>
-        <div data-lang="it"><h2 class="sec-title">Dalla regola all'azione automatica</h2></div>
-        <div data-lang="en"><h2 class="sec-title">From rule to automatic action</h2></div>
+        <div data-lang="it"><h2 class="sec-title">Dall'estrazione al sito aggiornato</h2></div>
+        <div data-lang="en"><h2 class="sec-title">From the draw to the updated site</h2></div>
 
         <div class="steps">
           <div class="step-card">
             <div class="step-num">01</div>
-            <div class="step-icon">📋</div>
-            <div class="step-title" data-lang="it">Definisci le regole</div>
-            <div class="step-title" data-lang="en">Define rules</div>
-            <div class="step-desc" data-lang="it">L'utente configura trigger, schedule e soglie di allerta. "Se il server usa più del 90% della RAM, esegui questa pulizia."</div>
-            <div class="step-desc" data-lang="en">The user configures triggers, schedules, and alert thresholds. "If the server uses more than 90% RAM, run this cleanup."</div>
+            <div class="step-icon">👁️</div>
+            <div class="step-title" data-lang="it">Osserva</div>
+            <div class="step-title" data-lang="en">Observes</div>
+            <div class="step-desc" data-lang="it">Fotografa lo stato reale: archivio delle estrazioni, moduli, log, repository del sito e pagine generate.</div>
+            <div class="step-desc" data-lang="en">Takes a snapshot of the real state: draw archive, modules, logs, site repository and generated pages.</div>
           </div>
           <div class="step-card">
             <div class="step-num">02</div>
-            <div class="step-icon">👁️</div>
-            <div class="step-title" data-lang="it">Monitor vigila</div>
-            <div class="step-title" data-lang="en">Monitor watches</div>
-            <div class="step-desc" data-lang="it">Il modulo Monitor controlla continuamente i parametri definiti — CPU, RAM, spazio disco, uptime dei servizi, log di errore.</div>
-            <div class="step-desc" data-lang="en">The Monitor module continuously checks defined parameters — CPU, RAM, disk space, service uptime, error logs.</div>
+            <div class="step-icon">📏</div>
+            <div class="step-title" data-lang="it">Ragiona</div>
+            <div class="step-title" data-lang="en">Reasons</div>
+            <div class="step-desc" data-lang="it">Le regole trasformano lo stato in riscontri e azioni proposte, per esempio «estrazione in ritardo» o «moduli non allineati».</div>
+            <div class="step-desc" data-lang="en">The rules turn the state into findings and proposed actions, for example “draw overdue” or “modules misaligned”.</div>
           </div>
           <div class="step-card">
             <div class="step-num">03</div>
-            <div class="step-icon">⚡</div>
-            <div class="step-title" data-lang="it">Core Agent decide</div>
-            <div class="step-title" data-lang="en">Core Agent decides</div>
-            <div class="step-desc" data-lang="it">Quando una soglia è superata o una schedule si attiva, il Core Agent valuta la situazione e decide quale azione intraprendere.</div>
-            <div class="step-desc" data-lang="en">When a threshold is exceeded or a schedule triggers, the Core Agent assesses the situation and decides what action to take.</div>
+            <div class="step-icon">🎚️</div>
+            <div class="step-title" data-lang="it">Decide</div>
+            <div class="step-title" data-lang="en">Decides</div>
+            <div class="step-desc" data-lang="it">La politica di autonomia stabilisce cosa può partire da solo: niente, solo dopo conferma, oppure calcoli e pubblicazione automatici.</div>
+            <div class="step-desc" data-lang="en">The autonomy policy sets what can start on its own: nothing, only after confirmation, or automatic computation and publishing.</div>
           </div>
           <div class="step-card">
             <div class="step-num">04</div>
             <div class="step-icon">▶️</div>
-            <div class="step-title" data-lang="it">Executor agisce</div>
-            <div class="step-title" data-lang="en">Executor acts</div>
-            <div class="step-desc" data-lang="it">L'Executor esegue lo script o l'operazione stabilita. Se fallisce, ritenta automaticamente con logica di backoff esponenziale.</div>
-            <div class="step-desc" data-lang="en">The Executor runs the script or operation. If it fails, it automatically retries with exponential backoff logic.</div>
+            <div class="step-title" data-lang="it">Esegue</div>
+            <div class="step-title" data-lang="en">Runs</div>
+            <div class="step-desc" data-lang="it">Lancia solo strumenti del catalogo, uno alla volta, con parametri validati e un blocco che impedisce comandi sovrapposti.</div>
+            <div class="step-desc" data-lang="en">Runs only tools from the catalog, one at a time, with validated parameters and a lock that prevents overlapping commands.</div>
           </div>
           <div class="step-card">
             <div class="step-num">05</div>
-            <div class="step-icon">📣</div>
-            <div class="step-title" data-lang="it">Notifica e registra</div>
-            <div class="step-title" data-lang="en">Notifies and logs</div>
-            <div class="step-desc" data-lang="it">Il Connector invia notifiche (email, Slack, webhook) e registra ogni azione in un log dettagliato per l'analisi futura.</div>
-            <div class="step-desc" data-lang="en">The Connector sends notifications (email, Slack, webhook) and logs every action in a detailed log for future analysis.</div>
+            <div class="step-icon">✅</div>
+            <div class="step-title" data-lang="it">Verifica e registra</div>
+            <div class="step-title" data-lang="en">Verifies and logs</div>
+            <div class="step-desc" data-lang="it">Dopo ogni operazione che pubblica rifà lo stato e cerca errori gravi. Il push su GitHub parte solo se passano tutti i controlli; poi controlla che il sito online mostri il nuovo concorso.</div>
+            <div class="step-desc" data-lang="en">After every publishing operation it re-reads the state and looks for serious errors. The push to GitHub starts only if all checks pass; then it checks that the live site shows the new draw.</div>
           </div>
         </div>
       </div>
@@ -344,54 +305,60 @@
         <div data-lang="en"><h2 class="sec-title">What's under the hood</h2></div>
 
         <div class="tech-grid">
-          <div class="tech-card">
-            <div class="tech-icon">🐍</div>
-            <div>
-              <div class="tech-name">Python async</div>
-              <div class="tech-desc" data-lang="it">Il cuore di iARGOS è scritto in Python asincrono: riesce a gestire decine di processi contemporaneamente senza bloccarsi, come un operatore che tiene d'occhio molti monitor in parallelo.</div>
-              <div class="tech-desc" data-lang="en">iARGOS's heart is written in async Python: it can manage dozens of processes simultaneously without blocking, like an operator watching many monitors in parallel.</div>
+            <div class="tech-card">
+              <div class="tech-icon">🐍</div>
+              <div>
+                <div class="tech-name" data-lang="it">Python</div>
+                <div class="tech-name" data-lang="en">Python</div>
+                <div class="tech-desc" data-lang="it">Il controllore è un pacchetto Python che usa file e Git come fonti di verità: niente database da tenere sincronizzato.</div>
+                <div class="tech-desc" data-lang="en">The controller is a Python package that uses files and Git as sources of truth: no database to keep in sync.</div>
+              </div>
             </div>
-          </div>
-          <div class="tech-card">
-            <div class="tech-icon">📅</div>
-            <div>
-              <div class="tech-name">Task Queue (Celery / APScheduler)</div>
-              <div class="tech-desc" data-lang="it">Un sistema di code distribuisce i task in modo ordinato. Come una segreteria organizzata, assicura che ogni operazione venga eseguita nell'ordine giusto, senza conflitti.</div>
-              <div class="tech-desc" data-lang="en">A queue system distributes tasks in an orderly way. Like an organised secretary, it ensures every operation runs in the right order, without conflicts.</div>
+            <div class="tech-card">
+              <div class="tech-icon">📅</div>
+              <div>
+                <div class="tech-name" data-lang="it">Calendario appreso</div>
+                <div class="tech-name" data-lang="en">Learned calendar</div>
+                <div class="tech-desc" data-lang="it">Dallo storico ricava i giorni di estrazione, la quota di date spostate e quelle saltate più volte; gli orari li impara dalle estrazioni rilevate dal vivo.</div>
+                <div class="tech-desc" data-lang="en">From the history it derives draw days, the share of moved dates and those skipped repeatedly; it learns the times from draws detected live.</div>
+              </div>
             </div>
-          </div>
-          <div class="tech-card">
-            <div class="tech-icon">🗄️</div>
-            <div>
-              <div class="tech-name">Event Bus &amp; Messaging</div>
-              <div class="tech-desc" data-lang="it">Un bus di eventi permette ai moduli di comunicare tra loro senza dipendenze dirette. Monitor pubblica un evento, Executor lo ascolta — come una radio interna al sistema.</div>
-              <div class="tech-desc" data-lang="en">An event bus lets modules communicate without direct dependencies. Monitor publishes an event, Executor listens — like an internal system radio.</div>
+            <div class="tech-card">
+              <div class="tech-icon">🛡️</div>
+              <div>
+                <div class="tech-name" data-lang="it">Nove controlli prima del push</div>
+                <div class="tech-name" data-lang="en">Nine checks before the push</div>
+                <div class="tech-desc" data-lang="it">Albero pulito, remoto raggiungibile, nessuna divergenza, file ammessi, dimensioni, archivio valido, moduli allineati, nessun errore, sito coerente. Il push non è mai forzato.</div>
+                <div class="tech-desc" data-lang="en">Clean tree, reachable remote, no divergence, allowed files, sizes, valid archive, aligned modules, no errors, consistent site. The push is never forced.</div>
+              </div>
             </div>
-          </div>
-          <div class="tech-card">
-            <div class="tech-icon">🔌</div>
-            <div>
-              <div class="tech-name">Plugin Architecture</div>
-              <div class="tech-desc" data-lang="it">Ogni connettore è un plugin indipendente. Vuoi aggiungere l'integrazione con Slack? Installa il plugin Slack. Vuoi rimuovere AWS? Rimuovi quel plugin. Zero impatto sul resto.</div>
-              <div class="tech-desc" data-lang="en">Each connector is an independent plugin. Want to add Slack integration? Install the Slack plugin. Want to remove AWS? Remove that plugin. Zero impact on the rest.</div>
+            <div class="tech-card">
+              <div class="tech-icon">🧰</div>
+              <div>
+                <div class="tech-name" data-lang="it">Catalogo di strumenti</div>
+                <div class="tech-name" data-lang="en">Tool catalog</div>
+                <div class="tech-desc" data-lang="it">Oltre trenta strumenti con livello di rischio: lettura, calcolo, scrittura sul sito, pubblicazione. Nessun comando fuori catalogo.</div>
+                <div class="tech-desc" data-lang="en">More than thirty tools with a risk level: read, compute, write to the site, publish. No command outside the catalog.</div>
+              </div>
             </div>
-          </div>
-          <div class="tech-card">
-            <div class="tech-icon">📊</div>
-            <div>
-              <div class="tech-name">Logging &amp; Observability</div>
-              <div class="tech-desc" data-lang="it">Ogni azione è registrata con timestamp, risultato e contesto. Il sistema tiene un audit trail completo: sai sempre cosa ha fatto iARGOS, quando e perché.</div>
-              <div class="tech-desc" data-lang="en">Every action is logged with timestamp, result, and context. The system maintains a complete audit trail: you always know what iARGOS did, when, and why.</div>
+            <div class="tech-card">
+              <div class="tech-icon">🖥️</div>
+              <div>
+                <div class="tech-name" data-lang="it">Cockpit locale</div>
+                <div class="tech-name" data-lang="en">Local Cockpit</div>
+                <div class="tech-desc" data-lang="it">Stato in un colpo d’occhio con una sola azione primaria, log in diretta, pausa automazione sempre visibile, tema chiaro e scuro, accessibile da tastiera.</div>
+                <div class="tech-desc" data-lang="en">Status at a glance with a single primary action, live log, an always-visible automation pause, light and dark themes, keyboard accessible.</div>
+              </div>
             </div>
-          </div>
-          <div class="tech-card">
-            <div class="tech-icon">🐳</div>
-            <div>
-              <div class="tech-name">Docker / Containerization</div>
-              <div class="tech-desc" data-lang="it">iARGOS gira in container Docker: può essere distribuito su qualsiasi server senza configurazioni complesse. Portabile, isolato, replicabile.</div>
-              <div class="tech-desc" data-lang="en">iARGOS runs in Docker containers: it can be deployed on any server without complex configuration. Portable, isolated, replicable.</div>
+            <div class="tech-card">
+              <div class="tech-icon">🤖</div>
+              <div>
+                <div class="tech-name" data-lang="it">LLM locale, solo suggerimenti</div>
+                <div class="tech-name" data-lang="en">Local LLM, suggestions only</div>
+                <div class="tech-desc" data-lang="it">Un modello via Ollama (qwen3:4b) traduce una frase in un possibile strumento. Non decide e non esegue.</div>
+                <div class="tech-desc" data-lang="en">A model via Ollama (qwen3:4b) turns a sentence into a possible tool. It neither decides nor executes.</div>
+              </div>
             </div>
-          </div>
         </div>
       </div>
 
@@ -463,13 +430,22 @@
             <div class="tl-desc" data-lang="en">iARGOS v2 enters production. Same underlying neural network, radically simplified architecture. The result is clear-cut: the most complex event — the full ControlChaos update including data collection, statistical analysis, algorithm training and fine-tuning, dashboard regeneration, and publication — drops from ~90 minutes to <strong>12–15 minutes</strong>. An 85% reduction. The agent is faster, more predictable, and easier to maintain and extend.</div>
           </div>
           <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-tag" data-lang="it">Fine novembre 2026 — iARGOS 3 SECC</div>
+            <div class="tl-tag" data-lang="en">Late November 2026 — iARGOS 3 SECC</div>
+            <div class="tl-title" data-lang="it">🧠 Un controllore deterministico dedicato a SECC</div>
+            <div class="tl-title" data-lang="en">🧠 A deterministic controller dedicated to SECC</div>
+            <div class="tl-desc" data-lang="it">Con la riorganizzazione di ControlChaos l'automazione diventa iARGOS 3 SECC: legge file reali, applica regole esplicite e rispetta un livello di autonomia. Ha guardie prima di ogni pubblicazione, un registro di audit, la pausa e un cruscotto locale. Il sito si aggiorna da solo dopo ogni estrazione e, se qualcosa non va, il sistema smette di insistere e chiede un intervento.</div>
+            <div class="tl-desc" data-lang="en">With the reorganization of ControlChaos the automation becomes iARGOS 3 SECC: it reads real files, applies explicit rules and respects an autonomy level. It has checks before every publication, an audit log, a pause and a local dashboard. The site updates itself after every draw and, if something goes wrong, the system stops retrying and asks for intervention.</div>
+          </div>
+          <div class="tl-item">
             <div class="tl-dot future"></div>
             <div class="tl-tag" data-lang="it">Prossimamente</div>
             <div class="tl-tag" data-lang="en">Coming next</div>
-            <div class="tl-title" data-lang="it">🚀 Beta pubblica, nuovi connettori e dashboard</div>
-            <div class="tl-title" data-lang="en">🚀 Public beta, new connectors and dashboard</div>
-            <div class="tl-desc" data-lang="it">Prima versione beta accessibile esternamente, documentazione completa, marketplace plugin, dashboard web di gestione visuale. Con la v2 come base solida, la strada per l'apertura al pubblico è ora percorribile.</div>
-            <div class="tl-desc" data-lang="en">First externally accessible beta version, complete documentation, plugin marketplace, visual management web dashboard. With v2 as a solid foundation, the path to a public release is now clear.</div>
+            <div class="tl-title" data-lang="it">↩️ Rollback e anteprima delle modifiche</div>
+            <div class="tl-title" data-lang="en">↩️ Rollback and change preview</div>
+            <div class="tl-desc" data-lang="it">Oggi, se il controllo dopo la pubblicazione fallisce, il sistema lo segnala ma non torna indietro da solo. Mancano anche l'anteprima «cosa cambierebbe» prima di pubblicare e l'apprendimento del ritardo di pubblicazione per ogni fonte.</div>
+            <div class="tl-desc" data-lang="en">Today, if the check after publishing fails, the system flags it but does not roll back on its own. Also missing are a “what would change” preview before publishing and learning the publication delay for each source.</div>
           </div>
         </div>
       </div>
@@ -480,126 +456,39 @@
         <div class="sec-label" data-lang="en">Current state</div>
         <div data-lang="it"><h2 class="sec-title">Dove siamo ora</h2></div>
         <div data-lang="en"><h2 class="sec-title">Where we are now</h2></div>
-
         <div class="stat-row">
           <div class="stat-box">
-            <div class="stat-val">4</div>
-            <div class="stat-lbl" data-lang="it">Moduli core</div>
-            <div class="stat-lbl" data-lang="en">Core modules</div>
+            <div class="stat-val">3</div>
+            <div class="stat-lbl" data-lang="it">Generazione attuale</div>
+            <div class="stat-lbl" data-lang="en">Current generation</div>
           </div>
           <div class="stat-box">
-            <div class="stat-val">v2</div>
-            <div class="stat-lbl" data-lang="it">Versione attuale</div>
-            <div class="stat-lbl" data-lang="en">Current version</div>
+            <div class="stat-val">20</div>
+            <div class="stat-lbl" data-lang="it">Algoritmi gestiti</div>
+            <div class="stat-lbl" data-lang="en">Algorithms managed</div>
           </div>
           <div class="stat-box">
-            <div class="stat-val" style="font-size:1.25rem;">12–15'</div>
-            <div class="stat-lbl" data-lang="it">Aggiornamento CC</div>
-            <div class="stat-lbl" data-lang="en">CC full update</div>
+            <div class="stat-val">13</div>
+            <div class="stat-lbl" data-lang="it">Regole</div>
+            <div class="stat-lbl" data-lang="en">Rules</div>
           </div>
           <div class="stat-box">
-            <div class="stat-val">–85%</div>
-            <div class="stat-lbl" data-lang="it">Tempi vs v1</div>
-            <div class="stat-lbl" data-lang="en">Time vs v1</div>
+            <div class="stat-val">9</div>
+            <div class="stat-lbl" data-lang="it">Controlli prima del push</div>
+            <div class="stat-lbl" data-lang="en">Checks before the push</div>
           </div>
         </div>
-
-        <!-- V1 vs V2 comparison -->
-        <div style="margin-top:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
-          <div style="background:color-mix(in srgb,#475569 8%,var(--bg-card));border:1px solid color-mix(in srgb,#475569 25%,var(--border));border-radius:10px;padding:1.1rem 1.2rem;">
-            <div style="font-family:monospace;font-size:.72rem;letter-spacing:.08em;color:#94a3b8;margin-bottom:.6rem;font-weight:600;">iARGOS v1</div>
-            <div data-lang="it" style="font-size:.8rem;color:var(--text-secondary);line-height:1.7;">
-              Architettura multi-agente<br>
-              Agente Tutor + Validatori specializzati<br>
-              Reti neurali interconnesse<br>
-              Alta accuratezza, alta complessità<br>
-              <strong style="color:#f87171;">~90 min</strong> per aggiornamento completo CC
-            </div>
-            <div data-lang="en" style="font-size:.8rem;color:var(--text-secondary);line-height:1.7;">
-              Multi-agent architecture<br>
-              Tutor agent + specialised Validators<br>
-              Interconnected neural networks<br>
-              High accuracy, high complexity<br>
-              <strong style="color:#f87171;">~90 min</strong> for full CC update
-            </div>
-          </div>
-          <div style="background:color-mix(in srgb,#10b981 8%,var(--bg-card));border:1px solid color-mix(in srgb,#10b981 30%,var(--border));border-radius:10px;padding:1.1rem 1.2rem;">
-            <div style="font-family:monospace;font-size:.72rem;letter-spacing:.08em;color:#10b981;margin-bottom:.6rem;font-weight:600;">iARGOS v2 · Attuale</div>
-            <div data-lang="it" style="font-size:.8rem;color:var(--text-secondary);line-height:1.7;">
-              Architettura semplificata<br>
-              Rete neurale unica, ragionamento diretto<br>
-              Meno layer, meno overhead<br>
-              Pragmatica, veloce, affidabile<br>
-              <strong style="color:#4ade80;">12–15 min</strong> per aggiornamento completo CC
-            </div>
-            <div data-lang="en" style="font-size:.8rem;color:var(--text-secondary);line-height:1.7;">
-              Simplified architecture<br>
-              Single neural network, direct reasoning<br>
-              Fewer layers, less overhead<br>
-              Pragmatic, fast, reliable<br>
-              <strong style="color:#4ade80;">12–15 min</strong> for full CC update
-            </div>
-          </div>
-        </div>
-
         <div style="margin-top:1.75rem;">
-          <div class="prog-list">
-            <div>
-              <div class="prog-header">
-                <span class="prog-label">Core Agent</span>
-                <span class="prog-val">90%</span>
-              </div>
-              <div class="prog-bar"><div class="prog-fill" style="width:90%"></div></div>
-            </div>
-            <div>
-              <div class="prog-header">
-                <span class="prog-label">Monitor</span>
-                <span class="prog-val">85%</span>
-              </div>
-              <div class="prog-bar"><div class="prog-fill" style="width:85%"></div></div>
-            </div>
-            <div>
-              <div class="prog-header">
-                <span class="prog-label">Scheduler</span>
-                <span class="prog-val">80%</span>
-              </div>
-              <div class="prog-bar"><div class="prog-fill" style="width:80%"></div></div>
-            </div>
-            <div>
-              <div class="prog-header">
-                <span class="prog-label">Executor</span>
-                <span class="prog-val">80%</span>
-              </div>
-              <div class="prog-bar"><div class="prog-fill" style="width:80%"></div></div>
-            </div>
-            <div>
-              <div class="prog-header">
-                <span class="prog-label" data-lang="it">Sistema Plugin / Connector</span>
-                <span class="prog-label" data-lang="en">Plugin / Connector system</span>
-                <span class="prog-val">65%</span>
-              </div>
-              <div class="prog-bar"><div class="prog-fill" style="width:65%"></div></div>
-            </div>
-            <div>
-              <div class="prog-header">
-                <span class="prog-label" data-lang="it">Dashboard web</span>
-                <span class="prog-label" data-lang="en">Web dashboard</span>
-                <span class="prog-val">20%</span>
-              </div>
-              <div class="prog-bar"><div class="prog-fill" style="width:20%"></div></div>
-            </div>
-          </div>
-
-          <ul class="feat" style="margin-top:1.5rem;">
-            <li class="done"><span class="dot"></span><span data-lang="it">Core Agent funzionante con logica di orchestrazione</span><span data-lang="en">Working Core Agent with orchestration logic</span></li>
-            <li class="done"><span class="dot"></span><span data-lang="it">Monitor con raccolta metriche real-time</span><span data-lang="en">Monitor with real-time metric collection</span></li>
-            <li class="done"><span class="dot"></span><span data-lang="it">Scheduler con cron e schedule dinamiche</span><span data-lang="en">Scheduler with cron and dynamic schedules</span></li>
-            <li class="done"><span class="dot"></span><span data-lang="it">Executor con retry e gestione errori</span><span data-lang="en">Executor with retry and error handling</span></li>
-            <li class="done"><span class="dot"></span><span data-lang="it">Connettori Slack, email, webhook</span><span data-lang="en">Slack, email, webhook connectors</span></li>
-            <li class="wip"><span class="dot"></span><span data-lang="it">Nuovi plugin cloud (AWS, GCP) in sviluppo</span><span data-lang="en">New cloud plugins (AWS, GCP) in development</span></li>
-            <li class="wip"><span class="dot"></span><span data-lang="it">Dashboard web di configurazione (in sviluppo)</span><span data-lang="en">Configuration web dashboard (in development)</span></li>
-            <li class="plan"><span class="dot"></span><span data-lang="it">Plugin marketplace (pianificato)</span><span data-lang="en">Plugin marketplace (planned)</span></li>
-            <li class="plan"><span class="dot"></span><span data-lang="it">Beta pubblica con documentazione (pianificato)</span><span data-lang="en">Public beta with documentation (planned)</span></li>
+          <ul class="feat" style="margin-top:0;">
+            <li class="done"><span class="dot"></span><span data-lang="it">Fotografia dello stato da file reali e grafo delle dipendenze</span><span data-lang="en">State snapshot from real files and dependency graph</span></li>
+            <li class="done"><span class="dot"></span><span data-lang="it">13 regole che propongono azioni, con tre livelli di autonomia</span><span data-lang="en">13 rules that propose actions, with three autonomy levels</span></li>
+            <li class="done"><span class="dot"></span><span data-lang="it">Calendario delle estrazioni appreso dallo storico e radar a scalare</span><span data-lang="en">Draw calendar learned from the history and step-by-step radar</span></li>
+            <li class="done"><span class="dot"></span><span data-lang="it">Nove controlli prima del push, mai forzato</span><span data-lang="en">Nine checks before the push, never forced</span></li>
+            <li class="done"><span class="dot"></span><span data-lang="it">Registro di audit, un comando alla volta e pausa automazione</span><span data-lang="en">Audit log, one command at a time and automation pause</span></li>
+            <li class="done"><span class="dot"></span><span data-lang="it">Cockpit locale con log in diretta e annulla</span><span data-lang="en">Local Cockpit with live log and cancel</span></li>
+            <li class="plan"><span class="dot"></span><span data-lang="it">Rollback automatico se il controllo dopo la pubblicazione fallisce (pianificato)</span><span data-lang="en">Automatic rollback if the post-publish check fails (planned)</span></li>
+            <li class="plan"><span class="dot"></span><span data-lang="it">Anteprima «cosa cambierebbe» prima di pubblicare (pianificato)</span><span data-lang="en">“What would change” preview before publishing (planned)</span></li>
+            <li class="plan"><span class="dot"></span><span data-lang="it">Apprendimento del ritardo di pubblicazione per fonte (pianificato)</span><span data-lang="en">Learning the publication delay per source (planned)</span></li>
           </ul>
         </div>
       </div>
@@ -609,21 +498,20 @@
         <div class="sec-label" data-lang="it">Perché esiste</div>
         <div class="sec-label" data-lang="en">Why it exists</div>
         <div data-lang="it">
-          <h2 class="sec-title">L'automazione intelligente non dovrebbe richiedere un team DevOps</h2>
+          <h2 class="sec-title">Un sito che si aggiorna da solo, con le mani legate quando serve</h2>
           <div class="sec-body">
-            <p>Grandi aziende hanno team interi dedicati all'automazione dei processi backend. iARGOS nasce dall'idea che questa potenza debba essere accessibile anche a chi lavora da solo o in team piccoli: uno strumento modulare, estendibile, che cresce con le esigenze senza richiedere competenze enterprise.</p>
-            <p>La visione a lungo termine è un agente backend universale: connetti i tuoi sistemi, definisci le tue regole, lascia che iARGOS pensi al resto.</p>
+            <p>Aggiornare SECC dopo ogni estrazione è un lavoro ripetitivo e facile da sbagliare. iARGOS 3 SECC lo toglie dalle mani, ma senza fidarsi ciecamente: ogni pubblicazione dipende da controlli precisi e c'è sempre una pausa per fermare tutto.</p>
+            <p>Più che un agente onnisciente, l'obiettivo è un controllore prevedibile: stesso stato, stessa decisione, e ogni decisione spiegabile leggendo il registro.</p>
           </div>
         </div>
         <div data-lang="en">
-          <h2 class="sec-title">Intelligent automation shouldn't require a DevOps team</h2>
+          <h2 class="sec-title">A site that updates itself, with its hands tied when needed</h2>
           <div class="sec-body">
-            <p>Large companies have entire teams dedicated to backend process automation. iARGOS was born from the idea that this power should be accessible even to those working alone or in small teams: a modular, extensible tool that grows with requirements without demanding enterprise expertise.</p>
-            <p>The long-term vision is a universal backend agent: connect your systems, define your rules, let iARGOS take care of the rest.</p>
+            <p>Updating SECC after every draw is repetitive work and easy to get wrong. iARGOS 3 SECC takes it off the hands, but without blind trust: every publication depends on precise checks and there is always a pause to stop everything.</p>
+            <p>Rather than an all-knowing agent, the goal is a predictable controller: same state, same decision, and every decision explainable by reading the log.</p>
           </div>
         </div>
       </div>
-
     </div><!-- /left column -->
 
     <!-- ════ RIGHT COLUMN – SIDEBAR ════ -->
@@ -631,14 +519,14 @@
       <div class="side-card animate">
         <div class="side-row">
           <span class="side-label" data-i18n="project_detail.status_label">Stato</span>
-          <span class="dev-badge"><span class="dev-dot"></span><span data-lang="it">In sviluppo</span><span data-lang="en">In development</span></span>
+          <span class="dev-badge"><span class="dev-dot"></span><span data-lang="it">Attivo</span><span data-lang="en">Active</span></span>
         </div>
         <div class="divider"></div>
         <div class="side-row">
           <span class="side-label" data-lang="it">Categoria</span>
           <span class="side-label" data-lang="en">Category</span>
-          <span class="side-val" data-lang="it">Automazione &amp; Orchestrazione</span>
-          <span class="side-val" data-lang="en">Automation &amp; Orchestration</span>
+          <span class="side-val" data-lang="it">Automazione &amp; Orchestrazione del sito SECC</span>
+          <span class="side-val" data-lang="en">Automation &amp; Orchestration of the SECC site</span>
         </div>
         <div class="divider"></div>
         <div class="side-row">
@@ -651,8 +539,8 @@
         <div class="side-row">
           <span class="side-label" data-lang="it">Fase attuale</span>
           <span class="side-label" data-lang="en">Current phase</span>
-          <span class="side-val" data-lang="it">Sviluppo attivo → Beta</span>
-          <span class="side-val" data-lang="en">Active dev → Beta</span>
+          <span class="side-val" data-lang="it">In produzione su SECC (iARGOS 3)</span>
+          <span class="side-val" data-lang="en">In production on SECC (iARGOS 3)</span>
         </div>
         <div class="divider"></div>
         <div class="side-row">
@@ -660,10 +548,9 @@
           <span class="side-label" data-lang="en">Main stack</span>
           <div style="display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.3rem;">
             <span class="tag">Python</span>
-            <span class="tag">Async</span>
-            <span class="tag">Celery</span>
-            <span class="tag">Docker</span>
-            <span class="tag">Plugin API</span>
+            <span class="tag">Git</span>
+            <span class="tag">Ollama</span>
+            <span class="tag">Cockpit</span>
           </div>
         </div>
         <div class="divider"></div>
