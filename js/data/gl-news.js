@@ -10,6 +10,9 @@
 window.GL = window.GL || {};
 
 window.GL.NEWS = [
+  { id: 'bloom-summary-december',       category: 'platforms', sort_date: '2026-12-03', badge_class: 'badge--active'      },
+  { id: 'joint-pqc-statement',          category: 'security',  sort_date: '2026-12-02', badge_class: 'badge--active'      },
+  { id: 'anthropic-pace-frontier-2',    category: 'research',  sort_date: '2026-11-30', badge_class: 'badge--ongoing'     },
   { id: 'site-language-auto',        category: 'platforms', sort_date: '2026-11-28', badge_class: 'badge--active'      },
   { id: 'youtube-channel',           category: 'platforms', sort_date: '2026-11-28', badge_class: 'badge--active'      },
   { id: 'deepmind-mass-spec-skills', category: 'research', sort_date: '2026-11-25', badge_class: 'badge--active' },

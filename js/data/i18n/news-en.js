@@ -9,6 +9,39 @@ window.GL.newsStrings = window.GL.newsStrings || {};
 
 window.GL.newsStrings['en'] = {
 
+  'bloom-summary-december': {
+    date:         "December 3, 2026",
+    title:        "Bloom from October to today: every update, and now in English",
+    excerpt:      "Since its Google Play debut on October 31, Bloom has grown through numerous updates. The latest, on December 3, brings the app and chat reading to English too.",
+    body:         "Bloom, the GiGa Labor app that reads a chat and shows how the relationship is doing, has been on Google Play since October 31, 2026. Here is what has changed since.\n\nNovember 7: the reading separates how the relationship is now from how it has been overall; the chart follows the calendar and shows days of silence; a new section is devoted to silences.\n\nNovember 10 to 12: simpler navigation (Today, Analysis, Tips, Profile), charts with a scale and a “within the norm” band, reading by episodes, and “possible” warnings kept apart from serious signals, with fewer false alarms.\n\nNovember 13: help that adapts and fades as you learn, a prominent “Create image” button and images you can save to your gallery.\n\nNovember 17: a new start screen (open your album, upload a chat or try an example), a clearer empty album, an animated daisy that guides you, and a plain explanation for every value.\n\nNovember 23: Portrait arrives, the fifth item on the bar, and in the Data tab you choose the period to look at.\n\nNovember 25: the app's listing becomes “Bloom: chaTies · Chat analyzer for your closest ties”; the name under the icon stays Bloom.\n\nDecember 3: Bloom now speaks English too, in the app and in chat reading, with help-line numbers for about 50 countries picked from the phone's time zone. Two readings were also fixed: an argument made up the next day counts as made up, and pressure or emotional debt (“you owe me everything”) counts as control only when it recurs and is not a joke. The Google Play listing is now in English in 11 countries, with screenshots labeled as AI-made.\n\nEverything else stays the same: the analysis runs on the phone, the app has no permission to go online, and it is free and ad-free. The English reading has not been reviewed by a native speaker and the vocabulary is not yet tuned on real English chats, so treat it as an indication.",
+    badge:        "Update",
+    source_label: 'Source:',
+    source_name:  "Google Play",
+    source_url:   'https://play.google.com/store/apps/details?id=app.bloom.relazioni'
+  },
+
+  'joint-pqc-statement': {
+    date:         "December 2, 2026",
+    title:        "Eight major AI and cloud companies call for moving to post-quantum cryptography now",
+    excerpt:      "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back the US government's guidance and urge migrating to NIST standards as soon as possible.",
+    body:         "On December 2, 2026 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement on the transition to post-quantum cryptography.\n\nThe companies strongly support the guidance published by the US government, which urges organizations to move to the NIST post-quantum cryptography algorithms and to speed up the migration as much as possible. They say they are working to help organizations and governments make the change across the internet.\n\nThe statement is short and sets no deadlines or quantified commitments.",
+    badge:        "Security",
+    source_label: 'Source:',
+    source_name:  "Anthropic",
+    source_url:   'https://www.anthropic.com/news/joint-statement-post-quantum-cryptography'
+  },
+
+  'anthropic-pace-frontier-2': {
+    date:         "November 30, 2026",
+    title:        "Anthropic delays training its next models and Amodei calls for binding law",
+    excerpt:      "Pretraining slips by at least six weeks, from November to January, and over 100 more people move to safety. Five principles are proposed for federal legislation.",
+    body:         "In a November 2026 essay, “We Must Pace the Frontier, Part 2”, Dario Amodei writes that Anthropic has pushed back pretraining of its next model by at least six weeks, from November to January, to improve weight security and alignment quality. If progress is not enough by January, the delay will be extended. The essay says it is not due to any incident. After dozens of engineers already moved, over 100 more are shifting to alignment, security and monitoring.\n\nAmodei proposes five principles for federal law: risk assessments with public disclosure of serious incidents; mandatory testing and audits, with the power to stop dangerous releases; embedded evaluators at the labs, modeled on bank supervision; a waiting period, initially 60 to 90 days, during which a much more capable model cannot be used to improve later models; and a brake on the frontier for models that cross certain thresholds without adequate safeguards. Federal law should be a floor, not a ceiling: states could go further.\n\nAnthropic says it has already started voluntary experiments: 14 days during which a new frontier model is not used for research that improves future models, and a pause on the general release of new frontier models until its misuse filters improve. The essay calls these experiments, not permanent commitments. The news was picked up by The Decoder on November 30.",
+    badge:        "Ongoing",
+    source_label: 'Source:',
+    source_name:  "Dario Amodei",
+    source_url:   'https://darioamodei.com/post/we-must-pace-the-frontier-part-2'
+  },
+
   'site-language-auto': {
     date:         "November 28, 2026",
     title:        "The site now opens in your language",
