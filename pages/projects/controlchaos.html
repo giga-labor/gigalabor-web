@@ -130,6 +130,30 @@
 
     /* ── Divider ────────────────────────────────── */
     .divider { height:1px; background:var(--border); margin:0; }
+  
+    /* la striscia di schermate scorre dentro la colonna invece di allargare la pagina */
+    .two-col > * { min-width: 0; }
+
+    /* -- Galleria di schermate: striscia orizzontale a scatti ---- */
+    .shots {
+      display: flex; gap: 1rem;
+      overflow-x: auto; scroll-snap-type: x mandatory;
+      padding: .5rem .25rem 1rem; margin-top: 1.25rem;
+      scrollbar-width: thin;
+    }
+    .shot { flex: 0 0 auto; width: 210px; margin: 0; scroll-snap-align: start; }
+    .shot img {
+      display: block; width: 100%; height: auto;
+      border-radius: 18px; border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-md);
+    }
+    .shot figcaption { margin-top: .6rem; font-size: .82rem; line-height: 1.45; color: var(--text-secondary); }
+    .shot figcaption strong { display: block; color: var(--text-primary); font-weight: 600; }
+    /* schermate da computer: piu' larghe, angoli meno arrotondati */
+    .shot--wide { width: min(520px, 82vw); }
+    .shot--wide img { border-radius: 10px; }
+    .shots-note { font-size: .8rem; color: var(--text-muted); margin-top: .25rem; }
+    
   </style>
 </head>
 <body data-page="project-detail">
@@ -169,6 +193,7 @@
           <div class="sec-body">
             <p>Immagina di essere un analista sportivo, ma invece di esaminare partite di calcio esamini le estrazioni del SuperEnalotto. Guardi i numeri estratti negli ultimi anni, cerchi pattern, calcoli frequenze, visualizzi tendenze. Non stai cercando di "vincere di sicuro" — stai cercando di <em>capire</em> il gioco meglio di chiunque altro.</p>
             <p>ControlChaos fa esattamente questo: raccoglie l'intera storia delle estrazioni del SuperEnalotto — migliaia di concorsi — e la trasforma in grafici, statistiche e analisi visive consultabili in tempo reale.</p>
+            <p><strong>Aggiornamento di dicembre 2026.</strong> Oggi il progetto conta 20 algoritmi attivi in cinque famiglie (statistici, neurali, generativi, ibridi e l'Oracolo), un backend a due livelli che pubblica solo pagine complete e un sito con sezioni dedicate a Algoritmi, Laboratorio tecnico, Sestine proposte, Consenso, Ranking, Backtest e ROI, Mercati, Community e Storico delle estrazioni. L'Oracolo è un racconto sperimentale: non prevede le estrazioni.</p>
           </div>
           <div class="callout callout-warn">
             <strong>⚠️ Trasparenza fondamentale:</strong> nessun sistema al mondo può prevedere le estrazioni di una lotteria. Il SuperEnalotto è casuale per definizione matematica. ControlChaos non promette vincite e non si basa su questo — offre strumenti di <strong>analisi storica</strong> per chi vuole studiare i dati con rigore statistico.
@@ -180,11 +205,49 @@
           <div class="sec-body">
             <p>Imagine being a sports analyst, but instead of football matches you examine SuperEnalotto draws. You look at numbers drawn over the past years, hunt for patterns, calculate frequencies, visualize trends. You're not trying to "guarantee a win" — you're trying to <em>understand</em> the game better than anyone else.</p>
             <p>ControlChaos does exactly this: it collects the entire history of SuperEnalotto draws — thousands of contests — and transforms it into charts, statistics, and visual analyses accessible in real time.</p>
+            <p><strong>December 2026 update.</strong> The project now has 20 active algorithms in five families (statistical, neural, generative, hybrid and the Oracle), a two-layer backend that publishes only complete pages, and a site with sections for Algorithms, Technical Lab, Proposed Sextuples, Consensus, Ranking, Backtest and ROI, Markets, Community and Draw History. The Oracle is an experimental narrative: it does not predict draws.</p>
           </div>
           <div class="callout callout-warn">
             <strong>⚠️ Fundamental transparency:</strong> no system on earth can predict lottery draws. SuperEnalotto is random by mathematical definition. ControlChaos makes no promises of winnings and is not built on that premise — it provides <strong>historical analysis tools</strong> for those who want to study the data with statistical rigor.
           </div>
         </div>
+      </div>
+
+      <!-- SCHERMATE -->
+      <div class="sec animate">
+        <div class="sec-label" data-lang="it">Il sito</div>
+        <div class="sec-label" data-lang="en">The site</div>
+        <h2 class="sec-title" data-lang="it">Alcune schermate</h2>
+        <h2 class="sec-title" data-lang="en">A few screens</h2>
+        <div class="shots" tabindex="0" role="group" aria-label="Schermate di ControlChaos">
+          <figure class="shot shot--wide">
+            <img src="../../assets/projects/controlchaos/1-home.webp" width="1280" height="800" loading="lazy" alt="Home di ControlChaos con jackpot, ultimo concorso, algoritmi bravi e numeri più segnalati">
+            <figcaption data-lang="it"><strong>Home</strong>Jackpot, ultimo concorso, algoritmi bravi e i 6 numeri più segnalati.</figcaption>
+            <figcaption data-lang="en"><strong>Home</strong>Jackpot, latest draw, best-performing algorithms and the 6 most flagged numbers.</figcaption>
+          </figure>
+          <figure class="shot shot--wide">
+            <img src="../../assets/projects/controlchaos/2-algoritmi.webp" width="1280" height="800" loading="lazy" alt="Elenco dei 20 algoritmi con filtri per famiglia e convergenza">
+            <figcaption data-lang="it"><strong>Algoritmi</strong>I 20 algoritmi, con i filtri per famiglia e la convergenza di ciascuno.</figcaption>
+            <figcaption data-lang="en"><strong>Algorithms</strong>The 20 algorithms, with family filters and each one's convergence.</figcaption>
+          </figure>
+          <figure class="shot shot--wide">
+            <img src="../../assets/projects/controlchaos/3-sestine.webp" width="1280" height="800" loading="lazy" alt="Sestine proposte dagli algoritmi per il prossimo concorso">
+            <figcaption data-lang="it"><strong>Sestine proposte</strong>La sestina di ogni algoritmo per il prossimo concorso.</figcaption>
+            <figcaption data-lang="en"><strong>Proposed sextuples</strong>Each algorithm's sextuple for the next draw.</figcaption>
+          </figure>
+          <figure class="shot shot--wide">
+            <img src="../../assets/projects/controlchaos/4-laboratorio.webp" width="1280" height="800" loading="lazy" alt="Laboratorio con metodo e dati, mercati CAX e CNX, storico, backtest ROI e consenso">
+            <figcaption data-lang="it"><strong>Laboratorio</strong>Metodo e dati, mercati, storico delle estrazioni, backtest e consenso.</figcaption>
+            <figcaption data-lang="en"><strong>Lab</strong>Method and data, markets, draw history, backtest and consensus.</figcaption>
+          </figure>
+          <figure class="shot shot--wide">
+            <img src="../../assets/projects/controlchaos/5-oracolo.webp" width="1280" height="800" loading="lazy" alt="Pagina dell'Oracolo con il messaggio d'atmosfera quando è assente">
+            <figcaption data-lang="it"><strong>Oracolo</strong>Il racconto sperimentale dell'Oracolo: qui è «altrove».</figcaption>
+            <figcaption data-lang="en"><strong>Oracle</strong>The Oracle's experimental narrative: here it is “elsewhere”.</figcaption>
+          </figure>
+        </div>
+        <p class="shots-note" data-lang="it">Schermate del sito superenalottocc.it del 4 dicembre 2026.</p>
+        <p class="shots-note" data-lang="en">Screenshots of superenalottocc.it taken on December 4, 2026.</p>
       </div>
 
       <!-- COME FUNZIONA -->

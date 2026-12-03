@@ -16,7 +16,7 @@ window.GL = {
   },
 
   projects: [
-    { id: 'controlchaos', icon: '\u{1F300}', color: '#00b4ff', page: 'pages/projects/controlchaos.html', updated_at: '2026-01-15', order: 1 },
+    { id: 'controlchaos', icon: '\u{1F300}', color: '#00b4ff', page: 'pages/projects/controlchaos.html', updated_at: '2026-12-04', order: 1 },
     { id: 'evobrain',     icon: '\u{1F9E0}', color: '#8b5cf6', page: 'pages/projects/evobrain.html',     updated_at: '2026-02-10', order: 2 },
     { id: 'iargos',       icon: '\u{1F916}', color: '#d4883a', page: 'pages/projects/iargos.html',       updated_at: '2026-03-01', order: 3 },
     { id: 'lab',          icon: '\u{1F9EA}', color: '#ffb000', page: 'pages/projects/lab.html',          updated_at: '2026-03-15', order: 4 },
