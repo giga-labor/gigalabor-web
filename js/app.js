@@ -669,9 +669,9 @@
      FOOTER - "ultimo aggiornamento" calcolato dai dati (progetti + notizie)
   = */
   var Footer = (function () {
-    // Data di pubblicazione: il deploy (deploy.yml) sostituisce il segnaposto
-    // con la data dell'ultimo commit. In locale resta vuota e vale la data dei contenuti.
-    var PUBLISH_DATE = '__GL_PUBLISH_DATE__';
+    // Data di pubblicazione: la scrive publish-gigalabor.ps1 ogni volta che si pubblica
+    // (giorno corrente, fuso italiano). Non modificare a mano.
+    var PUBLISH_DATE = '2026-12-09';
 
     function latestDate() {
       var today = new Date().toISOString().slice(0, 10);
