@@ -39,6 +39,14 @@ jobs:
       - name: Prerender static content
         run: node tools/prerender-i18n.js
 
+      # Data di pubblicazione per il footer ("ultimo aggiornamento"):
+      # la data dell'ultimo commit, nel fuso orario italiano
+      - name: Set publish date
+        run: |
+          PUBLISH_DATE=$(TZ=Europe/Rome git log -1 --date=format-local:%Y-%m-%d --format=%cd)
+          sed -i "s/__GL_PUBLISH_DATE__/${PUBLISH_DATE}/" js/app.js
+          grep -q "'${PUBLISH_DATE}'" js/app.js
+
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v4
 
