@@ -10,9 +10,18 @@
 window.GL = window.GL || {};
 
 window.GL.NEWS = [
+  { id: 'google-nano-banana-3', category: 'models', sort_date: '2026-12-08', badge_class: 'badge--active' },
+  { id: 'openai-nemesiis-exchange', category: 'security', sort_date: '2026-12-08', badge_class: 'badge--active' },
+  { id: 'bloom-update-december-5', category: 'platforms', sort_date: '2026-12-05', badge_class: 'badge--active' },
+  { id: 'joint-cryptography-weaknesses', category: 'security', sort_date: '2026-12-05', badge_class: 'badge--ongoing' },
+  { id: 'anthropic-kaplan-loss-pacing', category: 'research', sort_date: '2026-12-04', badge_class: 'badge--active' },
   { id: 'controlchaos-update-december',  category: 'platforms', sort_date: '2026-12-04', badge_class: 'badge--active'      },
+  { id: 'openai-measure-alignment', category: 'research', sort_date: '2026-12-03', badge_class: 'badge--active' },
   { id: 'bloom-summary-december',       category: 'platforms', sort_date: '2026-12-03', badge_class: 'badge--active'      },
+  { id: 'gemini-4-live', category: 'models', sort_date: '2026-12-02', badge_class: 'badge--active' },
   { id: 'joint-pqc-statement',          category: 'security',  sort_date: '2026-12-02', badge_class: 'badge--active'      },
+  { id: 'deepmind-cellgemma', category: 'research', sort_date: '2026-12-01', badge_class: 'badge--active' },
+  { id: 'deepmind-antigravity-science', category: 'research', sort_date: '2026-12-01', badge_class: 'badge--active' },
   { id: 'anthropic-pace-frontier-2',    category: 'research',  sort_date: '2026-11-30', badge_class: 'badge--ongoing'     },
   { id: 'site-language-auto',        category: 'platforms', sort_date: '2026-11-28', badge_class: 'badge--active'      },
   { id: 'youtube-channel',           category: 'platforms', sort_date: '2026-11-28', badge_class: 'badge--active'      },

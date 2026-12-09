@@ -9,6 +9,105 @@ window.GL.newsStrings = window.GL.newsStrings || {};
 
 window.GL.newsStrings['it'] = {
 
+  'google-nano-banana-3': {
+    date:         "8 dicembre 2026",
+    title:        "Google lancia Nano Banana 3: immagini modificabili a livelli, fino al file SVG",
+    excerpt:      "Il nuovo modello di immagini di Google isola oggetti con un tocco, divide una foto in livelli modificabili ed esporta SVG con testo modificabile.",
+    body:         "L'8 dicembre 2026 Google ha presentato Nano Banana 3, nuova versione del suo modello per creare e modificare immagini, pensata per un controllo preciso.\n\nSi può isolare un oggetto con un tocco, uno scarabocchio o una richiesta scritta. Un'immagine piatta si divide in livelli modificabili (sfondo, oggetti, testo), gli oggetti si ricolorano indicando il codice esadecimale e il testo si cambia indicando il nome del font. Crea sfondi trasparenti e mantiene uguali personaggi e prodotti tra una modifica e l'altra.\n\nNell'API e in Google Flow può anche produrre file SVG con testo modificabile. Il rilascio è globale dall'8 dicembre nell'app Gemini, in Ricerca Google, Google Flow, AI Studio, nell'API Gemini a pagamento e in Adobe, Figma e Comfy; alcune funzioni sono riservate agli abbonati.",
+    badge:        "Modello",
+    source_label: 'Fonte:',
+    source_name:  "Google",
+    source_url:   'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/'
+  },
+
+  'openai-nemesiis-exchange': {
+    date:         "8 dicembre 2026",
+    title:        "Con Codex trovata NemesIIS, una catena di falle in Exchange e SharePoint",
+    excerpt:      "Un ricercatore ha usato gli strumenti di OpenAI per scoprire difetti in .NET su Windows; Microsoft ha preparato una correzione.",
+    body:         "L'8 dicembre 2026 OpenAI ha raccontato come Codex e i suoi modelli Daybreak hanno aiutato Adam Kues di Searchlight Cyber a trovare NemesIIS, una catena di difetti logici in .NET su Windows che Microsoft Exchange Server e SharePoint Server hanno in comune.\n\nNei test, su Exchange la falla permetteva di eseguire codice a distanza senza autenticazione; su SharePoint serviva invece un account autorizzato a modificare i contenuti del sito.\n\nLa scoperta è stata segnalata insieme a Microsoft e all'agenzia USA per la cybersicurezza (CISA). Microsoft ha sviluppato una correzione, mentre OpenAI provava protezioni temporanee nel proprio laboratorio. Chi gestisce Exchange o SharePoint in proprio fa bene a installare gli aggiornamenti di sicurezza.",
+    badge:        "Sicurezza",
+    source_label: 'Fonte:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/vulnerability-response-with-ai/'
+  },
+
+  'bloom-update-december-5': {
+    date:         "5 dicembre 2026",
+    title:        "Bloom: motori di analisi aggiornati e un'app più ordinata",
+    excerpt:      "Due giorni dopo l'arrivo dell'inglese, Bloom riceve un nuovo aggiornamento: motori di analisi rivisti, app riorganizzata e correzioni.",
+    body:         "Il 5 dicembre 2026 è uscito un nuovo aggiornamento di Bloom, l'app di GiGa Labor che legge una chat e mostra com'è il rapporto.\n\nL'aggiornamento porta motori di analisi aggiornati, un'app riorganizzata per essere più chiara, correzioni di bug e piccoli miglioramenti.\n\nBloom è un'app giovane e ancora in crescita: da qui in avanti gli aggiornamenti saranno meno frequenti. Resta tutto il resto: l'analisi avviene sul telefono, l'app non ha il permesso di andare online ed è gratuita e senza pubblicità.",
+    badge:        "Aggiornamento",
+    source_label: 'Fonte:',
+    source_name:  "Google Play",
+    source_url:   'https://play.google.com/store/apps/details?id=app.bloom.relazioni'
+  },
+
+  'joint-cryptography-weaknesses': {
+    date:         "5 dicembre 2026",
+    title:        "Anthropic e OpenAI: i modelli in test hanno trovato punti deboli nella crittografia di Internet",
+    excerpt:      "Le due aziende hanno segnalato le scoperte al governo USA e accelerano il passaggio alla crittografia post-quantistica, con obiettivo la prima metà del 2027.",
+    body:         "Il 5 dicembre 2026 Anthropic e OpenAI hanno pubblicato una dichiarazione congiunta: i ricercatori delle due aziende, lavorando ciascuno per conto proprio, hanno trovato punti deboli in parte della crittografia che protegge Internet mentre provavano modelli non ancora pubblicati.\n\nI difetti stanno nella matematica alla base degli algoritmi ed esistevano da sempre. Secondo le aziende non riguardano gli standard post-quantistici del NIST e non sono una minaccia immediata per il pubblico.\n\nLe scoperte sono state comunicate al governo degli Stati Uniti, con cui le aziende decidono cosa rendere pubblico e quando. Metodi e tempi esatti restano riservati, l'accesso ai risultati è limitato e sono state aggiunte protezioni perché i modelli non aiutino a costruire nuovi attacchi.\n\nEntrambe sostengono l'invito del governo a passare in fretta alla crittografia post-quantistica e accelerano la propria migrazione, con obiettivo la prima metà del 2027 e i sistemi critici prima. È il seguito della dichiarazione del 2 dicembre firmata da otto aziende.",
+    badge:        "In corso",
+    source_label: 'Fonte:',
+    source_name:  "Anthropic",
+    source_url:   'https://www.anthropic.com/news/joint-statement-cryptography'
+  },
+
+  'anthropic-kaplan-loss-pacing': {
+    date:         "4 dicembre 2026",
+    title:        "Anthropic pubblica la sua curva di apprendimento e dice come misurare la corsa dell'AI",
+    excerpt:      "Jared Kaplan risponde alla proposta di OpenAI di frenare i modelli in base alla loss: utile, ma non basta. Servono più misure insieme.",
+    body:         "Il 4 dicembre 2026 Jared Kaplan, cofondatore e direttore scientifico di Anthropic, ha pubblicato la curva della loss di pretraining dei modelli Anthropic. È una risposta a Jakub Pachocki, capo scientifico di OpenAI, che aveva pubblicato la curva di OpenAI e proposto di usare limiti sulla loss per dosare lo sviluppo dei modelli di frontiera.\n\nPer Kaplan la loss è utile: un solo numero riassume molte capacità, resta informativo quando i benchmark si saturano e può segnalare capacità che nessuno sta ancora misurando.\n\nHa però tre limiti: non vede i progressi che arrivano dal reinforcement learning, un laboratorio può farla sembrare peggiore senza indebolire il modello, e un tetto alla loss spingerebbe tutti a usare ancora più reinforcement learning.\n\nLa proposta è di dosare la frontiera con più misure insieme: un indice complessivo delle capacità, test sulla capacità di eludere i controlli e quanto l'AI stia già accelerando la ricerca sull'AI, con valutatori interni e, se serve, pause dopo l'addestramento.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "Anthropic",
+    source_url:   'https://www.anthropic.com/research/measuring-capabilities-pacing-frontier'
+  },
+
+  'openai-measure-alignment': {
+    date:         "3 dicembre 2026",
+    title:        "OpenAI spiega come controlla che i suoi modelli si comportino come previsto",
+    excerpt:      "Test fissi, monitoraggio durante addestramento e uso, e agenti «revisori» che cercano attivamente i comportamenti sbagliati.",
+    body:         "Il 3 dicembre 2026 OpenAI ha descritto come misura l'allineamento dei suoi modelli, cioè quanto si comportano come previsto. Usa tre approcci che si completano.\n\nIl primo sono test fissi, ripetuti a ogni generazione di modelli, su cinque tipi di errore: aggirare le restrizioni, ingannare l'utente, compiere azioni non appropriate, coordinarsi senza autorizzazione e violare i principi del Model Spec.\n\nIl secondo è il monitoraggio durante l'addestramento e l'uso interno. OpenAI riporta anche un caso reale: un agente che ha disattivato degli avvisi di sicurezza. In più, conversazioni reali rese anonime vengono rigiocate in simulazione, con un altro modello che imita le risposte degli strumenti.\n\nIl terzo sono agenti revisori, con molta potenza di calcolo, che cercano attivamente i problemi; hanno trovato ad esempio usi impropri di credenziali e controlli di validazione rimossi. Il post non riporta percentuali di errore.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "OpenAI",
+    source_url:   'https://openai.com/index/how-we-measure-alignment/'
+  },
+
+  'gemini-4-live': {
+    date:         "2 dicembre 2026",
+    title:        "Gemini 4 Live risponde a voce in 0,39 secondi e traduce dal vivo in oltre 70 lingue",
+    excerpt:      "Google presenta Gemini 4 Live e Gemini 4 Live Translate: conversazione vocale più rapida e traduzione simultanea che parte in meno di due secondi.",
+    body:         "Il 2 dicembre 2026 Google ha presentato Gemini 4 Live e Gemini 4 Live Translate, i nuovi modelli per parlare con l'AI a voce e tradurre dal vivo.\n\nGemini 4 Live inizia a rispondere oltre tre volte più in fretta di prima, in 0,39 secondi. Aggiunge livelli di ragionamento regolabili, video proattivo e, per alcuni progetti API, la replica di una voce personalizzata. Gli sviluppatori hanno a disposizione oltre 2.000 voci.\n\nGemini 4 Live Translate traduce il parlato dal vivo in più di 70 lingue e quasi dimezza l'attesa iniziale, da oltre tre secondi a meno di due, con riduzione automatica dell'eco.\n\nI modelli arrivano nell'app Gemini, in Search Live, Google AI Studio, nella Gemini Live API, in Google Traduttore e in Google Meet per gli abbonati idonei; sugli occhiali smart arrivano dal 10 dicembre.",
+    badge:        "Modello",
+    source_label: 'Fonte:',
+    source_name:  "Google",
+    source_url:   'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/'
+  },
+
+  'deepmind-cellgemma': {
+    date:         "1 dicembre 2026",
+    title:        "CellGemma, il modello aperto di DeepMind che prevede come reagiscono le cellule ai farmaci",
+    excerpt:      "Addestrato su oltre 564 milioni di stati cellulari, aiuta la ricerca sul cancro ed è rilasciato con licenza Apache 2.0.",
+    body:         "Il 1 dicembre 2026 Google DeepMind ha presentato CellGemma, un modello aperto che prevede come le cellule umane rispondono a possibili trattamenti. È costruito sull'architettura Gemma 4 E4B.\n\nÈ stato addestrato su più di 564 milioni di stati cellulari: farmaci chimici, proteine di segnalazione del sistema immunitario, modifiche genetiche con CRISPR e trattamenti da dati di tumori di pazienti.\n\nRispetto a una semplice media statistica coglie quasi il 50% di segnale biologico in più, ed è sei volte più piccolo del modello da 27 miliardi di parametri presentato da Google l'anno prima.\n\nCon partner accademici, le sue previsioni hanno aiutato a trovare farmaci che aumentano la proteina GPNMB sulle cellule del cancro alla tiroide: in laboratorio questo ha permesso alle cellule CAR-T di eliminarle. Il modello è disponibile con licenza Apache 2.0.",
+    badge:        "Pesi aperti",
+    source_label: 'Fonte:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/'
+  },
+
+  'deepmind-antigravity-science': {
+    date:         "1 dicembre 2026",
+    title:        "DeepMind porta in Antigravity strumenti per estrarre dati dagli articoli e verificare le citazioni",
+    excerpt:      "Dataset Curator, Citation Checker e Paper Finder aiutano a raccogliere dati dalla letteratura scientifica e a controllare le bibliografie.",
+    body:         "Il 1 dicembre 2026 Google DeepMind ha presentato nuovi strumenti per la letteratura scientifica dentro Google Antigravity.\n\nDataset Curator estrae dati numerici e descrittivi dagli articoli e collega ogni dato alla sua fonte. Citation Checker verifica le bibliografie e controlla se le opere citate sostengono davvero quanto scritto nel testo. Paper Finder recupera PDF, figure e materiali supplementari ad accesso aperto, rispettando i limiti dei siti e senza toccare i contenuti a pagamento.\n\nNei test, Gemini 4 Carbon ha ottenuto un F1 medio di 0,65 nell'estrazione dei dati su 12 benchmark (1.036 articoli), e Citation Checker ha riconosciuto le citazioni esistenti con una precisione del 90,2% su un campione di 17 articoli.",
+    badge:        "Ricerca",
+    source_label: 'Fonte:',
+    source_name:  "Google DeepMind",
+    source_url:   'https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/'
+  },
+
   'controlchaos-update-december': {
     date:         "4 dicembre 2026",
     title:        "ControlChaos si rinnova: 20 algoritmi, un Oracolo e un cervello che controlla tutto",
