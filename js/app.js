@@ -669,12 +669,19 @@
      FOOTER - "ultimo aggiornamento" calcolato dai dati (progetti + notizie)
   = */
   var Footer = (function () {
+    // Data di pubblicazione: il deploy (deploy.yml) sostituisce il segnaposto
+    // con la data dell'ultimo commit. In locale resta vuota e vale la data dei contenuti.
+    var PUBLISH_DATE = '__GL_PUBLISH_DATE__';
+
     function latestDate() {
       var today = new Date().toISOString().slice(0, 10);
+      // Le date dei contenuti future (programmate) si ignorano; la data di pubblicazione
+      // (già nel fuso Europe/Rome) non passa da questo filtro, che usa il giorno UTC.
       var dates = PROJECTS.map(function(p) { return p.updated_at || ''; })
         .concat((GL.NEWS || []).map(function(n) { return n.sort_date || ''; }))
-        .filter(function(d) { return d && d <= today; })
-        .sort();
+        .filter(function(d) { return d && d <= today; });
+      if (/^\d{4}-\d{2}-\d{2}$/.test(PUBLISH_DATE)) dates.push(PUBLISH_DATE);
+      dates.sort();
       return dates.length ? dates[dates.length - 1] : '';
     }
 
