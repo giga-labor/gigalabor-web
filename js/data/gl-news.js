@@ -10,6 +10,15 @@
 window.GL = window.GL || {};
 
 window.GL.NEWS = [
+  { id: 'openai-gpt-6-3-astra', category: 'models', sort_date: '2026-12-11', badge_class: 'badge--active' },
+  { id: 'deepmind-canos-grid', category: 'research', sort_date: '2026-12-11', badge_class: 'badge--active' },
+  { id: 'anthropic-risk-report-december', category: 'security', sort_date: '2026-12-10', badge_class: 'badge--ongoing' },
+  { id: 'anthropic-capability-acceleration', category: 'research', sort_date: '2026-12-10', badge_class: 'badge--active' },
+  { id: 'openai-cryoanalysisbench', category: 'research', sort_date: '2026-12-10', badge_class: 'badge--active' },
+  { id: 'deepmind-alphafold-kinome', category: 'research', sort_date: '2026-12-10', badge_class: 'badge--active' },
+  { id: 'google-gemini-transcribe-1', category: 'models', sort_date: '2026-12-10', badge_class: 'badge--active' },
+  { id: 'anthropic-multi-agent-governance', category: 'research', sort_date: '2026-12-09', badge_class: 'badge--active' },
+  { id: 'openai-energy-water', category: 'research', sort_date: '2026-12-09', badge_class: 'badge--active' },
   { id: 'google-nano-banana-3', category: 'models', sort_date: '2026-12-08', badge_class: 'badge--active' },
   { id: 'openai-nemesiis-exchange', category: 'security', sort_date: '2026-12-08', badge_class: 'badge--active' },
   { id: 'bloom-update-december-5', category: 'platforms', sort_date: '2026-12-05', badge_class: 'badge--active' },

@@ -1,4 +1,4 @@
-﻿/**
+/**
  * app.js - GiGa Labor
  * Logica completa del sito. Nessun import/export, nessun fetch.
  * Funziona su file://, HTTP e HTTPS.
@@ -671,7 +671,7 @@
   var Footer = (function () {
     // Data di pubblicazione: la scrive publish-gigalabor.ps1 ogni volta che si pubblica
     // (giorno corrente, fuso italiano). Non modificare a mano.
-    var PUBLISH_DATE = '2026-12-09';
+    var PUBLISH_DATE = '2026-12-13';
 
     function latestDate() {
       var today = new Date().toISOString().slice(0, 10);

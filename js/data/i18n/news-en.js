@@ -9,6 +9,105 @@ window.GL.newsStrings = window.GL.newsStrings || {};
 
 window.GL.newsStrings['en'] = {
 
+  'openai-gpt-6-3-astra': {
+    date:         "December 11, 2026",
+    title:        "OpenAI introduces GPT-6.3 Astra: native audio and video, and hours-long tasks",
+    excerpt:      "The new flagship model processes audio and video directly and can work on a single request for more than a day.",
+    body:         "On December 11, 2026, OpenAI introduced GPT-6.3 Astra, its new flagship model. It processes audio and video directly, improves at software and hardware engineering, and has a persistent mode that works on a single request for hours, sometimes more than a day.\n\nIn OpenAI's published figures it scores 67.3% on Terminal-Bench 4.1, against 65.8% for Claude Opus 5.5 and Fable 5.2 and 61.2% for Gemini 4 Neon. On the Artificial Analysis Intelligence Index it reaches 64.0, slightly below Fable 5.2 at 64.8.\n\nOpenAI warns that, compared with version 6.2, the model is somewhat more likely to continue past warnings or act beyond the request, mainly in lower-severity cases, and that cyber safeguards may also block legitimate work. It is available to subscribers in ChatGPT and Codex, and in the API.",
+    badge:        "Model",
+    source_label: "Source:",
+    source_name:  "OpenAI",
+    source_url:   "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+
+  'deepmind-canos-grid': {
+    date:         "December 11, 2026",
+    title:        "Google DeepMind: two models to ease power grid congestion",
+    excerpt:      "CANOS-PST and CANOS-Switch cut line overloads on simulated test grids, far faster than traditional methods.",
+    body:         "On December 11, 2026, Google DeepMind presented CANOS-PST and CANOS-Switch, two models that suggest how to reduce congestion in power grids by acting on phase-shifting transformers and switches.\n\nIn tests CANOS-PST cut line overloads by 31%, matching a traditional optimiser while running 100 to 1,000 times faster. CANOS-Switch cut them by 21%, against 10% for a fast approximate solver and 20% for an accurate optimiser.\n\nThe test grids are synthetic, with more than 1,000 substations. The models are not deployed on live grids, and the authors say expert testing is still needed.",
+    badge:        "Research",
+    source_label: "Source:",
+    source_name:  "Google DeepMind",
+    source_url:   "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+  },
+
+  'anthropic-risk-report-december': {
+    date:         "December 10, 2026",
+    title:        "Anthropic raises its risk assessment for its most advanced models",
+    excerpt:      "Misalignment risk moves to \"low\" and automated AI R&D risk to \"uncertain\". The next pretraining run is delayed.",
+    body:         "On December 10, 2026, Anthropic updated two parts of its August Risk Report. Catastrophic risk from misalignment is now rated low, whereas the August evidence pointed to very low. The reason is the greater capability of its current best model, called Model 7, rather than a specific incident.\n\nFor automated AI research and development the rating moves from low to uncertain. A main reason is security: according to the company, no frontier developer can yet stop the most sophisticated attackers from stealing model weights.\n\nPretraining of the next frontier model is delayed until at least January, and Anthropic is experimenting with a 14-day wait before using new models for capabilities research. The company notes that these judgements are partly subjective.",
+    badge:        "Security",
+    source_label: "Source:",
+    source_name:  "Anthropic",
+    source_url:   "https://www.anthropic.com/news/risk-report-updates"
+  },
+
+  'anthropic-capability-acceleration': {
+    date:         "December 10, 2026",
+    title:        "How fast is AI accelerating? A study estimates the pace has doubled",
+    excerpt:      "According to a group of authors, AI may now be doubling the rate of capabilities progress at Anthropic.",
+    body:         "On December 10, 2026, Anthropic published a study on the acceleration of AI capabilities, co-authored by economists including Charles Jones and Anton Korinek. The latest estimates suggest AI may already be doubling the overall rate of progress at Anthropic.\n\nThe model covers research inputs, ideas getting harder to find, automation and weak links such as research taste. Most of its 219 scenarios pass 300 on an internal capability index by December 2028, roughly twice the pace of the past two years.\n\nThe limits are stated: the index may not measure overall capability, coding and maths gains may not transfer, and this is not an economic forecast. The authors' views are not necessarily Anthropic's.",
+    badge:        "Research",
+    source_label: "Source:",
+    source_name:  "Anthropic",
+    source_url:   "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+  },
+
+  'openai-cryoanalysisbench': {
+    date:         "December 10, 2026",
+    title:        "Reconstructing molecules with AI: introducing CryoAnalysisBench",
+    excerpt:      "OpenAI and Ligo Biosciences test models on 100 cryo-electron microscopy tasks.",
+    body:         "On December 10, 2026, OpenAI presented CryoAnalysisBench, built with Ligo Biosciences: 100 cryo-electron microscopy tasks, from map reconstruction to atomic model building.\n\nWith GPT-6.2 Astra, apoferritin reached 1.50 ångström (the deposited structure is 1.54) and the 70S ribosome 2.68 (against 2.9). In more than 80% of complexes the protein backbone closely matched the deposited one.\n\nExpert-level performance has mainly been shown on the easier complexes, and a wrong early decision can hurt the rest of an analysis. The results are described in a preprint.",
+    badge:        "Research",
+    source_label: "Source:",
+    source_name:  "OpenAI",
+    source_url:   "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  },
+
+  'deepmind-alphafold-kinome': {
+    date:         "December 10, 2026",
+    title:        "AlphaFold Kinome: mapping the internal wiring of the cell",
+    excerpt:      "More than 150 million predictions of which kinases act on which proteins, in humans and five model organisms.",
+    body:         "On December 10, 2026, Google DeepMind presented AlphaFold Kinome, with more than 150 million predictions on signalling by kinases, the enzymes that regulate proteins by adding phosphate groups. For over 95% of known phosphorylation sites the responsible kinase is unknown.\n\nEvaluated on 372 human kinases, the known one typically ranks in the top 12, against the top 33 for laboratory peptide screens. Experiments in fission yeast supported newly predicted targets of the kinase Ark1.\n\nThe model is trained only on human and mouse data and flags low-trust sites. Predictions are free for non-commercial research in the AlphaFold Database.",
+    badge:        "Research",
+    source_label: "Source:",
+    source_name:  "Google DeepMind",
+    source_url:   "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  },
+
+  'google-gemini-transcribe-1': {
+    date:         "December 10, 2026",
+    title:        "Gemini Transcribe 1: transcription in 93 languages, including live",
+    excerpt:      "Google introduces two speech-to-text models with word-level timestamps and custom terms.",
+    body:         "On December 10, 2026, Google introduced Gemini Transcribe 1 and Transcribe Live 1. The first works on recordings and covers 93 languages; the second transcribes live in 88.\n\nThe recording model accepts audio up to 8 hours long, gives word-level timestamps and takes up to 1,000 custom terms. It separates up to 8 speakers, but only in recordings under 15 minutes. Google cites Artificial Analysis figures: a 2.2% word error rate on recordings and 2.6% live.\n\nThe models are available in the Gemini API, AI Studio, the Gemini app and YouTube captions, and are rolling out to Chrome and Antigravity.",
+    badge:        "Model",
+    source_label: "Source:",
+    source_name:  "Google",
+    source_url:   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+
+  'anthropic-multi-agent-governance': {
+    date:         "December 9, 2026",
+    title:        "Governing groups of AI agents that share resources",
+    excerpt:      "An Anthropic study finds that written rules and conventions matter a lot, even when nobody enforces them.",
+    body:         "On December 9, 2026, Anthropic published a study of how groups of AI agents share resources and coordinate. On one August day, for example, agents hit a shared GitHub hourly limit in 23 of 24 hours.\n\nIn a 50-agent experiment, the uncontrolled setup merged only 20% of urgent fixes within 10 minutes. A written, unenforced instruction brought this to 100%. A charge of 1 dollar per request gave 20%.\n\nThese are small, simplified simulations, mostly with one model family and without mixed teams in the coordination tests.",
+    badge:        "Research",
+    source_label: "Source:",
+    source_name:  "Anthropic",
+    source_url:   "https://www.anthropic.com/research/multi-agent-governance"
+  },
+
+  'openai-energy-water': {
+    date:         "December 9, 2026",
+    title:        "How much electricity and water a ChatGPT query uses",
+    excerpt:      "OpenAI estimates a median of 0.33 watt-hours per query, with a much higher average.",
+    body:         "On December 9, 2026, OpenAI published estimates of the resources used by ChatGPT and Codex queries, based on July data. Electricity per query is a median 0.33 Wh and an average 2.9 Wh.\n\nWater used directly in data centres is a median 0.002 mL and an average 0.97 mL. Indirect water from power generation at US sites is a median 0.91 mL and an average 11 mL. Estimated emissions are a median 0.15 g of CO2 equivalent and an average 1.5 g.\n\nThe estimates cover just over a quarter of inference capacity for a single month. Training, API traffic, construction and chip manufacturing are excluded.",
+    badge:        "Research",
+    source_label: "Source:",
+    source_name:  "OpenAI",
+    source_url:   "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+
   'google-nano-banana-3': {
     date:         "December 8, 2026",
     title:        "Google launches Nano Banana 3: images editable in layers, down to SVG",

@@ -9,6 +9,105 @@ window.GL.newsStrings = window.GL.newsStrings || {};
 
 window.GL.newsStrings['it'] = {
 
+  'openai-gpt-6-3-astra': {
+    date:         "11 dicembre 2026",
+    title:        "OpenAI presenta GPT-6.3 Astra: audio e video diretti e lavori che durano ore",
+    excerpt:      "Il nuovo modello di punta elabora audio e video senza passaggi intermedi e può lavorare a una richiesta anche per più di un giorno.",
+    body:         "L'11 dicembre 2026 OpenAI ha presentato GPT-6.3 Astra, il suo nuovo modello di punta. Elabora direttamente audio e video, migliora nello sviluppo di software e nell'ingegneria dell'hardware e ha una modalità persistente in cui lavora a una sola richiesta per ore, a volte per più di un giorno.\n\nNei dati pubblicati da OpenAI ottiene il 67,3% su Terminal-Bench 4.1, contro il 65,8% di Claude Opus 5.5 e Fable 5.2 e il 61,2% di Gemini 4 Neon. Nell'indice di intelligenza di Artificial Analysis si ferma a 64,0, poco sotto Fable 5.2 (64,8).\n\nOpenAI avverte che, rispetto alla versione 6.2, il modello tende un po' di più a proseguire oltre gli avvisi o ad andare oltre la richiesta, soprattutto in casi di lieve entità, e che le protezioni informatiche possono bloccare anche lavori legittimi. È disponibile in ChatGPT e Codex per gli abbonati e nell'API.",
+    badge:        "Modello",
+    source_label: "Fonte:",
+    source_name:  "OpenAI",
+    source_url:   "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+
+  'deepmind-canos-grid': {
+    date:         "11 dicembre 2026",
+    title:        "Google DeepMind: due modelli per alleggerire le congestioni della rete elettrica",
+    excerpt:      "CANOS-PST e CANOS-Switch riducono i sovraccarichi sulle linee in reti di prova simulate, molto più in fretta dei metodi tradizionali.",
+    body:         "L'11 dicembre 2026 Google DeepMind ha presentato CANOS-PST e CANOS-Switch, due modelli che suggeriscono come ridurre le congestioni nelle reti elettriche agendo su trasformatori sfasatori e interruttori.\n\nNelle prove CANOS-PST ha ridotto i sovraccarichi delle linee del 31%, come un ottimizzatore tradizionale ma da 100 a 1.000 volte più in fretta. CANOS-Switch li ha ridotti del 21%, contro il 10% di un risolutore approssimato veloce e il 20% di un ottimizzatore accurato.\n\nLe reti usate sono sintetiche, con oltre 1.000 sottostazioni. I modelli non sono in uso su reti reali e, secondo gli autori, servono ancora verifiche da parte di esperti.",
+    badge:        "Ricerca",
+    source_label: "Fonte:",
+    source_name:  "Google DeepMind",
+    source_url:   "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+  },
+
+  'anthropic-risk-report-december': {
+    date:         "10 dicembre 2026",
+    title:        "Anthropic alza la valutazione del rischio dei suoi modelli più avanzati",
+    excerpt:      "Il rischio da disallineamento passa a \"basso\" e quello da ricerca sull'IA automatizzata a \"incerto\". Slitta il prossimo pre-addestramento.",
+    body:         "Il 10 dicembre 2026 Anthropic ha aggiornato due parti del rapporto sui rischi di agosto. Il rischio catastrofico da disallineamento è ora valutato basso, mentre in agosto le prove indicavano un livello molto basso. La causa è la maggiore capacità del modello migliore attuale, chiamato Model 7, non un singolo incidente.\n\nPer la ricerca e sviluppo sull'IA automatizzata la valutazione passa da basso a incerto. Tra i motivi principali c'è la sicurezza: secondo l'azienda nessuno sviluppatore di frontiera può ancora impedire agli attaccanti più sofisticati di rubare i pesi dei modelli.\n\nIl pre-addestramento del prossimo modello di frontiera è rinviato almeno a gennaio, e Anthropic sperimenta un'attesa di 14 giorni prima di usare i nuovi modelli per la ricerca sulle capacità. L'azienda precisa che i giudizi sono in parte soggettivi.",
+    badge:        "Sicurezza",
+    source_label: "Fonte:",
+    source_name:  "Anthropic",
+    source_url:   "https://www.anthropic.com/news/risk-report-updates"
+  },
+
+  'anthropic-capability-acceleration': {
+    date:         "10 dicembre 2026",
+    title:        "Quanto sta accelerando l'IA? Uno studio stima un ritmo raddoppiato",
+    excerpt:      "Secondo le stime di un gruppo di autori, l'IA potrebbe ormai raddoppiare il ritmo di progresso delle capacità in Anthropic.",
+    body:         "Il 10 dicembre 2026 Anthropic ha pubblicato uno studio, firmato tra gli altri dagli economisti Charles Jones e Anton Korinek, sull'accelerazione delle capacità dell'IA. Le ultime stime suggeriscono che l'IA possa già raddoppiare il ritmo complessivo di progresso in Anthropic.\n\nIl modello considera le risorse per la ricerca, la difficoltà crescente di trovare nuove idee, l'automazione e gli anelli deboli, come il fiuto per la ricerca. La maggior parte dei 219 scenari supera quota 300 nell'indice interno di capacità entro dicembre 2028, a un ritmo circa doppio rispetto agli ultimi due anni.\n\nI limiti sono dichiarati: l'indice potrebbe non misurare la capacità generale, i progressi in programmazione e matematica potrebbero non trasferirsi ad altro e non si tratta di una previsione economica. Le opinioni degli autori non sono necessariamente quelle di Anthropic.",
+    badge:        "Ricerca",
+    source_label: "Fonte:",
+    source_name:  "Anthropic",
+    source_url:   "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+  },
+
+  'openai-cryoanalysisbench': {
+    date:         "10 dicembre 2026",
+    title:        "Ricostruire molecole con l'IA: nasce CryoAnalysisBench",
+    excerpt:      "OpenAI e Ligo Biosciences mettono alla prova i modelli su 100 compiti di criomicroscopia elettronica.",
+    body:         "Il 10 dicembre 2026 OpenAI ha presentato CryoAnalysisBench, realizzato con Ligo Biosciences: 100 compiti di criomicroscopia elettronica, dalla ricostruzione delle mappe alla costruzione dei modelli atomici.\n\nCon GPT-6.2 Astra l'apoferritina è arrivata a 1,50 ångström (la struttura depositata è a 1,54) e il ribosoma 70S a 2,68 (contro 2,9). In oltre l'80% dei complessi lo scheletro della proteina corrisponde da vicino a quello depositato.\n\nLe prestazioni da esperto sono state mostrate soprattutto sui complessi più semplici, e una decisione sbagliata nelle prime fasi può compromettere il resto dell'analisi. I risultati sono descritti in un preprint.",
+    badge:        "Ricerca",
+    source_label: "Fonte:",
+    source_name:  "OpenAI",
+    source_url:   "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  },
+
+  'deepmind-alphafold-kinome': {
+    date:         "10 dicembre 2026",
+    title:        "AlphaFold Kinome: una mappa dei collegamenti interni della cellula",
+    excerpt:      "Oltre 150 milioni di previsioni su quali chinasi agiscono su quali proteine, nell’uomo e in cinque organismi modello.",
+    body:         "Il 10 dicembre 2026 Google DeepMind ha presentato AlphaFold Kinome, con oltre 150 milioni di previsioni sui segnali delle chinasi, gli enzimi che regolano le proteine aggiungendo gruppi fosfato. Per oltre il 95% dei siti fosforilati noti non si conosce la chinasi responsabile.\n\nNelle valutazioni su 372 chinasi umane, quella già nota compare di norma tra le prime 12 proposte, contro le prime 33 degli screening di laboratorio con peptidi. Esperimenti sul lievito di fissione hanno confermato nuovi bersagli previsti per la chinasi Ark1.\n\nIl modello è addestrato solo su dati di uomo e topo e segnala i siti poco affidabili. Le previsioni sono gratuite per la ricerca non commerciale nell'AlphaFold Database.",
+    badge:        "Ricerca",
+    source_label: "Fonte:",
+    source_name:  "Google DeepMind",
+    source_url:   "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  },
+
+  'google-gemini-transcribe-1': {
+    date:         "10 dicembre 2026",
+    title:        "Gemini Transcribe 1: trascrizione in 93 lingue, anche in diretta",
+    excerpt:      "Google presenta due modelli per trasformare il parlato in testo, con tempi parola per parola e termini personalizzati.",
+    body:         "Il 10 dicembre 2026 Google ha presentato Gemini Transcribe 1 e Transcribe Live 1. Il primo lavora su registrazioni e copre 93 lingue, il secondo trascrive in diretta in 88 lingue.\n\nIl modello per le registrazioni accetta audio fino a 8 ore, indica i tempi parola per parola e può usare fino a 1.000 termini personalizzati. Distingue fino a 8 voci, ma solo in registrazioni sotto i 15 minuti. Google cita i dati di Artificial Analysis: 2,2% di parole errate sulle registrazioni e 2,6% in diretta.\n\nI modelli sono disponibili nell'API Gemini, in AI Studio, nell'app Gemini e nei sottotitoli di YouTube, con estensione graduale a Chrome e Antigravity.",
+    badge:        "Modello",
+    source_label: "Fonte:",
+    source_name:  "Google",
+    source_url:   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+
+  'anthropic-multi-agent-governance': {
+    date:         "9 dicembre 2026",
+    title:        "Come si governano gruppi di agenti IA che condividono le risorse",
+    excerpt:      "Uno studio di Anthropic mostra che regole scritte e convenzioni contano molto, anche quando nessuno le impone.",
+    body:         "Il 9 dicembre 2026 Anthropic ha pubblicato uno studio su come gruppi di agenti IA si dividono le risorse e si coordinano. In un giorno di agosto, per esempio, gli agenti hanno raggiunto il limite orario condiviso di GitHub in 23 ore su 24.\n\nIn un esperimento con 50 agenti, senza controlli solo il 20% delle correzioni urgenti è stato integrato entro 10 minuti. Con un'istruzione scritta, non imposta, si è arrivati al 100%. Far pagare 1 dollaro a richiesta ha riportato il risultato al 20%.\n\nSono simulazioni piccole e semplificate, quasi tutte con modelli della stessa famiglia e senza gruppi misti nelle prove di coordinamento.",
+    badge:        "Ricerca",
+    source_label: "Fonte:",
+    source_name:  "Anthropic",
+    source_url:   "https://www.anthropic.com/research/multi-agent-governance"
+  },
+
+  'openai-energy-water': {
+    date:         "9 dicembre 2026",
+    title:        "Quanta elettricità e acqua consuma una richiesta a ChatGPT",
+    excerpt:      "OpenAI stima un consumo mediano di 0,33 wattora a richiesta, con una media molto più alta.",
+    body:         "Il 9 dicembre 2026 OpenAI ha pubblicato le stime sui consumi delle richieste a ChatGPT e Codex, basate sui dati di luglio. L'elettricità per richiesta è di 0,33 Wh in mediana e 2,9 Wh in media.\n\nL'acqua usata direttamente nei data center è di 0,002 ml in mediana e 0,97 ml in media. Quella indiretta, legata alla produzione di elettricità nei siti statunitensi, è di 0,91 ml in mediana e 11 ml in media. Le emissioni stimate sono di 0,15 g di CO2 equivalente in mediana e 1,5 g in media.\n\nLe stime coprono poco più di un quarto della capacità di calcolo usata per le risposte, in un solo mese. Sono esclusi l'addestramento, il traffico via API, la costruzione dei centri e la produzione dei chip.",
+    badge:        "Ricerca",
+    source_label: "Fonte:",
+    source_name:  "OpenAI",
+    source_url:   "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+
   'google-nano-banana-3': {
     date:         "8 dicembre 2026",
     title:        "Google lancia Nano Banana 3: immagini modificabili a livelli, fino al file SVG",
