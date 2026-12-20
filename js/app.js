@@ -491,7 +491,7 @@
               '<div class="project-card__name">' + data.name + '</div>' +
               '<div class="project-card__category">' + data.category + '</div>' +
             '</div>' +
-            '<div class="project-card__icon">' + meta.icon + '</div>' +
+            '<div class="project-card__icon">' + (meta.icon_img ? '<img src="' + px + meta.icon_img + '" alt="" width="36" height="36" loading="lazy">' : meta.icon) + '</div>' +
           '</div>' +
           '<p class="project-card__desc">' + data.short + '</p>' +
           '<div class="project-card__footer">' +

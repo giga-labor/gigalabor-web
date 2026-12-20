@@ -94,7 +94,7 @@ function projectCards(data, prefix, limit) {
           `<div class="project-card__name">${t.name}</div>` +
           `<div class="project-card__category">${t.category}</div>` +
         '</div>' +
-        `<div class="project-card__icon">${meta.icon}</div>` +
+        `<div class="project-card__icon">${meta.icon_img ? `<img src="${prefix}${meta.icon_img}" alt="" width="36" height="36" loading="lazy">` : meta.icon}</div>` +
       '</div>' +
       `<p class="project-card__desc">${t.short}</p>` +
       '<div class="project-card__footer">' +

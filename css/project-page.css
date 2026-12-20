@@ -155,3 +155,4 @@ html[lang="en"] [data-lang="it"] { display: none !important; }
 .steps li strong { color: var(--text-primary); }
 
 .project-emoji { font-size: 2rem; line-height: 1; }
+img.project-emoji { width: 56px; height: 56px; object-fit: contain; }
