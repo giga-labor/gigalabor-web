@@ -368,7 +368,8 @@ window.GL.i18n.it = {
       "platforms": "Piattaforme",
       "models": "Modelli",
       "research": "Ricerca",
-      "security": "Sicurezza"
+      "security": "Sicurezza",
+      "rumors": "Rumors"
     },
     "read_more": "Leggi tutto",
     "close": "Chiudi",

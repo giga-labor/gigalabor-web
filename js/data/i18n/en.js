@@ -368,7 +368,8 @@ window.GL.i18n.en = {
       "platforms": "Platforms",
       "models": "Models",
       "research": "Research",
-      "security": "Security"
+      "security": "Security",
+      "rumors": "Rumors"
     },
     "read_more": "Read more",
     "close": "Close",

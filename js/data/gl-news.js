@@ -10,6 +10,16 @@
 window.GL = window.GL || {};
 
 window.GL.NEWS = [
+  { id: 'anthropic-ai-research-safeguards', category: 'security', sort_date: '2026-12-18', badge_class: 'badge--ongoing' },
+  { id: 'anthropic-claude-conjectures', category: 'research', sort_date: '2026-12-17', badge_class: 'badge--active' },
+  { id: 'openai-chat-work-skydive', category: 'platforms', sort_date: '2026-12-14', badge_class: 'badge--active' },
+  { id: 'openai-live-1-2-voice', category: 'platforms', sort_date: '2026-12-18', badge_class: 'badge--active' },
+  { id: 'google-gemini-titanium', category: 'security', sort_date: '2026-12-16', badge_class: 'badge--ongoing' },
+  { id: 'ftc-google-gemini-coppa', category: 'security', sort_date: '2026-12-16', badge_class: 'badge--ongoing' },
+  { id: 'rumor-anthropic-next-opus', category: 'rumors', sort_date: '2026-12-20', badge_class: 'badge--ongoing' },
+  { id: 'rumor-openai-gpt-6-3-sol', category: 'rumors', sort_date: '2026-12-20', badge_class: 'badge--ongoing' },
+  { id: 'rumor-google-gemini-4-krypton', category: 'rumors', sort_date: '2026-12-20', badge_class: 'badge--ongoing' },
+  { id: 'bloom-update-december-20', category: 'platforms', sort_date: '2026-12-20', badge_class: 'badge--active' },
   { id: 'openai-gpt-6-3-astra', category: 'models', sort_date: '2026-12-11', badge_class: 'badge--active' },
   { id: 'deepmind-canos-grid', category: 'research', sort_date: '2026-12-11', badge_class: 'badge--active' },
   { id: 'anthropic-risk-report-december', category: 'security', sort_date: '2026-12-10', badge_class: 'badge--ongoing' },

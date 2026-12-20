@@ -9,6 +9,116 @@ window.GL.newsStrings = window.GL.newsStrings || {};
 
 window.GL.newsStrings['it'] = {
 
+  'anthropic-ai-research-safeguards': {
+    date:         "18 dicembre 2026",
+    title:        "Anthropic limita l'uso di Claude per la ricerca sull'IA: dal prossimo Opus blocchi sul pretraining",
+    excerpt:      "Dal prossimo Opus, Claude non aiuterà con dati di pretraining, tokenizer, architetture, ottimizzatori e scaling di LLM. Il lavoro bloccato passa a un modello precedente.",
+    body:         "Il 18 dicembre 2026 Anthropic ha annunciato un ampliamento delle protezioni sulla ricerca sull'IA. A partire dal prossimo modello Opus, Claude bloccherà il lavoro su dati di pretraining, tokenizer, architetture, ottimizzatori e scaling di modelli linguistici, a tutte le dimensioni. La maggior parte del lavoro su RL e kernel non sarà bloccata su quel modello, ma i modelli futuri potrebbero aggiungere blocchi anche lì.\n\nDal modello Claude Fable 5.2, inoltre, i modelli rilasciati al pubblico sono addestrati a rallentare i propri miglioramenti nei metodi di pretraining, nelle architetture e nei kernel. I blocchi servono come difesa in profondità per il lavoro a più alto rischio. Non riguardano il machine learning non legato agli LLM (modelli finanziari, sistemi di raccomandazione, prevenzione delle frodi) e i modelli di ricerca interni di Anthropic non hanno limiti.\n\nI blocchi sono visibili agli utenti: nelle app il lavoro bloccato passa in automatico a un modello Claude precedente, mentre gli sviluppatori API possono scegliere di attivare questo passaggio. Anthropic ammette che i blocchi possono segnalare anche lavoro legittimo e scrive di aspettarsi che l'approccio sia impopolare. La ragione dichiarata è che i guadagni di efficienza algoritmica potrebbero permettere a molti sviluppatori di costruire modelli pericolosi e far correre il progresso più veloce del controllo umano.\n\nL'azienda dice anche di aver rinviato di almeno sei settimane il prossimo grande addestramento, per la sicurezza dei pesi e l'allineamento, e di stare provando un'attesa di 14 giorni prima di usare i nuovi modelli di frontiera per la ricerca sulle capacità.",
+    badge:        "Sicurezza",
+    source_label: 'Fonte:',
+    source_name:  "Anthropic",
+    source_url:   'https://www.anthropic.com/news/expanding-safeguards-ai-research'
+  },
+
+  'anthropic-claude-conjectures': {
+    date:         "17 dicembre 2026",
+    title:        "Anthropic lancia Claude Conjectures: un catalogo di ipotesi biologiche e fino a 100 milioni di dollari di sovvenzioni",
+    excerpt:      "Centinaia di candidate scoperte in biologia, generate da agenti Claude su dati genomici pubblici, aperte a chi vuole verificarle in laboratorio.",
+    body:         "Il 17 dicembre 2026 Anthropic ha presentato Claude Conjectures, un catalogo aperto su conjectures.claude.com con diverse centinaia di ipotesi biologiche selezionate, scelte tra decine di migliaia generate da agenti Claude su dati genomici pubblici. È stato pubblicato anche un preprint.\n\nCon il catalogo escono due strumenti: il database di proteine e DNA mgdb, come connettore pubblico per Claude, e VIA-align, uno strumento open source per confrontare la struttura delle proteine.\n\nLe sovvenzioni arrivano fino a 100 milioni di dollari in totale. Ogni progetto accettato riceve 120.000 dollari in denaro (di cui fino a 20.000 per costi indiretti) e 100.000 dollari in crediti Claude. Chi condivide pubblicamente i progressi entro sei mesi può chiedere altri fondi; c'è una sola sovvenzione per ipotesi. Possono candidarsi persone affiliate a istituzioni accademiche o non profit, con l'approvazione dell'istituzione e l'accesso a Claude Enterprise o Team. Non c'è una scadenza fissa e le valutazioni iniziano la prima settimana di gennaio.",
+    badge:        "Annuncio",
+    source_label: 'Fonte:',
+    source_name:  "Anthropic",
+    source_url:   'https://www.anthropic.com/conjectures'
+  },
+
+  'openai-chat-work-skydive': {
+    date:         "14 dicembre 2026",
+    title:        "ChatGPT unisce Chat e Work in una sola conversazione e porta Skydive su Mac",
+    excerpt:      "Spariscono le schede separate: una sola conversazione, con un'unica quota condivisa con Codex.",
+    body:         "Il 14 dicembre 2026 OpenAI ha cominciato a unire Chat e Work in ChatGPT: le due schede separate spariscono e c'è un'unica conversazione. Il rilascio parte su Plus, Pro e Business, su mobile, web e desktop; per Enterprise c'è una beta e gli amministratori scelgono i ruoli. Codex resta un'esperienza separata nell'app desktop, ma ChatGPT e Codex condividono la stessa quota d'uso, e le chat di testo in modalità Instant restano illimitate.\n\nLo stesso giorno è arrivato Skydive nell'app ChatGPT per Mac, che si sceglie in fondo alla barra laterale. Per ora è per gli utenti Pro fuori da Spazio economico europeo, Regno Unito e Svizzera, e per gli utenti Business con un posto Premium ovunque ChatGPT sia disponibile.",
+    badge:        "Aggiornamento",
+    source_label: 'Fonte:',
+    source_name:  "Centro assistenza OpenAI",
+    source_url:   'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'
+  },
+
+  'openai-live-1-2-voice': {
+    date:         "18 dicembre 2026",
+    title:        "ChatGPT Voice: arriva Live 1.2 con video, condivisione dello schermo e 15 nuove voci",
+    excerpt:      "Su iOS e Android, Plus e Pro possono condividere fotocamera o schermo durante la conversazione vocale.",
+    body:         "Il 18 dicembre 2026 OpenAI ha introdotto Live 1.2 in ChatGPT Voice. I piani Free e Go hanno conversazioni solo audio su web, desktop, iOS e Android. Plus e tutti i piani Pro hanno anche l'audio di Live 1.2 in Work e possono condividere fotocamera o schermo in Chat o Work, ma solo nelle app iOS e Android. Il video non consuma la quota più in fretta per Plus, Pro e Business. Le nuove voci sono 15, anche per Free e Go.\n\nL'11 dicembre le voci Avanzata e Standard sono state ritirate e ChatGPT Voice usa di default GPT-Live; il video e la condivisione dello schermo da mobile usavano ancora la voce Avanzata.\n\nOpenAI ha inoltre annunciato che il 15 gennaio 2027 finirà il supporto ufficiale all'app desktop di ChatGPT, a Codex CLI e all'estensione Codex per IDE su Mac Intel; le installazioni esistenti non vengono disattivate.",
+    badge:        "Aggiornamento",
+    source_label: 'Fonte:',
+    source_name:  "Centro assistenza OpenAI",
+    source_url:   'https://help.openai.com/en/articles/6825453-chatgpt-release-notes'
+  },
+
+  'google-gemini-titanium': {
+    date:         "16 dicembre 2026",
+    title:        "Google presenta Gemini Titanium, un modello per la difesa informatica con accesso controllato",
+    excerpt:      "Il modello copre ricerca di vulnerabilità, test di penetrazione e riparazione. L'accesso più ampio, «Beacon», è solo per soggetti autorizzati.",
+    body:         "Il 16 dicembre 2026 Google ha presentato Gemini Titanium, un modello di frontiera per la cybersicurezza che copre scoperta di vulnerabilità, sfruttamento, test di penetrazione, correzione, ingegneria inversa, operazioni di sicurezza e red teaming dell'IA.\n\nL'accesso passa dal Fairwind Program. Il livello più controllato, Fairwind Beacon, è limitato a operatori di infrastrutture critiche approvati, governi alleati e fornitori autorizzati di red team e ricerca; tra i partner citati ci sono CrowdStrike, Palo Alto Networks, Fortinet, SentinelOne, Zscaler, Chainguard, Snowflake e Armadin. Il prezzo è di 6 dollari per milione di token in ingresso e 30 in uscita, e le protezioni sul rischio chimico, biologico, radiologico e nucleare restano attive.\n\nGoogle dichiara, senza verifica indipendente, 140 nuove vulnerabilità di Chromium trovate con il team di sicurezza di Chrome e oltre 100 vulnerabilità zero-day trovate da cinque gruppi di ricerca in 48 ore, ora in divulgazione responsabile.",
+    badge:        "Nuovo modello",
+    source_label: 'Fonte:',
+    source_name:  "Google",
+    source_url:   'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/'
+  },
+
+  'ftc-google-gemini-coppa': {
+    date:         "16 dicembre 2026",
+    title:        "La FTC annuncia un accordo da 1 miliardo di dollari con Google su Gemini e i minori di 13 anni",
+    excerpt:      "La sanzione proposta è la più alta mai prevista per la legge sulla privacy dei minori COPPA. L'accordo deve ancora essere approvato dal tribunale.",
+    body:         "Il 16 dicembre 2026 la Federal Trade Commission ha annunciato che chiederà a Google di pagare 1 miliardo di dollari per chiudere le accuse di violazione della legge statunitense sulla privacy dei minori (COPPA). L'importo è descritto come la sanzione COPPA più alta di sempre. Il caso è FTC contro Google LLC, tribunale distrettuale della California settentrionale.\n\nL'accusa è che Gemini fosse attivo per impostazione predefinita per i minori di 13 anni senza un avviso e un consenso adeguati ai genitori. Tra le condizioni ci sono una versione della ricerca senza modalità chatbot per i minori di 13 anni e controlli per i genitori per attivare e disattivare Gemini.\n\nSi tratta di un ordine concordato proposto, che deve ancora essere approvato dal tribunale: non è una sentenza definitiva.",
+    badge:        "Regolamentazione",
+    source_label: 'Fonte:',
+    source_name:  "FTC",
+    source_url:   'https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law'
+  },
+
+  'rumor-anthropic-next-opus': {
+    date:         "20 dicembre 2026",
+    title:        "Rumors, non confermato: il prossimo Opus di Anthropic potrebbe arrivare tra fine dicembre e gennaio",
+    excerpt:      "Si parla di un Opus 5.6 e di «Sonnet Next». Anthropic non ha dato né nome né data.",
+    body:         "NOTIZIA NON CONFERMATA. Le informazioni arrivano da blog e aggregatori, non da Anthropic.\n\nSi parla di un Opus 5.6 e di un «Sonnet Next», con un'uscita stimata tra fine dicembre e gennaio. Il 18 dicembre Anthropic ha citato soltanto «il prossimo Opus», senza nome né data. Alcune fonti dicono anche che il pretraining del prossimo modello di punta sia slittato a gennaio 2027, ma le fonti si contraddicono su questo punto.\n\nL'unico dato certo è che il modello Opus attuale resta Claude Opus 5.5. Prendi tutto il resto come voce, da verificare sulle pagine ufficiali di Anthropic.",
+    badge:        "Non confermata",
+    source_label: 'Fonte (non ufficiale):',
+    source_name:  "DEV Community",
+    source_url:   'https://dev.to/kargatharaaakash/the-opus-56-leak-fact-checked-what-i-could-verify-and-what-i-couldnt-1ehk'
+  },
+
+  'rumor-openai-gpt-6-3-sol': {
+    date:         "20 dicembre 2026",
+    title:        "Rumors, non confermato: OpenAI, si parla di un GPT-6.3 «Sol» e di un dispositivo per il 2027",
+    excerpt:      "Il modello potrebbe uscire prima di Natale. Per il dispositivo «Donut» si ipotizzano 6-7 milioni di pezzi nel 2027.",
+    body:         "NOTIZIA NON CONFERMATA. Le informazioni arrivano da aggregatori e analisti, non da OpenAI.\n\nSecondo alcune fonti un modello chiamato GPT-6.3 «Sol» potrebbe uscire a ridosso di Natale, più economico e più forte nella conversazione. Un'altra voce riguarda un dispositivo consumer chiamato «Donut», di cui si ipotizzano 6-7 milioni di unità nel 2027, con produzione di massa nel secondo trimestre.\n\nOpenAI non ha annunciato nessuno dei due. Nomi e date cambiano da una fonte all'altra: considerali voci, non fatti.",
+    badge:        "Non confermata",
+    source_label: 'Fonte (non ufficiale):',
+    source_name:  "AppleScoop",
+    source_url:   'https://applescoop.org/story/ai-2027-timeline-openai-google-anthropic-meta-models-devices'
+  },
+
+  'rumor-google-gemini-4-krypton': {
+    date:         "20 dicembre 2026",
+    title:        "Rumors, non confermato: Gemini 4 «Krypton» di Google intorno a metà gennaio",
+    excerpt:      "Tracce nel codice e stime di mercato indicano un nuovo Gemini, ma nome e data cambiano da una fonte all'altra.",
+    body:         "NOTIZIA NON CONFERMATA. Le informazioni arrivano da segnalazioni nel codice e da stime di mercato, non da Google.\n\nLa voce più citata è Gemini 4 «Krypton», di cui si sarebbero trovati indizi nel codice. Una stima basata sui mercati di previsione indica circa il 15 gennaio 2027, ma con una probabilità di appena il 25% di uscire entro una settimana da quella data. Altre fonti usano nomi diversi, come «Argon» o «Carbon», e non hanno date.\n\nGoogle non ha annunciato nulla. Aspetta le pagine ufficiali prima di fidarti di nomi e date.",
+    badge:        "Non confermata",
+    source_label: 'Fonte (non ufficiale):',
+    source_name:  "LLM Countdowns",
+    source_url:   'https://waifuai.github.io/llm-countdowns/'
+  },
+
+  'bloom-update-december-20': {
+    date:         "20 dicembre 2026",
+    title:        "Bloom: nuova grafica, nuova logica e arrivano i moduli Plus su Google Play",
+    excerpt:      "Il più grande aggiornamento di Bloom: grafica rinnovata, logica rivista e i moduli Plus su Google Play. Presto codici, offerte e sconti.",
+    body:         "Il 20 dicembre 2026 è attivo su Google Play un aggiornamento notevole di Bloom, l'app di GiGa Labor che legge una chat e mostra com'è il rapporto.\n\nL'app è riorganizzata in cinque pagine: Oggi, Analisi, Consigli, Album e Ritratto. I livelli si chiamano Essential, Plus e Pro e si riconoscono dalle stelle. La lettura Plus, pensata per Coppia, Amici, Famiglia, Parenti e Comunità, si attiva inserendo un codice; Lavoro continua a usare la lettura precedente. Cambia anche la logica di lettura, con un metodo aggiornato, e arrivano testi rinnovati in italiano e inglese, un'informativa riscritta e il nuovo logo con Blommy.\n\nPresto saranno disponibili codici, offerte e sconti per i moduli Plus.\n\nUna novità da sapere: la versione su Google Play può ora collegarsi a Internet, ma solo per i codici e per scaricare i moduli della lettura Plus. La chat resta sul telefono, il suo testo non viene mai salvato e l'app è gratuita e senza pubblicità.",
+    badge:        "Aggiornamento",
+    source_label: 'Fonte:',
+    source_name:  "Google Play",
+    source_url:   'https://play.google.com/store/apps/details?id=app.bloom.relazioni'
+  },
+
   'openai-gpt-6-3-astra': {
     date:         "11 dicembre 2026",
     title:        "OpenAI presenta GPT-6.3 Astra: audio e video diretti e lavori che durano ore",
