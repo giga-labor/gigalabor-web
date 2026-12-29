@@ -10,13 +10,22 @@
 window.GL = window.GL || {};
 
 window.GL.NEWS = [
+  { id: 'google-gemini-cryptanalysis-safeguards', category: 'security', sort_date: '2026-12-27', badge_class: 'badge--ongoing' },
+  { id: 'google-gemini-helium-cyber', category: 'models', sort_date: '2026-12-23', badge_class: 'badge--active' },
+  { id: 'openai-chatgpt-financial-services', category: 'platforms', sort_date: '2026-12-22', badge_class: 'badge--active' },
+  { id: 'anthropic-opus-sonnet-5-6', category: 'models', sort_date: '2026-12-21', badge_class: 'badge--active' },
+  { id: 'anthropic-speed-limit-pilot', category: 'research', sort_date: '2026-12-21', badge_class: 'badge--ongoing' },
+  { id: 'anthropic-aligning-claude', category: 'research', sort_date: '2026-12-21', badge_class: 'badge--active' },
+  { id: 'anthropic-constitution-v2', category: 'research', sort_date: '2026-12-21', badge_class: 'badge--active' },
+  { id: 'openai-voyager-gpt-ada', category: 'models', sort_date: '2026-12-21', badge_class: 'badge--active' },
+  { id: 'openai-gpt-ada-physics', category: 'research', sort_date: '2026-12-21', badge_class: 'badge--active' },
+  { id: 'openai-gpt-6-2-cyber', category: 'security', sort_date: '2026-12-21', badge_class: 'badge--ongoing' },
   { id: 'anthropic-ai-research-safeguards', category: 'security', sort_date: '2026-12-18', badge_class: 'badge--ongoing' },
   { id: 'anthropic-claude-conjectures', category: 'research', sort_date: '2026-12-17', badge_class: 'badge--active' },
   { id: 'openai-chat-work-skydive', category: 'platforms', sort_date: '2026-12-14', badge_class: 'badge--active' },
   { id: 'openai-live-1-2-voice', category: 'platforms', sort_date: '2026-12-18', badge_class: 'badge--active' },
   { id: 'google-gemini-titanium', category: 'security', sort_date: '2026-12-16', badge_class: 'badge--ongoing' },
   { id: 'ftc-google-gemini-coppa', category: 'security', sort_date: '2026-12-16', badge_class: 'badge--ongoing' },
-  { id: 'rumor-anthropic-next-opus', category: 'rumors', sort_date: '2026-12-20', badge_class: 'badge--ongoing' },
   { id: 'rumor-openai-gpt-6-3-sol', category: 'rumors', sort_date: '2026-12-20', badge_class: 'badge--ongoing' },
   { id: 'rumor-google-gemini-4-krypton', category: 'rumors', sort_date: '2026-12-20', badge_class: 'badge--ongoing' },
   { id: 'bloom-update-december-20', category: 'platforms', sort_date: '2026-12-20', badge_class: 'badge--active' },

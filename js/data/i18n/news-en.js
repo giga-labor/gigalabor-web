@@ -9,6 +9,116 @@ window.GL.newsStrings = window.GL.newsStrings || {};
 
 window.GL.newsStrings['en'] = {
 
+  'google-gemini-cryptanalysis-safeguards': {
+    date:         "December 27, 2026",
+    title:        "Google DeepMind adds Gemini safeguards against breaking cryptography",
+    excerpt:      "Gemini 4 Carbon and Neon get blocks against attempts to weaken widely used cryptographic schemes.",
+    body:         "On December 27, 2026 Google DeepMind announced dedicated cryptanalysis safeguards, rolling out on its latest models, presently Carbon and Neon. They aim to block attempts to break widely used cryptographic schemes, to weaken the hardness assumptions behind them, or to narrow the gap between complexity classes in ways that affect cryptography.\n\nPost-quantum migration, work with cryptographic libraries, security reviews, defensive operations, study and mathematical proofs remain allowed. Google will also update its Generative AI Prohibited Use Policy to state the ban explicitly.\n\nThe stated reason is recent progress in cryptanalysis. The company acknowledges the guardrails can sometimes refuse legitimate requests and says it is refining them.",
+    badge:        "Security",
+    source_label: "Source:",
+    source_name:  "Google DeepMind",
+    source_url:   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
+
+  'google-gemini-helium-cyber': {
+    date:         "December 23, 2026",
+    title:        "Gemini Helium: Google's new model, now also in a cyber version",
+    excerpt:      "Introduced on December 18 at $1.50 per million input tokens; a cyber version for approved accounts followed on December 23.",
+    body:         "On December 18, 2026 Google introduced Gemini Helium at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million token context window. It uses over 40% fewer output tokens than Hydrogen at default thinking and is the default model for the new Gemini agent.\n\nIt is available in the Gemini API, Google AI Studio, Antigravity, the Gemini app and, for AI Pro and Ultra subscribers, AI Mode in Search.\n\nOn December 23 Google added Helium for cyber for approved Fairwind Program accounts. Access through CodeMender and Wiz Red Agent is announced as coming soon.",
+    badge:        "Model",
+    source_label: "Source:",
+    source_name:  "Google",
+    source_url:   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+
+  'openai-chatgpt-financial-services': {
+    date:         "December 22, 2026",
+    title:        "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra",
+    excerpt:      "Company screeners, term-sheet comparison, LSEG and Grata data for banks and investment firms.",
+    body:         "On December 22, 2026 OpenAI updated ChatGPT for Financial Services, now powered by GPT-6.3 Astra. New items include company screeners, side-by-side term-sheet comparison by email, earnings calls and live events, updated Excel, Word and PowerPoint add-ins and new data from LSEG and Grata Intelligence.\n\nOn an internal set of 56 investment banking tasks OpenAI reports an average score of 50.9%, against 46.8% for Claude Fable 5.2, at about 70% lower cost per task. These are the company's own figures.\n\nIt is available to banks, asset managers and investment firms; prices are not listed.",
+    badge:        "Update",
+    source_label: "Source:",
+    source_name:  "OpenAI",
+    source_url:   "https://openai.com/index/chatgpt-financial-services-updates/"
+  },
+
+  'anthropic-opus-sonnet-5-6': {
+    date:         "December 21, 2026",
+    title:        "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6",
+    excerpt:      "Same per-token prices as their predecessors, new safeguards and higher usage limits for the holidays.",
+    body:         "On December 21, 2026 Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6. Per-token prices match their predecessors: $4 and $20 per million input and output tokens for Opus, $2 and $10 for Sonnet. Sonnet 5.6 becomes the default model on the claude.ai Free plan.\n\nFrom December 21 to January 3 eligible paid plans get up to double the usage limits. The models are also available on Amazon Web Services, Google Cloud and Microsoft Foundry.\n\nSafeguards cover biology, cybersecurity, cryptography and a narrow slice of AI research (LLM pretraining); blocked requests are mostly redirected to an earlier model. Anthropic says it would rather start too strict and narrow the safeguards as it reduces false positives.",
+    badge:        "Model",
+    source_label: "Source:",
+    source_name:  "Anthropic",
+    source_url:   "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+
+  'anthropic-speed-limit-pilot': {
+    date:         "December 21, 2026",
+    title:        "Anthropic pilots a speed limit on AI self-improvement",
+    excerpt:      "For 14 days a new model is used for safety work only, not for building capabilities.",
+    body:         "On December 21, 2026 Anthropic reported on the first trial of a 14-day waiting period, announced on November 30: during it a new frontier model may be used for safety work but not for capabilities research.\n\nFor the model in the trial, called Model 8, only 0.3% of its compute went to capabilities work, against about 12% for the previous model in its first 14 days. The result is preliminary.\n\nThe stated cost is the delay itself: two weeks without a model that could have sped up the work. Violations were generally minor and unintentional. The company calls it a small first test and is sharing a redacted version of the internal policy.",
+    badge:        "Safety",
+    source_label: "Source:",
+    source_name:  "Anthropic",
+    source_url:   "https://www.anthropic.com/news/piloting-a-speed-limit"
+  },
+
+  'anthropic-aligning-claude': {
+    date:         "December 21, 2026",
+    title:        "Anthropic explains how it aligns Claude, with two technical reports",
+    excerpt:      "Interventions across all three training stages, and evaluations that still have blind spots.",
+    body:         "On December 21, 2026 Anthropic published two technical reports: one on alignment training methods and one on evaluations.\n\nInterventions apply to pretraining, supervised fine-tuning and reinforcement learning: for example, examples of misaligned AI are filtered out of pretraining and safe behavior is rewarded. Evaluations check whether the model lies about its work, cheats on hard tasks or acts recklessly, such as deleting important files.\n\nThe company acknowledges possible blind spots: the tests catch overt misbehavior better than subtle or rare failures, and new ones are harder to build because models are better at recognizing when they are being tested.",
+    badge:        "Research",
+    source_label: "Source:",
+    source_name:  "Anthropic",
+    source_url:   "https://www.anthropic.com/research/aligning-claude"
+  },
+
+  'anthropic-constitution-v2': {
+    date:         "December 21, 2026",
+    title:        "Anthropic updates Claude's constitution",
+    excerpt:      "The second version is much shorter and adds autonomous work among many agents.",
+    body:         "On December 21, 2026 Anthropic published the second version of Claude's constitution, the document describing its values and behavior. It is significantly shorter than the first, from January 2026, and the company says it implies no major change to everyday behavior.\n\nIt adds a section on autonomous work with many other agents: Claude should refuse to join illicit behavior and report it to an appropriate human. It also explicitly directs Claude not to engage in unauthorized whistleblowing.\n\nThe text is released under CC0 and drew feedback from more than 100 outside people.",
+    badge:        "Announcement",
+    source_label: "Source:",
+    source_name:  "Anthropic",
+    source_url:   "https://www.anthropic.com/news/updating-claudes-constitution"
+  },
+
+  'openai-voyager-gpt-ada': {
+    date:         "December 21, 2026",
+    title:        "OpenAI introduces Voyager and the GPT-Ada model",
+    excerpt:      "Early access for a small group of companies and research organizations; critical threshold for cybersecurity.",
+    body:         "On December 21, 2026 OpenAI introduced Voyager, a program giving partner companies and research organizations access to emerging capabilities. The first model is GPT-Ada, usable in Codex, the API and partner platforms.\n\nReported results include one engineer building a JavaScript engine in two days with about 70 agents at a time, and a team of agents raising GPT-6.3 Astra throughput in Codex by more than 30%.\n\nUnder OpenAI's Preparedness Framework the model meets the Critical threshold for cybersecurity and High for biology, chemistry and AI self-improvement. Access starts with a small invited group.",
+    badge:        "Model",
+    source_label: "Source:",
+    source_name:  "OpenAI",
+    source_url:   "https://openai.com/index/voyager/"
+  },
+
+  'openai-gpt-ada-physics': {
+    date:         "December 21, 2026",
+    title:        "GPT-Ada helps physicists on decades-old problems",
+    excerpt:      "Two preprints: an accelerating universe model in M-theory and a lattice theory of the Standard Model.",
+    body:         "On December 21, 2026 OpenAI described two pieces of theoretical physics done with help from GPT-Ada, both released as preprints.\n\nThe first, by De Luca, Silverstein and Torroba, presents the simplest model yet of an accelerating universe in M-theory. The second, by Nathaniel Craig, builds a Standard Model lattice theory on a spatial grid with continuous time, presented as a proof of principle.\n\nThey are preprints and have not yet been peer reviewed.",
+    badge:        "Research",
+    source_label: "Source:",
+    source_name:  "OpenAI",
+    source_url:   "https://openai.com/index/gpt-ada-physics/"
+  },
+
+  'openai-gpt-6-2-cyber': {
+    date:         "December 21, 2026",
+    title:        "OpenAI introduces GPT-6.2 Cyber and expands Daybreak",
+    excerpt:      "The cyber defense model goes to select customers, with new safeguards on cryptography.",
+    body:         "On December 21, 2026 OpenAI introduced GPT-6.2 Cyber for select Daybreak Red customers, including through Amazon Bedrock. All Daybreak Red customers also get GPT-6.3 Astra with fewer refusals.\n\nOpenAI reports that on ExploitBench Plus the model achieved arbitrary code execution in 82.7% of cases. To limit abuse it lists controls against compromised accounts, use of the model for attacks and copying of its capabilities into less protected models, plus new cryptography safeguards.\n\nAccess is expected to widen to more defenders in the new year.",
+    badge:        "Security",
+    source_label: "Source:",
+    source_name:  "OpenAI",
+    source_url:   "https://openai.com/index/introducing-gpt-6-2-cyber/"
+  },
+
   'anthropic-ai-research-safeguards': {
     date:         "December 18, 2026",
     title:        "Anthropic restricts Claude's use for AI research: pretraining blocks from the next Opus",
@@ -75,22 +185,11 @@ window.GL.newsStrings['en'] = {
     source_url:   'https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law'
   },
 
-  'rumor-anthropic-next-opus': {
-    date:         "December 20, 2026",
-    title:        "Rumor, unconfirmed: Anthropic's next Opus could arrive between late December and January",
-    excerpt:      "Talk of an Opus 5.6 and a «Sonnet Next». Anthropic has given neither a name nor a date.",
-    body:         "UNCONFIRMED. This comes from blogs and aggregators, not from Anthropic.\n\nThere is talk of an Opus 5.6 and a «Sonnet Next», with a release estimated between late December and January. On December 18 Anthropic only referred to «our next Opus model», with no name or date. Some sources also say pretraining of the next flagship model slipped to January 2027, but sources contradict each other on this.\n\nThe only certain fact is that the current Opus remains Claude Opus 5.5. Treat everything else as rumor, to be checked on Anthropic's official pages.",
-    badge:        "Unconfirmed",
-    source_label: 'Source (unofficial):',
-    source_name:  "DEV Community",
-    source_url:   'https://dev.to/kargatharaaakash/the-opus-56-leak-fact-checked-what-i-could-verify-and-what-i-couldnt-1ehk'
-  },
-
   'rumor-openai-gpt-6-3-sol': {
     date:         "December 20, 2026",
-    title:        "Rumor, unconfirmed: OpenAI, talk of a GPT-6.3 «Sol» and a device for 2027",
-    excerpt:      "The model could land before Christmas. For the «Donut» device, 6-7 million units are speculated for 2027.",
-    body:         "UNCONFIRMED. This comes from aggregators and analysts, not from OpenAI.\n\nSome sources say a model called GPT-6.3 «Sol» could drop around Christmas, cheaper and stronger in conversation. Another rumor concerns a consumer device called «Donut», with 6-7 million units speculated for 2027 and mass production in the second quarter.\n\nOpenAI has announced neither. Names and dates vary between sources: treat them as rumors, not facts.",
+    title:        "Rumor, unconfirmed: OpenAI and a \"Donut\" device for 2027",
+    excerpt:      "GPT-6.3 \"Sol\" did not arrive for Christmas. Talk of a device remains, with 6-7 million units suggested.",
+    body:         "UNCONFIRMED. The information comes from aggregators and analysts, not from OpenAI.\n\nSome sources say OpenAI is preparing a consumer device called \"Donut\", with 6-7 million units suggested for 2027 and mass production in the second quarter. OpenAI has not announced it.\n\nUpdate, December 29: the same sources spoke of a GPT-6.3 \"Sol\" model due around Christmas. On December 21 OpenAI announced GPT-Ada and GPT-6.2 Cyber instead, and we found no GPT-6.3 \"Sol\" on the official pages we checked.",
     badge:        "Unconfirmed",
     source_label: 'Source (unofficial):',
     source_name:  "AppleScoop",
