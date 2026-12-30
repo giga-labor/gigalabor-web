@@ -935,6 +935,7 @@
     var canvas, ctx, W, H, raf;
     var reducedMotion = false;   /* prefers-reduced-motion: un solo fotogramma statico */
     var canvasRect = null;
+    var isSub = false;           /* sotto-pagine: linee piu' marcate */
     var NODE_COLORS = ['#00b4ff', '#d4883a', '#b060ff', '#ffb000', '#3a6880'];
     var mouse = { x: -9999, y: -9999, vx: 0, vy: 0, px: -9999, py: -9999 };
     var words = [];
@@ -1161,7 +1162,7 @@
           var d2 = dx * dx + dy * dy;
           if (d2 > MAX2) continue;
           var dist = Math.sqrt(d2);
-          var base = (1 - dist / MAX) * 0.24;
+          var base = (1 - dist / MAX) * (isSub ? 0.6 : 0.24);
 
           /* boost se il mouse e vicino al segmento */
           var md2  = ptSegDist2(mouse.x, mouse.y, wi.x, wi.y, wj.x, wj.y);
@@ -1182,7 +1183,7 @@
           ctx.lineTo(wj.x, wj.y);
           ctx.strokeStyle  = col;
           ctx.globalAlpha  = alpha * globalFade;
-          ctx.lineWidth    = boost > 0.15 ? 0.58 : 0.26;
+          ctx.lineWidth    = boost > 0.15 ? 0.58 : (isSub ? 0.6 : 0.26);
           ctx.stroke();
         }
       }
@@ -1300,7 +1301,15 @@
 
     function init() {
       canvas = document.getElementById('hero-canvas');
-      if (!canvas || !canvas.getContext) return;
+      if (!canvas) {
+        /* sotto-pagine: stessa rete, attenuata, dietro il contenuto */
+        canvas = document.createElement('canvas');
+        canvas.id = 'net-bg';
+        canvas.setAttribute('aria-hidden', 'true');
+        document.body.insertBefore(canvas, document.body.firstChild);
+      }
+      if (!canvas.getContext) return;
+      isSub = canvas.id === 'net-bg';
       ctx = canvas.getContext('2d');
       reducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
       resize();
@@ -2268,13 +2277,13 @@
         countEl.textContent = String(n);
       }
 
-      /* Word cloud */
-      HeroCanvas.init();
       /* Typewriter */
       HeroTypewriter.init();
       document.addEventListener('langChange', HeroTypewriter.onChange);
     }
 
+    /* Word cloud: home e sotto-pagine */
+    if (page !== 'splash')         { HeroCanvas.init(); }
     if (page === 'about')          { About.init(); }
     if (page === 'projects')       { ProjectCards.init(); }
     /* news: gestita dal manager dedicato nella pagina news.html */
