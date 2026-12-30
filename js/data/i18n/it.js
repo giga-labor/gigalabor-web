@@ -127,7 +127,7 @@ window.GL.i18n.it = {
   "projects": {
     "bloom": {
       "name": "Bloom & Blommy",
-      "domain": "bloom-drab-gamma.vercel.app",
+      "domain": "bloom.bloom-infrastruttura.workers.dev",
       "category": "App Android & Web",
       "short": "Legge una chat di WhatsApp e mostra com'è il rapporto: tono, equilibrio, temi, andamento. Tutto sul telefono.",
       "description": "Bloom & Blommy analizza una chat esportata da WhatsApp e ne restituisce una lettura del rapporto: punteggio di connessione, temi ricorrenti, fasi nel tempo e proposte concrete. L'analisi avviene interamente sul dispositivo, con un motore deterministico: nessun testo viene salvato o inviato. Con il Ritratto racconta anche come ci si comporta nelle proprie chat, e la margherita guida senza invadere.",
@@ -139,7 +139,7 @@ window.GL.i18n.it = {
         "PWA"
       ],
       "links": {
-        "site": "https://bloom-drab-gamma.vercel.app/",
+        "site": "https://bloom.bloom-infrastruttura.workers.dev/",
         "github": "#",
         "docs": "#"
       }
