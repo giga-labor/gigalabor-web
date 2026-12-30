@@ -144,6 +144,25 @@ window.GL.i18n.en = {
         "docs": "#"
       }
     },
+    "neurobattery": {
+      "name": "NeuroBattery",
+      "domain": "",
+      "category": "Windows app",
+      "short": "A smart laptop battery manager: alerts, habits and health. Everything stays on the PC, free installer.",
+      "description": "NeuroBattery is a Windows tray app that watches the battery, learns your habits and suggests what to do, with no cloud.",
+      "status": "active",
+      "tags": [
+        "Windows",
+        "Battery",
+        "Neural network",
+        "C#"
+      ],
+      "links": {
+        "site": "#",
+        "github": "#",
+        "docs": "#"
+      }
+    },
     "betareader": {
       "name": "Beta Reader",
       "domain": "",

@@ -144,6 +144,25 @@ window.GL.i18n.it = {
         "docs": "#"
       }
     },
+    "neurobattery": {
+      "name": "NeuroBattery",
+      "domain": "",
+      "category": "App Windows",
+      "short": "Gestore intelligente della batteria del portatile: avvisi, abitudini e salute. Tutto sul PC, installer gratuito.",
+      "description": "NeuroBattery è un'app Windows nell'area di notifica che osserva la batteria, impara le abitudini e consiglia cosa fare, senza cloud.",
+      "status": "active",
+      "tags": [
+        "Windows",
+        "Batteria",
+        "Rete neurale",
+        "C#"
+      ],
+      "links": {
+        "site": "#",
+        "github": "#",
+        "docs": "#"
+      }
+    },
     "betareader": {
       "name": "Beta Reader",
       "domain": "",
