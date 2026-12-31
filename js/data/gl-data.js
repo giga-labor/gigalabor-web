@@ -23,7 +23,7 @@ window.GL = {
     { id: 'kairos',       icon: 'K·O',       color: '#7aae8a', page: 'pages/projects/kairos.html',       updated_at: '2026-06-08', order: 5 },
     { id: 'betareader',   icon: '📖',        color: '#c8a27c', page: 'pages/projects/betareader.html',   updated_at: '2026-09-28', order: 6 },
     { id: 'bloom',        icon: '🌸', icon_img: 'assets/projects/bloom/icona.webp', color: '#e2607f', page: 'pages/projects/bloom.html',        updated_at: '2026-12-20', order: 7 },
-    { id: 'neurobattery', icon: '🔋',        color: '#5fd3a8', page: 'pages/projects/neurobattery.html', updated_at: '2026-12-30', order: 8 }
+    { id: 'neurobattery', icon: '🔋',        color: '#5fd3a8', page: 'pages/projects/neurobattery.html', updated_at: '2026-12-31', order: 8 }
   ],
 
   langBadges: {

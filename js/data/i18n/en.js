@@ -147,12 +147,13 @@ window.GL.i18n.en = {
     "neurobattery": {
       "name": "NeuroBattery",
       "domain": "",
-      "category": "Windows app",
-      "short": "A smart laptop battery manager: alerts, habits and health. Everything stays on the PC, free installer.",
-      "description": "NeuroBattery is a Windows tray app that watches the battery, learns your habits and suggests what to do, with no cloud.",
+      "category": "Windows & Android app",
+      "short": "A smart battery manager for Windows laptops and Android phones: alerts, habits and health. Everything stays local, free.",
+      "description": "NeuroBattery is a Windows and Android app that watches the battery, learns your habits and suggests what to do, with no cloud.",
       "status": "active",
       "tags": [
         "Windows",
+        "Android",
         "Battery",
         "Neural network",
         "C#"
